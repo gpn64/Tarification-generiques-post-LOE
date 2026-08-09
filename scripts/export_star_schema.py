@@ -2,7 +2,8 @@
 
 Fact_Formulary_Access is already written by build_fact_formulary_access.py +
 build_price_model.py. This script writes:
-  - dim_molecule.csv       (from data/reference/molecule_loe_context.csv)
+  - dim_molecule.csv       (data/reference/molecule_shortlist_broad.csv, left-joined
+                             with the sourced narrative for the 6 is_featured molecules)
   - dim_province.csv       (StatCan population x province pricing tier policy)
   - dim_spending_context.csv (CIHI Prescribed Drug Spending, province x year, per capita)
 
@@ -19,11 +20,14 @@ OUT_DIR = ROOT / "data" / "processed"
 
 
 def build_dim_molecule():
-    df = pd.read_csv(REF_DIR / "molecule_loe_context.csv")
-    df = df.drop(columns=["active_ingredient_labels"])
+    broad = pd.read_csv(REF_DIR / "molecule_shortlist_broad.csv")
+    narrative = pd.read_csv(REF_DIR / "molecule_loe_context.csv").drop(
+        columns=["active_ingredient_labels"]
+    )
+    df = broad.merge(narrative, on="molecule_group", how="left")
     dest = OUT_DIR / "dim_molecule.csv"
     df.to_csv(dest, index=False)
-    print(f"Wrote {len(df)} rows -> {dest}")
+    print(f"Wrote {len(df):,} rows -> {dest} ({df['is_featured'].sum()} featured)")
 
 
 def build_dim_province():

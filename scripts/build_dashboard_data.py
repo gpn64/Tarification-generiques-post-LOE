@@ -21,6 +21,17 @@ PROVINCE_ABBR = {
     "New Brunswick": "NB", "Quebec": "QC", "Ontario": "ON", "Manitoba": "MB",
     "Saskatchewan": "SK", "Alberta": "AB", "British Columbia": "BC", "Yukon": "YT",
 }
+# Fixed order, matches the categorical color assignment hardcoded in the dashboard JS
+# (MOLECULE_COLOR) -- keep these two in sync if the featured set ever changes.
+FEATURED_MOLECULE_ORDER = [
+    "Atorvastatin", "Rosuvastatin", "Lenalidomide", "Dimethyl fumarate", "Apixaban", "Sitagliptin",
+]
+# The staircase and timeline charts only ever render these 4 provinces / a 24-month
+# window (see FOCUS_PROVINCES / CAP_MONTHS in dashboard/index_template.html) -- with
+# 440 molecules now in scope, shipping unbounded data for all of them would bloat the
+# embedded JSON for points the charts never draw. Keep these two in sync with the JS.
+STAIRCASE_PROVINCES = ["Saskatchewan", "Alberta", "Ontario", "Quebec"]
+TIMELINE_CAP_MONTHS = 24
 
 
 def main():
@@ -30,6 +41,8 @@ def main():
     dim_spending = pd.read_csv(PROC_DIR / "dim_spending_context.csv")
 
     generics = fact[fact["drug_type"] == "Generic"].copy()
+    featured_set = set(dim_molecule[dim_molecule["is_featured"]]["molecule_group"])
+    generics_featured = generics[generics["molecule_group"].isin(featured_set)]
 
     # --- province x molecule summary (avg days_to_coverage, generic count) ---
     summary = (
@@ -53,8 +66,10 @@ def main():
         })
 
     # --- price staircase per molecule x province: rank -> pct ---
+    # Restricted to the provinces the staircase chart actually draws (STAIRCASE_PROVINCES).
     staircase = (
-        generics.groupby(["molecule_group", "province", "generic_entrant_rank_in_province"])
+        generics[generics["province"].isin(STAIRCASE_PROVINCES)]
+        .groupby(["molecule_group", "province", "generic_entrant_rank_in_province"])
         .agg(pct=("modeled_price_pct_of_brand", "first"), date=("coverage_start_date", "min"))
         .reset_index()
     )
@@ -70,17 +85,19 @@ def main():
                 for _, row in g2.iterrows()
             ]
 
-    # --- heatmap matrix: province x molecule avg days_to_coverage ---
-    molecules = sorted(dim_molecule["molecule_group"].unique())
+    # --- heatmap matrix: province x FEATURED molecule avg days_to_coverage ---
+    # Restricted to the 6 featured molecules on purpose -- a 440-column heatmap isn't
+    # readable. The full molecule list is still selectable via search elsewhere.
     heatmap = []
     for province in PROVINCE_ORDER:
         row = {"province": province, "values": {}}
-        for molecule in molecules:
+        for molecule in FEATURED_MOLECULE_ORDER:
             match = summary[(summary["province"] == province) & (summary["molecule_group"] == molecule)]
             row["values"][molecule] = None if match.empty or pd.isna(match.iloc[0]["avg_days_to_coverage"]) else round(match.iloc[0]["avg_days_to_coverage"], 1)
         heatmap.append(row)
 
     # --- national cumulative generic entrant timeline per molecule (by DIN market date) ---
+    # Capped to the window the timeline chart actually draws (TIMELINE_CAP_MONTHS).
     national = generics.drop_duplicates(subset=["molecule_group", "din"])[["molecule_group", "din", "din_market_date"]].dropna()
     timeline = {}
     for molecule, g in national.groupby("molecule_group"):
@@ -88,14 +105,18 @@ def main():
         first_date = g["din_market_date"].min()
         points = []
         seen_dates = g["din_market_date"].drop_duplicates().sort_values()
-        for i, d in enumerate(seen_dates, start=1):
+        for d in seen_dates:
             months = round((d - first_date).days / 30.44, 1)
+            if months > TIMELINE_CAP_MONTHS:
+                break
             points.append({"monthsSinceFirst": months, "cumulativeDins": int((g["din_market_date"] <= d).sum())})
         timeline[molecule] = points
 
-    # --- overall province ranking (all molecules pooled) ---
+    # --- overall province ranking (6 featured molecules pooled -- keeps this figure
+    # matching docs/key_insights.md and README.md, which were fact-checked against
+    # exactly this set; the broader 440-molecule pool is exploratory, not re-verified) ---
     province_overall = (
-        generics.groupby("province")
+        generics_featured.groupby("province")
         .agg(avgDays=("days_to_coverage", "mean"), n=("din", "count"))
         .reset_index()
         .sort_values("avgDays")
@@ -120,13 +141,20 @@ def main():
         makers = g["brand_name"].str.extract(r"^(\S+)")[0].str.lower().nunique()
         national_manufacturer_counts[molecule] = int(makers)
 
+    def none_if_nan(v):
+        return None if pd.isna(v) else v
+
     molecule_meta = []
     for _, r in dim_molecule.iterrows():
         m = r["molecule_group"]
         molecule_meta.append({
-            "molecule": m, "brand": r["brand_name_ref"],
-            "area": r["therapeutic_area"], "narrative": r["loe_narrative"],
-            "sourceTitle": r["loe_source_title"], "sourceUrl": r["loe_source_url"],
+            "molecule": m,
+            "isFeatured": bool(r["is_featured"]),
+            "brand": none_if_nan(r["brand_name_ref"]),
+            "area": none_if_nan(r["therapeutic_area"]),
+            "narrative": none_if_nan(r["loe_narrative"]),
+            "sourceTitle": none_if_nan(r["loe_source_title"]),
+            "sourceUrl": none_if_nan(r["loe_source_url"]),
             "nationalGenericDins": int(national_din_counts.get(m, 0)),
             "nationalManufacturers": national_manufacturer_counts.get(m, 0),
         })
@@ -138,12 +166,13 @@ def main():
             "tierModel": r["tier_model"], "population": int(r["population"]),
         })
 
-    sandoz = generics[generics["brand_name"].str.contains("Sandoz", case=False, na=False)]
+    # Sandoz insight also kept to the featured 6, matching docs/key_insights.md exactly.
+    sandoz = generics_featured[generics_featured["brand_name"].str.contains("Sandoz", case=False, na=False)]
     sandoz_insight = {
         "avgRank": round(float(sandoz["generic_entrant_rank_in_province"].mean()), 2),
-        "fieldAvgRank": round(float(generics["generic_entrant_rank_in_province"].mean()), 2),
+        "fieldAvgRank": round(float(generics_featured["generic_entrant_rank_in_province"].mean()), 2),
         "nMoleculesEntered": int(sandoz["molecule_group"].nunique()),
-        "nTotalMolecules": int(generics["molecule_group"].nunique()),
+        "nTotalMolecules": int(generics_featured["molecule_group"].nunique()),
         "firstEntrantCount": int((sandoz["generic_entrant_rank_in_province"] == 1).sum()),
         "firstEntrantTotal": int(len(sandoz)),
     }
@@ -152,7 +181,8 @@ def main():
         "sandozInsight": sandoz_insight,
         "provinceOrder": PROVINCE_ORDER,
         "provinceAbbr": PROVINCE_ABBR,
-        "molecules": molecules,
+        "featuredMolecules": FEATURED_MOLECULE_ORDER,
+        "allMolecules": sorted(dim_molecule["molecule_group"].unique().tolist()),
         "moleculeMeta": molecule_meta,
         "provinceMeta": province_meta,
         "summary": summary_records,

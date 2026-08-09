@@ -5,6 +5,10 @@ layout). Import the four CSVs as tables, relate `fact_formulary_access[molecule_
 `dim_molecule[molecule_group]` and `fact_formulary_access[province]` → `dim_province[province]` /
 `dim_spending_context[province]` (single-direction, one-to-many from the dimensions).
 
+`dim_molecule` now covers 440 molecules, `is_featured = TRUE` for the 6 with a sourced narrative. Add a
+report-level filter or slicer on `is_featured` if you want a page that mirrors the HTML dashboard's default
+view (6 featured only) rather than all 440.
+
 Measures are grouped to match the "Observed" vs "Modeled" split used throughout the dashboard — keep that
 distinction in the measure names, not just a comment, so it survives into the visual and tooltip labels.
 
@@ -88,6 +92,22 @@ CALCULATE (
     COUNTROWS ( fact_formulary_access ),
     fact_formulary_access[data_quality_flag] = "negative_days_to_coverage"
 )
+
+-- Page 2 (Featured Deep-Dive) can be reached via drillthrough for any of the 440
+-- molecules, not just the 6 with a sourced narrative. These two measures swap in a
+-- fallback so the context card never just renders blank -- see powerbi_build_guide.md.
+
+Narrative Display =
+IF (
+    ISBLANK ( SELECTEDVALUE ( dim_molecule[loe_narrative] ) ),
+    "No sourced launch narrative researched yet for this molecule -- it qualified automatically (>=2 generic manufacturers, listed in most provinces) from the same CIHI Formulary Coverage file as the 6 featured molecules. The chart data is exactly as real.",
+    SELECTEDVALUE ( dim_molecule[loe_narrative] )
+)
+
+Has Sourced Narrative =
+NOT ISBLANK ( SELECTEDVALUE ( dim_molecule[loe_narrative] ) )
+-- Bind the source-URL hyperlink box's visibility to this measure (visual-level filter,
+-- or a bookmark trigger) so it disappears rather than showing a dead link.
 ```
 
 ## Formatting rules to carry over

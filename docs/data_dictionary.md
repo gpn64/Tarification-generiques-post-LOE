@@ -1,13 +1,15 @@
 # Data dictionary
 
-Star schema output in `data/processed/`, produced by `scripts/build_fact_formulary_access.py` →
-`scripts/build_price_model.py` → `scripts/export_star_schema.py`, in that order. See `docs/sources.md` for
-what's observed vs. modeled.
+Star schema output in `data/processed/`, produced by `scripts/shortlist_molecules.py` →
+`scripts/build_fact_formulary_access.py` → `scripts/build_price_model.py` → `scripts/export_star_schema.py`,
+in that order. See `docs/sources.md` for what's observed vs. modeled, and for how the 440-molecule scope
+relates to the 6 featured molecules.
 
 ## `fact_formulary_access.csv`
 
 Grain: one row per DIN × province (earliest coverage date across all "Drug program" rows within that
-province).
+province). Covers all 440 molecules in `data/reference/molecule_shortlist_broad.csv`, not just the 6
+featured ones — join to `dim_molecule[is_featured]` to filter down.
 
 | Column | Type | Observed/Modeled | Description |
 |---|---|---|---|
@@ -29,8 +31,11 @@ province).
 
 ## `dim_molecule.csv`
 
-One row per tracked molecule. `molecule_group`, `brand_name_ref`, `therapeutic_area`, `loe_narrative`
-(the sourced context shown in the dashboard), `loe_source_title`, `loe_source_url`.
+One row per tracked molecule (440). `molecule_group`, `n_generic_dins`, `n_provinces`,
+`earliest_generic_date` (all real, from the shortlisting step), `is_featured` (True for the 6 with a
+sourced narrative). For `is_featured = True` rows only: `brand_name_ref`, `therapeutic_area`,
+`loe_narrative` (the sourced context shown in the dashboard), `loe_source_title`, `loe_source_url` — blank
+for the other 434.
 
 ## `dim_province.csv`
 
@@ -41,10 +46,12 @@ Policies), `notes` (modeling assumptions), `population`, `population_ref_year`.
 ## `dim_spending_context.csv`
 
 One row per province × year (2020–2024). `total_public_spending_millions`, `total_beneficiaries`,
-`population`, `public_spending_per_capita`. **All publicly-funded drugs combined — not specific to the six
-tracked generics.** Included as macro context only.
+`population`, `public_spending_per_capita`. **All publicly-funded drugs combined — not specific to any of
+the tracked generics.** Included as macro context only.
 
-## Reference (curated, not derived) inputs
+## Reference inputs
 
-- `data/reference/molecule_loe_context.csv` — the 6 selected molecules with sourced narrative
-- `data/reference/province_generic_pricing_tiers.csv` — the province pricing-tier lookup table
+- `data/reference/molecule_loe_context.csv` — **curated**: the 6 featured molecules with sourced narrative
+- `data/reference/molecule_shortlist_broad.csv` — **automatic**: all 440 qualifying molecules
+  (`scripts/shortlist_molecules.py`), with `is_featured` marking the 6 above
+- `data/reference/province_generic_pricing_tiers.csv` — **curated**: the province pricing-tier lookup table

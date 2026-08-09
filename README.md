@@ -26,15 +26,18 @@ Full writeup of what was tested, what didn't pan out, and why: [`docs/sources.md
 ## What's here
 
 - **`scripts/`** — the pipeline. Downloads the 4 CIHI files + StatCan population directly from their
-  source, builds the fact/dimension tables, applies the price model, exports a clean star schema.
-- **`data/reference/`** — the two curated inputs: which 6 molecules were tracked (with a sourced citation
-  per molecule) and each province's generic-pricing-tier rule (transcribed from CIHI, with the source
-  quote kept alongside).
+  source, shortlists every molecule with usable generic-competition data (440 of them), builds the
+  fact/dimension tables, applies the price model, exports a clean star schema.
+- **`data/reference/`** — the curated + automatic inputs: 6 molecules with a sourced launch citation each
+  (`molecule_loe_context.csv`), the automatic 440-molecule shortlist that grew out of generalizing that
+  same grouping rule (`molecule_shortlist_broad.csv`), and each province's generic-pricing-tier rule
+  (transcribed from CIHI, with the source quote kept alongside).
 - **`data/processed/`** — the star schema output (`fact_formulary_access.csv` + 3 dimension tables), ready
-  to import into Power BI or anything else.
+  to import into Power BI or anything else. Covers all 440 molecules, not just the featured 6.
 - **`dashboard/index.html`** — a self-contained interactive dashboard (no build step, no external
-  requests) built directly on the star schema. Filter by molecule; every chart and KPI updates, including
-  the Key Insights section, which is computed live rather than hardcoded.
+  requests) built directly on the star schema. 6 featured molecules as quick-select chips (each with a
+  sourced launch story), or search any of the 440. Every chart and KPI updates, including the Key Insights
+  section, which is computed live rather than hardcoded.
 - **`docs/`** — data dictionary, DAX measures + a Power BI page-by-page build guide (this repo produces the
   data and a working HTML prototype; Power BI Desktop itself has to be driven by hand), key insights with
   the numbers behind them, and the full sources/methodology writeup.
@@ -44,6 +47,7 @@ Full writeup of what was tested, what didn't pan out, and why: [`docs/sources.md
 ```bash
 pip install -r requirements.txt
 python scripts/download_sources.py          # pulls data/raw/*.xlsx + population data
+python scripts/shortlist_molecules.py        # writes data/reference/molecule_shortlist_broad.csv (440 molecules)
 python scripts/build_fact_formulary_access.py
 python scripts/build_price_model.py
 python scripts/export_star_schema.py         # writes data/processed/*.csv
@@ -56,10 +60,21 @@ wherever a static HTML file can be hosted.
 
 ## The headline finding
 
-Pooled across the six tracked molecules, Saskatchewan and Alberta list new generics in an average of
-~150 days; Quebec and Manitoba take 3–6× longer. Sandoz-branded generics were the first entrant recorded
-in 59% of the province-listings where they appear. Full numbers and caveats:
-[`docs/key_insights.md`](docs/key_insights.md).
+Pooled across the 6 featured molecules, Saskatchewan and Alberta list new generics in an average of
+~145 days; Quebec and Yukon take 6×+ longer. Sandoz-branded generics were the first entrant recorded in
+59% of the province-listings where they appear. The same fast/slow split shows up on spot-checking outside
+the featured 6 (e.g. olanzapine, quetiapine — the two molecules with the most generic competition in the
+440-molecule dataset). Full numbers and caveats: [`docs/key_insights.md`](docs/key_insights.md).
+
+## Why only 6 molecules get a sourced story, not all 440
+
+Every molecule in `data/processed/` has real, observed access-speed data — the star schema doesn't
+distinguish. What's genuinely hand-built is the **narrative layer**: a cited launch story per molecule
+(patent litigation, press releases, Sandoz's own announcements) takes real research, and doing that for
+440 molecules wasn't the point of a portfolio piece meant to demonstrate depth on a defensible story, not
+an exhaustive production BI tool. The dashboard's search covers all 440 so the underlying pattern is
+checkable beyond the 6 curated cases; `dim_molecule[is_featured]` marks which is which if you're exploring
+the CSVs directly.
 
 ## Data sources
 

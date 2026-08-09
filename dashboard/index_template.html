@@ -205,6 +205,17 @@
     background: var(--accent); border-color: var(--accent); color: var(--accent-ink);
   }
   .chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .molecule-search {
+    font-family: var(--font-ui); font-size: 13.5px; color: var(--ink-1);
+    background: var(--surface-card); border: 1px solid var(--border-strong); border-radius: 8px;
+    padding: 7px 12px; min-width: 220px; flex: 1 1 220px; max-width: 320px;
+  }
+  .molecule-search:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .molecule-search.unmatched { border-color: var(--warning); }
+  .not-featured-note {
+    font-size: 11.5px; color: var(--ink-muted); background: var(--surface-sunken);
+    border-radius: 6px; padding: 3px 8px; display: inline-block; margin-top: 4px;
+  }
 
   /* ---------- KPI row ---------- */
   .kpi-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 6px 0 22px; }
@@ -304,9 +315,10 @@
     <div class="top-title-group">
       <p class="eyebrow">Canada · Generic Pharmaceuticals · Post-Patent-Expiry Access</p>
       <h1>How fast does Canada actually list a new generic drug?</h1>
-      <p>Six molecules, eleven provinces, real formulary dates from CIHI. Built to find where post-LOE
-      generic access moves fastest — and where it doesn't — plus what that implies for price under each
-      province's own tiered-pricing rules.</p>
+      <p>440 molecules, eleven provinces, real formulary dates from CIHI — 6 with a sourced launch story
+      featured below, the rest searchable. Built to find where post-LOE generic access moves fastest —
+      and where it doesn't — plus what that implies for price under each province's own tiered-pricing
+      rules.</p>
     </div>
     <div class="legend-badges">
       <span class="badge observed"><span class="dot"></span>Observed data (CIHI dates)</span>
@@ -318,8 +330,12 @@
 <div class="wrap">
 
   <div class="filterbar">
-    <span class="flabel">Molecule</span>
-    <div class="chip-row" id="molecule-chips" role="group" aria-label="Select a molecule"></div>
+    <span class="flabel">Featured</span>
+    <div class="chip-row" id="molecule-chips" role="group" aria-label="Select a featured molecule"></div>
+    <span class="flabel" style="margin-left:6px;">or search all <span id="molecule-total-count" class="mono"></span></span>
+    <input type="text" id="molecule-search" class="molecule-search" list="molecule-datalist"
+           placeholder="e.g. Olanzapine, Simvastatin…" autocomplete="off" />
+    <datalist id="molecule-datalist"></datalist>
   </div>
 
   <div class="molecule-card" id="molecule-card"></div>
@@ -339,8 +355,8 @@
     <div class="card">
       <div class="card-head">
         <div>
-          <h2>Access speed, all six molecules at once</h2>
-          <p class="chdesc">Average days to coverage. Darker = slower. Click a cell to jump to that molecule.</p>
+          <h2>Access speed, 6 featured molecules at once</h2>
+          <p class="chdesc">Average days to coverage. Darker = slower. Click a cell to jump to that molecule. (The other 434 tracked molecules are searchable above, but don't fit a readable grid.)</p>
         </div>
       </div>
       <div class="chart-scroll"><svg id="chart-heatmap" viewBox="0 0 560 420" role="img" aria-label="Heatmap of average days to coverage by province and molecule"></svg></div>
@@ -375,7 +391,7 @@
     <div class="card-head">
       <div>
         <h2>Macro context: total public drug spending per capita</h2>
-        <p class="chdesc">All publicly-funded drugs, not just the six tracked generics — included for scale, not causally linked to the charts above.</p>
+        <p class="chdesc">All publicly-funded drugs, not just the tracked generics — included for scale, not causally linked to the charts above.</p>
       </div>
     </div>
     <div class="chart-scroll"><svg id="chart-spending" viewBox="0 0 640 220" role="img" aria-label="Public drug program spending per capita by province, 2020 to 2024"></svg></div>
@@ -401,7 +417,9 @@
 
   const FOCUS_PROVINCES = ["Saskatchewan", "Alberta", "Ontario", "Quebec"];
   const PROVINCE_COLOR = { Saskatchewan: "var(--s1)", Alberta: "var(--s2)", Quebec: "var(--s3)", Ontario: "var(--s4)" };
-  const MOLECULE_ORDER = ["Atorvastatin", "Rosuvastatin", "Lenalidomide", "Dimethyl fumarate", "Apixaban", "Sitagliptin"];
+  const FEATURED_MOLECULES = DATA.featuredMolecules;
+  const ALL_MOLECULES = DATA.allMolecules;
+  const MOLECULE_META_BY_NAME = Object.fromEntries(DATA.moleculeMeta.map((m) => [m.molecule, m]));
   const MOLECULE_COLOR = { Atorvastatin: "var(--s1)", Rosuvastatin: "var(--s2)", Lenalidomide: "var(--s3)",
     "Dimethyl fumarate": "var(--s4)", Apixaban: "var(--s5)", Sitagliptin: "var(--s6)" };
 
@@ -441,11 +459,11 @@
   function fmtDays(v) { return v == null ? "—" : Math.round(v).toLocaleString() + " d"; }
 
   // ---------------- State ----------------
-  let currentMolecule = MOLECULE_ORDER[0];
+  let currentMolecule = FEATURED_MOLECULES[0];
 
   // ---------------- Molecule chips ----------------
   const chipRow = document.getElementById("molecule-chips");
-  MOLECULE_ORDER.forEach((m) => {
+  FEATURED_MOLECULES.forEach((m) => {
     const chip = document.createElement("button");
     chip.className = "chip";
     chip.type = "button";
@@ -457,17 +475,53 @@
   });
 
   function setMolecule(m) {
+    if (!MOLECULE_META_BY_NAME[m]) return; // ignore unmatched search text
     currentMolecule = m;
     document.querySelectorAll("#molecule-chips .chip").forEach((c) => {
       c.setAttribute("aria-pressed", c.dataset.molecule === m ? "true" : "false");
     });
+    searchInput.value = m;
+    searchInput.classList.remove("unmatched");
     render();
   }
+
+  // ---------------- Molecule search (all 440) ----------------
+  const searchInput = document.getElementById("molecule-search");
+  const datalist = document.getElementById("molecule-datalist");
+  datalist.innerHTML = ALL_MOLECULES.map((m) => `<option value="${m}"></option>`).join("");
+  document.getElementById("molecule-total-count").textContent = ALL_MOLECULES.length.toLocaleString();
+
+  searchInput.addEventListener("input", () => {
+    const v = searchInput.value.trim();
+    if (MOLECULE_META_BY_NAME[v]) {
+      searchInput.classList.remove("unmatched");
+      setMolecule(v);
+    } else if (v) {
+      searchInput.classList.add("unmatched");
+    } else {
+      searchInput.classList.remove("unmatched");
+    }
+  });
 
   // ---------------- Molecule context card ----------------
   function renderMoleculeCard() {
     const meta = DATA.moleculeMeta.find((x) => x.molecule === currentMolecule);
     const card = document.getElementById("molecule-card");
+    if (!meta.isFeatured) {
+      card.innerHTML = `
+        <div style="flex:1; min-width:260px;">
+          <div class="mtitle">${meta.molecule}</div>
+          <p>No sourced launch narrative researched yet for this molecule — it qualified automatically
+          (≥2 generic manufacturers, listed in most provinces) from the same CIHI Formulary Coverage file
+          as the 6 featured molecules. The chart data below is exactly as real.</p>
+          <span class="not-featured-note">Not featured — no citation on file</span>
+        </div>
+        <div style="display:flex; gap:22px; flex-wrap:wrap;">
+          <div><div class="klabel" style="font-size:11px;color:var(--ink-muted);font-weight:600;">Generic DINs tracked (national)</div><div class="mono" style="font-size:13px;font-weight:600;">${meta.nationalGenericDins}</div></div>
+          <div><div class="klabel" style="font-size:11px;color:var(--ink-muted);font-weight:600;">Manufacturers (national)</div><div class="mono" style="font-size:13px;font-weight:600;">${meta.nationalManufacturers}</div></div>
+        </div>`;
+      return;
+    }
     card.innerHTML = `
       <div style="flex:1; min-width:260px;">
         <div class="mtitle">${meta.molecule} <span class="mbrand">— reference brand: ${meta.brand}</span></div>
@@ -570,7 +624,7 @@
     const svg = document.getElementById("chart-heatmap");
     clear(svg);
     const W = 560, H = 420, ML = 170, MT = 60, MR = 8, MB = 8;
-    const cols = MOLECULE_ORDER;
+    const cols = FEATURED_MOLECULES;
     const rows = DATA.provinceOrder;
     const cw = (W - ML - MR) / cols.length;
     const ch = (H - MT - MB) / rows.length;
@@ -658,10 +712,17 @@
     clear(svg);
     const W = 520, H = 340, ML = 40, MR = 16, MT = 16, MB = 30;
     const CAP_MONTHS = 24;
-    const series = MOLECULE_ORDER.map((m) => ({
+    const series = FEATURED_MOLECULES.map((m) => ({
       name: m, color: resolveColor(MOLECULE_COLOR[m]),
       points: (DATA.timeline[m] || []).filter((p) => p.monthsSinceFirst <= CAP_MONTHS),
     }));
+    const isNonFeaturedSelection = !FEATURED_MOLECULES.includes(currentMolecule);
+    if (isNonFeaturedSelection && DATA.timeline[currentMolecule]) {
+      series.push({
+        name: currentMolecule, color: resolveColor("var(--s7)"),
+        points: DATA.timeline[currentMolecule].filter((p) => p.monthsSinceFirst <= CAP_MONTHS),
+      });
+    }
     const maxY = Math.max(...series.flatMap((s) => s.points.map((p) => p.cumulativeDins)), 1);
     const x = scaleLinear([0, CAP_MONTHS], [ML, W - MR]);
     const y = scaleLinear([0, maxY * 1.08], [H - MB, MT]);
@@ -694,7 +755,7 @@
     });
 
     const legend = document.getElementById("legend-timeline");
-    legend.innerHTML = MOLECULE_ORDER.map((m) => `<span class="legend-item"><span class="legend-swatch" style="background:${resolveColor(MOLECULE_COLOR[m])}; opacity:${m === currentMolecule ? 1 : 0.55}"></span>${m}</span>`).join("");
+    legend.innerHTML = series.map((s) => `<span class="legend-item"><span class="legend-swatch" style="background:${s.color}; opacity:${s.name === currentMolecule ? 1 : 0.55}"></span>${s.name}</span>`).join("");
   }
 
   // ---------------- Chart: spending per capita ----------------
@@ -758,13 +819,13 @@
         modeled: false,
       },
       {
-        head: `Across all six molecules, ${ofast.province} is fastest (${ofast.avgDays} d) and ${oslow.province} slowest (${oslow.avgDays} d)`,
-        body: `Saskatchewan and Alberta's explicit tiered-pricing rules (documented 75/50/25% steps) correlate with the fastest average listing times pooled across all six tracked molecules; Quebec and Yukon lag furthest behind.`,
+        head: `Across the 6 featured molecules, ${ofast.province} is fastest (${ofast.avgDays} d) and ${oslow.province} slowest (${oslow.avgDays} d)`,
+        body: `Saskatchewan and Alberta's explicit tiered-pricing rules (documented 75/50/25% steps) correlate with the fastest average listing times pooled across the 6 featured molecules; Quebec and Yukon lag furthest behind.`,
         modeled: false,
       },
       {
         head: `Sandoz enters early: average rank #${sz.avgRank} vs. a #${sz.fieldAvgRank} field average`,
-        body: `Across the six tracked molecules, Sandoz-branded generics were listed across all ${sz.nMoleculesEntered} of them, and were the first generic entrant recorded in ${sz.firstEntrantCount} of ${sz.firstEntrantTotal} province-listings (${Math.round(100 * sz.firstEntrantCount / sz.firstEntrantTotal)}%) — consistent with Sandoz Canada's own announcements of being among the first to launch lenalidomide (2021) and dimethyl fumarate (2021) generics.`,
+        body: `Across the 6 featured molecules, Sandoz-branded generics were listed across all ${sz.nMoleculesEntered} of them, and were the first generic entrant recorded in ${sz.firstEntrantCount} of ${sz.firstEntrantTotal} province-listings (${Math.round(100 * sz.firstEntrantCount / sz.firstEntrantTotal)}%) — consistent with Sandoz Canada's own announcements of being among the first to launch lenalidomide (2021) and dimethyl fumarate (2021) generics.`,
         modeled: false,
       },
       {

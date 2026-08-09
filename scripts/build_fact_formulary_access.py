@@ -1,8 +1,10 @@
 """Build the Fact_Formulary_Access table from the raw CIHI Formulary Coverage file.
 
 Grain: DIN x Province (earliest coverage across all "Drug program" rows in that
-province). Only the 6 molecules curated in data/reference/molecule_loe_context.csv
-are kept.
+province). Covers every molecule in data/reference/molecule_shortlist_broad.csv
+(see scripts/shortlist_molecules.py) -- the 6 molecules curated in
+data/reference/molecule_loe_context.csv (is_featured = True) plus everything else
+that clears the same generic-competition bar, without a sourced narrative.
 
 Real, observed fields: din_market_date, coverage_start_date, days_to_coverage,
 generic_entrant_rank_in_province.
@@ -32,13 +34,8 @@ def dosage_form_group(brand_name: str) -> str:
     return "Oral solid"  # default: most retail generics in this dataset are oral solids
 
 
-def load_molecule_map() -> pd.DataFrame:
-    ctx = pd.read_csv(REF_DIR / "molecule_loe_context.csv")
-    rows = []
-    for _, row in ctx.iterrows():
-        for label in [s.strip() for s in row["active_ingredient_labels"].split(";")]:
-            rows.append({"active_ingredients": label, "molecule_group": row["molecule_group"]})
-    return pd.DataFrame(rows)
+def molecule_group_from_label(label: str) -> str:
+    return str(label).split(" (")[0].strip()
 
 
 def main():
@@ -46,9 +43,15 @@ def main():
     df = pd.read_excel(RAW_DIR / "formulary_coverage.xlsx", sheet_name="Table 1", header=1)
     df = df[df["Jurisdiction"] != "End of worksheet"].copy()
 
-    molecule_map = load_molecule_map()
-    df = df.merge(molecule_map, left_on="Active ingredients", right_on="active_ingredients", how="inner")
-    print(f"Rows after filtering to the 6 tracked molecules: {len(df):,}")
+    shortlist = pd.read_csv(REF_DIR / "molecule_shortlist_broad.csv")
+    qualifying = set(shortlist["molecule_group"])
+
+    # Same grouping rule as scripts/shortlist_molecules.py; combination products
+    # (comma in the label) are excluded so they can't be mis-grouped by it.
+    df = df[~df["Active ingredients"].astype(str).str.contains(",", na=True)].copy()
+    df["molecule_group"] = df["Active ingredients"].apply(molecule_group_from_label)
+    df = df[df["molecule_group"].isin(qualifying)]
+    print(f"Rows after filtering to the {len(qualifying):,} shortlisted molecules: {len(df):,}")
 
     # Grain: DIN x Jurisdiction -> earliest coverage across all "Drug program" rows.
     grouped = (

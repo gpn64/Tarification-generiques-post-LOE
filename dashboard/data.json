@@ -1,0 +1,4325 @@
+{
+  "sandozInsight": {
+    "avgRank": 1.64,
+    "fieldAvgRank": 5.05,
+    "nMoleculesEntered": 6,
+    "nTotalMolecules": 6,
+    "firstEntrantCount": 123,
+    "firstEntrantTotal": 208
+  },
+  "provinceOrder": [
+    "Newfoundland and Labrador",
+    "Prince Edward Island",
+    "Nova Scotia",
+    "New Brunswick",
+    "Quebec",
+    "Ontario",
+    "Manitoba",
+    "Saskatchewan",
+    "Alberta",
+    "British Columbia",
+    "Yukon"
+  ],
+  "provinceAbbr": {
+    "Newfoundland and Labrador": "NL",
+    "Prince Edward Island": "PE",
+    "Nova Scotia": "NS",
+    "New Brunswick": "NB",
+    "Quebec": "QC",
+    "Ontario": "ON",
+    "Manitoba": "MB",
+    "Saskatchewan": "SK",
+    "Alberta": "AB",
+    "British Columbia": "BC",
+    "Yukon": "YT"
+  },
+  "molecules": [
+    "Apixaban",
+    "Atorvastatin",
+    "Dimethyl fumarate",
+    "Lenalidomide",
+    "Rosuvastatin",
+    "Sitagliptin"
+  ],
+  "moleculeMeta": [
+    {
+      "molecule": "Atorvastatin",
+      "brand": "Lipitor (Pfizer)",
+      "area": "Cardiovascular (statin)",
+      "narrative": "Apotex launched Apo-Atorvastatin in 2010 after Canadian Patent 2,021,546 expired in July 2010, using its own crystal form to enter years ahead of the drug's later (2022) patents. Largest genericization in Canadian history at the time (~$1.2B in annual brand sales).",
+      "sourceTitle": "PharmaTimes / BioSpace coverage of Pfizer v. Apotex Lipitor litigation",
+      "sourceUrl": "https://pharmatimes.com/news/generic_lipitor_floods_into_canada_983202/",
+      "nationalGenericDins": 136,
+      "nationalManufacturers": 24
+    },
+    {
+      "molecule": "Rosuvastatin",
+      "brand": "Crestor (AstraZeneca)",
+      "area": "Cardiovascular (statin)",
+      "narrative": "First generic rosuvastatin (including Sandoz rosuvastatin) entered the Canadian market in March 2012, confirmed directly in the CIHI Formulary Coverage data pulled for this project.",
+      "sourceTitle": "CIHI Formulary Coverage data tool (direct observation)",
+      "sourceUrl": "https://www.cihi.ca/en/pharmaceutical-data-tool",
+      "nationalGenericDins": 110,
+      "nationalManufacturers": 20
+    },
+    {
+      "molecule": "Lenalidomide",
+      "brand": "Revlimid (Bristol Myers Squibb / Celgene)",
+      "area": "Oncology (specialty)",
+      "narrative": "Sandoz Canada launched Sandoz Lenalidomide in September 2021, among the first companies to bring a generic equivalent to Revlimid to the Canadian market -- date matches the earliest generic DIN market date observed in CIHI data (2021-09-01).",
+      "sourceTitle": "Sandoz Canada press release via GlobeNewswire",
+      "sourceUrl": "https://www.globenewswire.com/news-release/2021/09/03/2291456/0/en/Sandoz-Canada-launches-PrSandoz-Lenalidomide-a-generic-equivalent-to-PrRevlimid.html",
+      "nationalGenericDins": 36,
+      "nationalManufacturers": 6
+    },
+    {
+      "molecule": "Dimethyl fumarate",
+      "brand": "Tecfidera (Biogen)",
+      "area": "Neurology (multiple sclerosis)",
+      "narrative": "Sandoz Canada launched Sandoz Dimethyl Fumarate Delayed-Release Capsules on 2021-10-04, the same day observed as the earliest generic DIN market date in CIHI data. Pharmascience launched a competing generic around the same time.",
+      "sourceTitle": "Sandoz Canada press release via GlobeNewswire",
+      "sourceUrl": "https://www.globenewswire.com/news-release/2021/10/04/2308267/0/en/Sandoz-Canada-launches-PrSandoz-Dimethyl-Fumarate-Delayed-Release-Capsules-a-generic-equivalent-to-PrTecfidera.html",
+      "nationalGenericDins": 16,
+      "nationalManufacturers": 8
+    },
+    {
+      "molecule": "Apixaban",
+      "brand": "Eliquis (Bristol Myers Squibb / Pfizer)",
+      "area": "Cardiovascular (anticoagulant)",
+      "narrative": "Health Canada-listed Eliquis patents included expiry dates around September 2022; first generic apixaban DINs appear in CIHI data from June 2022, one of the largest-volume cardiovascular genericizations of this period, with Sandoz among the entrant manufacturers.",
+      "sourceTitle": "PharmaCompass Health Canada patent listing (third-party aggregator, not a primary legal record)",
+      "sourceUrl": "https://www.pharmacompass.com/health-canada-patent/apixaban",
+      "nationalGenericDins": 38,
+      "nationalManufacturers": 17
+    },
+    {
+      "molecule": "Sitagliptin",
+      "brand": "Januvia (Merck)",
+      "area": "Endocrine (diabetes, DPP-4 inhibitor)",
+      "narrative": "A Canadian Federal Court ruling in 2022 (Merck v. Pharmascience) upheld Merck's sitagliptin phosphate salt patent, but CIHI data shows generic sitagliptin DINs using alternate salt forms (malate, fumarate, hydrochloride monohydrate) entering provincial formularies from November 2022 -- a real example of generics using non-infringing salt forms to enter around a validated formulation patent.",
+      "sourceTitle": "Smart & Biggar summary of Merck Sharp & Dohme Corp v Pharmascience Inc.",
+      "sourceUrl": "https://www.smartbiggar.ca/insights/publication/merck-s-januvia-crystalline-monohydrate-dhp-salt-patent-found-valid",
+      "nationalGenericDins": 36,
+      "nationalManufacturers": 11
+    }
+  ],
+  "provinceMeta": [
+    {
+      "province": "Newfoundland and Labrador",
+      "abbr": "NL",
+      "tierModel": "flat",
+      "population": 549911
+    },
+    {
+      "province": "Prince Edward Island",
+      "abbr": "PE",
+      "tierModel": "flat",
+      "population": 182657
+    },
+    {
+      "province": "Nova Scotia",
+      "abbr": "NS",
+      "tierModel": "staircase",
+      "population": 1093245
+    },
+    {
+      "province": "New Brunswick",
+      "abbr": "NB",
+      "tierModel": "flat",
+      "population": 869682
+    },
+    {
+      "province": "Quebec",
+      "abbr": "QC",
+      "tierModel": "staircase",
+      "population": 9058297
+    },
+    {
+      "province": "Ontario",
+      "abbr": "ON",
+      "tierModel": "staircase",
+      "population": 16258260
+    },
+    {
+      "province": "Manitoba",
+      "abbr": "MB",
+      "tierModel": "staircase",
+      "population": 1509702
+    },
+    {
+      "province": "Saskatchewan",
+      "abbr": "SK",
+      "tierModel": "staircase",
+      "population": 1266959
+    },
+    {
+      "province": "Alberta",
+      "abbr": "AB",
+      "tierModel": "staircase",
+      "population": 5029346
+    },
+    {
+      "province": "British Columbia",
+      "abbr": "BC",
+      "tierModel": "flat",
+      "population": 5697536
+    },
+    {
+      "province": "Yukon",
+      "abbr": "YT",
+      "tierModel": "staircase",
+      "population": 48278
+    }
+  ],
+  "summary": [
+    {
+      "molecule": "Apixaban",
+      "province": "Alberta",
+      "avgDays": 85.0,
+      "medianDays": 65.0,
+      "nGenericDins": 30
+    },
+    {
+      "molecule": "Apixaban",
+      "province": "British Columbia",
+      "avgDays": 83.5,
+      "medianDays": 73.0,
+      "nGenericDins": 30
+    },
+    {
+      "molecule": "Apixaban",
+      "province": "Manitoba",
+      "avgDays": 173.6,
+      "medianDays": 124.5,
+      "nGenericDins": 28
+    },
+    {
+      "molecule": "Apixaban",
+      "province": "New Brunswick",
+      "avgDays": 55.3,
+      "medianDays": 41.0,
+      "nGenericDins": 26
+    },
+    {
+      "molecule": "Apixaban",
+      "province": "Newfoundland and Labrador",
+      "avgDays": 54.1,
+      "medianDays": 41.0,
+      "nGenericDins": 26
+    },
+    {
+      "molecule": "Apixaban",
+      "province": "Nova Scotia",
+      "avgDays": 83.4,
+      "medianDays": 61.0,
+      "nGenericDins": 26
+    },
+    {
+      "molecule": "Apixaban",
+      "province": "Ontario",
+      "avgDays": 118.6,
+      "medianDays": 70.0,
+      "nGenericDins": 32
+    },
+    {
+      "molecule": "Apixaban",
+      "province": "Prince Edward Island",
+      "avgDays": 30.4,
+      "medianDays": 11.0,
+      "nGenericDins": 26
+    },
+    {
+      "molecule": "Apixaban",
+      "province": "Quebec",
+      "avgDays": 94.1,
+      "medianDays": 84.0,
+      "nGenericDins": 38
+    },
+    {
+      "molecule": "Apixaban",
+      "province": "Saskatchewan",
+      "avgDays": 63.3,
+      "medianDays": 42.0,
+      "nGenericDins": 26
+    },
+    {
+      "molecule": "Apixaban",
+      "province": "Yukon",
+      "avgDays": 21.5,
+      "medianDays": 12.5,
+      "nGenericDins": 8
+    },
+    {
+      "molecule": "Atorvastatin",
+      "province": "Alberta",
+      "avgDays": 187.1,
+      "medianDays": 44.0,
+      "nGenericDins": 100
+    },
+    {
+      "molecule": "Atorvastatin",
+      "province": "British Columbia",
+      "avgDays": 244.7,
+      "medianDays": 46.0,
+      "nGenericDins": 100
+    },
+    {
+      "molecule": "Atorvastatin",
+      "province": "Manitoba",
+      "avgDays": 551.9,
+      "medianDays": 205.0,
+      "nGenericDins": 92
+    },
+    {
+      "molecule": "Atorvastatin",
+      "province": "New Brunswick",
+      "avgDays": 308.4,
+      "medianDays": 196.0,
+      "nGenericDins": 96
+    },
+    {
+      "molecule": "Atorvastatin",
+      "province": "Newfoundland and Labrador",
+      "avgDays": 272.2,
+      "medianDays": 84.0,
+      "nGenericDins": 92
+    },
+    {
+      "molecule": "Atorvastatin",
+      "province": "Nova Scotia",
+      "avgDays": 293.1,
+      "medianDays": 112.0,
+      "nGenericDins": 88
+    },
+    {
+      "molecule": "Atorvastatin",
+      "province": "Ontario",
+      "avgDays": 191.2,
+      "medianDays": 72.0,
+      "nGenericDins": 96
+    },
+    {
+      "molecule": "Atorvastatin",
+      "province": "Prince Edward Island",
+      "avgDays": 509.9,
+      "medianDays": 512.0,
+      "nGenericDins": 96
+    },
+    {
+      "molecule": "Atorvastatin",
+      "province": "Quebec",
+      "avgDays": 1011.3,
+      "medianDays": 450.0,
+      "nGenericDins": 108
+    },
+    {
+      "molecule": "Atorvastatin",
+      "province": "Saskatchewan",
+      "avgDays": 216.3,
+      "medianDays": 104.0,
+      "nGenericDins": 104
+    },
+    {
+      "molecule": "Atorvastatin",
+      "province": "Yukon",
+      "avgDays": 1515.9,
+      "medianDays": 1542.0,
+      "nGenericDins": 36
+    },
+    {
+      "molecule": "Dimethyl fumarate",
+      "province": "Alberta",
+      "avgDays": 223.9,
+      "medianDays": 120.0,
+      "nGenericDins": 12
+    },
+    {
+      "molecule": "Dimethyl fumarate",
+      "province": "British Columbia",
+      "avgDays": 86.9,
+      "medianDays": 94.0,
+      "nGenericDins": 16
+    },
+    {
+      "molecule": "Dimethyl fumarate",
+      "province": "Manitoba",
+      "avgDays": 133.0,
+      "medianDays": 143.0,
+      "nGenericDins": 16
+    },
+    {
+      "molecule": "Dimethyl fumarate",
+      "province": "New Brunswick",
+      "avgDays": 48.2,
+      "medianDays": 28.0,
+      "nGenericDins": 16
+    },
+    {
+      "molecule": "Dimethyl fumarate",
+      "province": "Newfoundland and Labrador",
+      "avgDays": 44.4,
+      "medianDays": 28.0,
+      "nGenericDins": 16
+    },
+    {
+      "molecule": "Dimethyl fumarate",
+      "province": "Nova Scotia",
+      "avgDays": 48.0,
+      "medianDays": 35.0,
+      "nGenericDins": 16
+    },
+    {
+      "molecule": "Dimethyl fumarate",
+      "province": "Ontario",
+      "avgDays": 95.2,
+      "medianDays": 56.5,
+      "nGenericDins": 16
+    },
+    {
+      "molecule": "Dimethyl fumarate",
+      "province": "Prince Edward Island",
+      "avgDays": 44.1,
+      "medianDays": 28.0,
+      "nGenericDins": 16
+    },
+    {
+      "molecule": "Dimethyl fumarate",
+      "province": "Quebec",
+      "avgDays": 80.8,
+      "medianDays": 72.0,
+      "nGenericDins": 16
+    },
+    {
+      "molecule": "Dimethyl fumarate",
+      "province": "Saskatchewan",
+      "avgDays": 55.4,
+      "medianDays": 58.0,
+      "nGenericDins": 16
+    },
+    {
+      "molecule": "Dimethyl fumarate",
+      "province": "Yukon",
+      "avgDays": 94.5,
+      "medianDays": 94.5,
+      "nGenericDins": 4
+    },
+    {
+      "molecule": "Lenalidomide",
+      "province": "Manitoba",
+      "avgDays": 83.5,
+      "medianDays": 85.0,
+      "nGenericDins": 24
+    },
+    {
+      "molecule": "Lenalidomide",
+      "province": "New Brunswick",
+      "avgDays": 47.0,
+      "medianDays": 39.5,
+      "nGenericDins": 36
+    },
+    {
+      "molecule": "Lenalidomide",
+      "province": "Newfoundland and Labrador",
+      "avgDays": 67.3,
+      "medianDays": 52.0,
+      "nGenericDins": 36
+    },
+    {
+      "molecule": "Lenalidomide",
+      "province": "Nova Scotia",
+      "avgDays": 51.7,
+      "medianDays": 41.0,
+      "nGenericDins": 36
+    },
+    {
+      "molecule": "Lenalidomide",
+      "province": "Ontario",
+      "avgDays": 26.5,
+      "medianDays": 28.5,
+      "nGenericDins": 36
+    },
+    {
+      "molecule": "Lenalidomide",
+      "province": "Prince Edward Island",
+      "avgDays": 165.8,
+      "medianDays": 80.0,
+      "nGenericDins": 36
+    },
+    {
+      "molecule": "Lenalidomide",
+      "province": "Quebec",
+      "avgDays": 68.2,
+      "medianDays": 70.0,
+      "nGenericDins": 36
+    },
+    {
+      "molecule": "Lenalidomide",
+      "province": "Yukon",
+      "avgDays": 690.8,
+      "medianDays": 762.0,
+      "nGenericDins": 36
+    },
+    {
+      "molecule": "Rosuvastatin",
+      "province": "Alberta",
+      "avgDays": 138.2,
+      "medianDays": 78.0,
+      "nGenericDins": 84
+    },
+    {
+      "molecule": "Rosuvastatin",
+      "province": "British Columbia",
+      "avgDays": 280.2,
+      "medianDays": 52.0,
+      "nGenericDins": 91
+    },
+    {
+      "molecule": "Rosuvastatin",
+      "province": "Manitoba",
+      "avgDays": 790.6,
+      "medianDays": 348.0,
+      "nGenericDins": 75
+    },
+    {
+      "molecule": "Rosuvastatin",
+      "province": "New Brunswick",
+      "avgDays": 314.9,
+      "medianDays": 160.0,
+      "nGenericDins": 76
+    },
+    {
+      "molecule": "Rosuvastatin",
+      "province": "Newfoundland and Labrador",
+      "avgDays": 286.0,
+      "medianDays": 111.0,
+      "nGenericDins": 68
+    },
+    {
+      "molecule": "Rosuvastatin",
+      "province": "Nova Scotia",
+      "avgDays": 267.0,
+      "medianDays": 110.0,
+      "nGenericDins": 69
+    },
+    {
+      "molecule": "Rosuvastatin",
+      "province": "Ontario",
+      "avgDays": 274.8,
+      "medianDays": 75.0,
+      "nGenericDins": 80
+    },
+    {
+      "molecule": "Rosuvastatin",
+      "province": "Prince Edward Island",
+      "avgDays": 218.8,
+      "medianDays": 190.5,
+      "nGenericDins": 76
+    },
+    {
+      "molecule": "Rosuvastatin",
+      "province": "Quebec",
+      "avgDays": 1564.1,
+      "medianDays": 1756.0,
+      "nGenericDins": 102
+    },
+    {
+      "molecule": "Rosuvastatin",
+      "province": "Saskatchewan",
+      "avgDays": 133.4,
+      "medianDays": 47.0,
+      "nGenericDins": 80
+    },
+    {
+      "molecule": "Rosuvastatin",
+      "province": "Yukon",
+      "avgDays": 962.4,
+      "medianDays": 875.5,
+      "nGenericDins": 40
+    },
+    {
+      "molecule": "Sitagliptin",
+      "province": "Alberta",
+      "avgDays": 107.8,
+      "medianDays": 95.0,
+      "nGenericDins": 30
+    },
+    {
+      "molecule": "Sitagliptin",
+      "province": "Manitoba",
+      "avgDays": 103.8,
+      "medianDays": 86.0,
+      "nGenericDins": 18
+    },
+    {
+      "molecule": "Sitagliptin",
+      "province": "New Brunswick",
+      "avgDays": 71.6,
+      "medianDays": 55.0,
+      "nGenericDins": 30
+    },
+    {
+      "molecule": "Sitagliptin",
+      "province": "Newfoundland and Labrador",
+      "avgDays": 93.3,
+      "medianDays": 52.5,
+      "nGenericDins": 30
+    },
+    {
+      "molecule": "Sitagliptin",
+      "province": "Nova Scotia",
+      "avgDays": 68.9,
+      "medianDays": 48.0,
+      "nGenericDins": 30
+    },
+    {
+      "molecule": "Sitagliptin",
+      "province": "Ontario",
+      "avgDays": 85.8,
+      "medianDays": 80.0,
+      "nGenericDins": 30
+    },
+    {
+      "molecule": "Sitagliptin",
+      "province": "Prince Edward Island",
+      "avgDays": 45.2,
+      "medianDays": 23.5,
+      "nGenericDins": 30
+    },
+    {
+      "molecule": "Sitagliptin",
+      "province": "Quebec",
+      "avgDays": 106.4,
+      "medianDays": 97.0,
+      "nGenericDins": 36
+    },
+    {
+      "molecule": "Sitagliptin",
+      "province": "Saskatchewan",
+      "avgDays": 71.2,
+      "medianDays": 62.0,
+      "nGenericDins": 30
+    },
+    {
+      "molecule": "Sitagliptin",
+      "province": "Yukon",
+      "avgDays": 221.2,
+      "medianDays": 253.0,
+      "nGenericDins": 21
+    }
+  ],
+  "staircase": {
+    "Apixaban": {
+      "Alberta": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2022-11-01"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2022-12-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-02-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-05-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2023-07-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2024-03-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2024-09-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2025-02-01"
+        }
+      ],
+      "British Columbia": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2022-11-03"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2023-03-02"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-09-07"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2024-01-04"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2024-07-04"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2025-04-03"
+        }
+      ],
+      "Manitoba": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2022-09-20"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2022-11-22"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-01-24"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-06-22"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2023-10-26"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2024-02-22"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2024-11-07"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2025-02-25"
+        }
+      ],
+      "New Brunswick": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2022-07-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2022-11-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-01-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-03-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2023-08-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2024-02-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2025-01-01"
+        }
+      ],
+      "Newfoundland and Labrador": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2022-08-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2022-11-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2022-12-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-01-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2023-03-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2023-07-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2024-01-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2025-01-01"
+        }
+      ],
+      "Nova Scotia": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2022-07-11"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2022-11-07"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2022-12-12"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-01-09"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2023-03-06"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2023-04-10"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2023-07-10"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2024-01-08"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2025-01-06"
+        }
+      ],
+      "Ontario": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2022-08-31"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2022-11-30"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2022-12-21"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-01-31"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2023-07-31"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2024-01-31"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2024-08-30"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2024-10-31"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2024-12-30"
+        }
+      ],
+      "Prince Edward Island": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2022-07-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2022-10-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2022-12-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-02-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2023-06-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2023-12-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2024-12-01"
+        }
+      ],
+      "Quebec": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2022-11-09"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2022-12-14"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-02-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-03-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2023-05-25"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2023-08-16"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2024-03-06"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2024-07-04"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2025-02-05"
+        }
+      ],
+      "Saskatchewan": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2022-09-01"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2022-11-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-01-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-02-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2023-12-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2024-01-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2024-08-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2025-01-01"
+        }
+      ],
+      "Yukon": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2022-08-09"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2022-10-03"
+        }
+      ]
+    },
+    "Atorvastatin": {
+      "Alberta": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2010-07-01"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2011-12-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2012-12-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2013-06-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2013-09-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2014-08-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2015-10-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2017-06-01"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2019-12-01"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2020-05-01"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2020-06-01"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2020-11-01"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2020-12-01"
+        },
+        {
+          "rank": 14,
+          "pct": 25.0,
+          "date": "2021-08-01"
+        },
+        {
+          "rank": 15,
+          "pct": 25.0,
+          "date": "2021-10-01"
+        },
+        {
+          "rank": 16,
+          "pct": 25.0,
+          "date": "2022-02-01"
+        },
+        {
+          "rank": 17,
+          "pct": 25.0,
+          "date": "2022-03-01"
+        },
+        {
+          "rank": 18,
+          "pct": 25.0,
+          "date": "2022-05-01"
+        },
+        {
+          "rank": 19,
+          "pct": 25.0,
+          "date": "2022-11-01"
+        },
+        {
+          "rank": 20,
+          "pct": 25.0,
+          "date": "2024-03-01"
+        }
+      ],
+      "British Columbia": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2010-06-04"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2010-06-11"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2011-07-04"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2011-11-25"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2012-04-02"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2013-04-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2013-10-08"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2014-11-06"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2015-04-01"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2015-11-05"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2017-09-07"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2018-04-01"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2019-11-07"
+        },
+        {
+          "rank": 14,
+          "pct": 25.0,
+          "date": "2020-05-07"
+        },
+        {
+          "rank": 15,
+          "pct": 25.0,
+          "date": "2020-12-03"
+        },
+        {
+          "rank": 16,
+          "pct": 25.0,
+          "date": "2021-07-01"
+        },
+        {
+          "rank": 17,
+          "pct": 25.0,
+          "date": "2021-09-02"
+        },
+        {
+          "rank": 18,
+          "pct": 25.0,
+          "date": "2021-12-02"
+        },
+        {
+          "rank": 19,
+          "pct": 25.0,
+          "date": "2022-01-06"
+        },
+        {
+          "rank": 20,
+          "pct": 25.0,
+          "date": "2022-05-05"
+        },
+        {
+          "rank": 21,
+          "pct": 25.0,
+          "date": "2022-10-06"
+        },
+        {
+          "rank": 22,
+          "pct": 25.0,
+          "date": "2024-02-01"
+        }
+      ],
+      "Manitoba": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2010-10-14"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2013-01-21"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2013-04-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2013-10-17"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2014-10-16"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2015-10-22"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2017-07-19"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2020-03-02"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2020-07-16"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2021-01-21"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2021-11-25"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2022-01-25"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2022-02-24"
+        },
+        {
+          "rank": 14,
+          "pct": 25.0,
+          "date": "2022-07-21"
+        },
+        {
+          "rank": 15,
+          "pct": 25.0,
+          "date": "2023-01-24"
+        },
+        {
+          "rank": 16,
+          "pct": 25.0,
+          "date": "2024-04-01"
+        }
+      ],
+      "New Brunswick": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2010-08-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2010-12-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2012-03-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2013-08-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2013-10-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2014-04-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2014-11-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2015-05-01"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2015-11-01"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2018-12-01"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2020-01-01"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2020-04-01"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2020-06-01"
+        },
+        {
+          "rank": 14,
+          "pct": 25.0,
+          "date": "2020-09-01"
+        },
+        {
+          "rank": 15,
+          "pct": 25.0,
+          "date": "2021-10-01"
+        },
+        {
+          "rank": 16,
+          "pct": 25.0,
+          "date": "2022-01-01"
+        },
+        {
+          "rank": 17,
+          "pct": 25.0,
+          "date": "2022-02-01"
+        },
+        {
+          "rank": 18,
+          "pct": 25.0,
+          "date": "2022-04-01"
+        },
+        {
+          "rank": 19,
+          "pct": 25.0,
+          "date": "2022-05-01"
+        },
+        {
+          "rank": 20,
+          "pct": 25.0,
+          "date": "2023-07-01"
+        },
+        {
+          "rank": 21,
+          "pct": 25.0,
+          "date": "2024-03-01"
+        }
+      ],
+      "Newfoundland and Labrador": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2010-08-11"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2011-04-15"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2012-04-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2013-10-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2014-02-06"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2014-11-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2015-09-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2016-03-01"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2018-12-01"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2020-01-01"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2020-04-01"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2020-06-01"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2021-01-01"
+        },
+        {
+          "rank": 14,
+          "pct": 25.0,
+          "date": "2022-01-01"
+        },
+        {
+          "rank": 15,
+          "pct": 25.0,
+          "date": "2022-02-01"
+        },
+        {
+          "rank": 16,
+          "pct": 25.0,
+          "date": "2022-06-01"
+        },
+        {
+          "rank": 17,
+          "pct": 25.0,
+          "date": "2022-12-01"
+        },
+        {
+          "rank": 18,
+          "pct": 25.0,
+          "date": "2023-09-01"
+        },
+        {
+          "rank": 19,
+          "pct": 25.0,
+          "date": "2024-02-01"
+        }
+      ],
+      "Nova Scotia": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2010-09-08"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2012-02-06"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2013-07-08"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2014-08-11"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2014-11-10"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2015-09-07"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2016-04-11"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2019-02-11"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2020-01-06"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2020-04-01"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2020-06-08"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2022-02-07"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2022-05-09"
+        },
+        {
+          "rank": 14,
+          "pct": 25.0,
+          "date": "2023-07-10"
+        },
+        {
+          "rank": 15,
+          "pct": 25.0,
+          "date": "2024-02-12"
+        },
+        {
+          "rank": 16,
+          "pct": 25.0,
+          "date": "2024-08-12"
+        }
+      ],
+      "Ontario": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2010-06-18"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2010-07-20"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2012-01-19"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2012-12-21"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2013-06-27"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2013-09-27"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2014-07-30"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2015-10-29"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2016-10-27"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2019-12-20"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2020-04-30"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2020-06-30"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2020-09-30"
+        },
+        {
+          "rank": 14,
+          "pct": 25.0,
+          "date": "2020-11-30"
+        },
+        {
+          "rank": 15,
+          "pct": 25.0,
+          "date": "2021-08-31"
+        },
+        {
+          "rank": 16,
+          "pct": 25.0,
+          "date": "2021-09-30"
+        },
+        {
+          "rank": 17,
+          "pct": 25.0,
+          "date": "2021-12-17"
+        },
+        {
+          "rank": 18,
+          "pct": 25.0,
+          "date": "2022-02-28"
+        },
+        {
+          "rank": 19,
+          "pct": 25.0,
+          "date": "2022-05-31"
+        },
+        {
+          "rank": 20,
+          "pct": 25.0,
+          "date": "2022-11-30"
+        },
+        {
+          "rank": 21,
+          "pct": 25.0,
+          "date": "2024-02-29"
+        }
+      ],
+      "Prince Edward Island": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2012-10-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2013-05-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2013-09-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2014-12-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2015-11-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2018-11-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2020-01-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2020-05-01"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2020-10-01"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2020-12-01"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2021-10-01"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2021-12-01"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2022-01-01"
+        },
+        {
+          "rank": 14,
+          "pct": 25.0,
+          "date": "2022-04-01"
+        },
+        {
+          "rank": 15,
+          "pct": 25.0,
+          "date": "2023-05-01"
+        },
+        {
+          "rank": 16,
+          "pct": 25.0,
+          "date": "2024-02-01"
+        }
+      ],
+      "Quebec": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2018-04-03"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2018-05-24"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2018-11-15"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2019-12-18"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2020-04-29"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2020-05-27"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2020-07-08"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2020-08-19"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2020-09-30"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2020-11-11"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2021-03-03"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2021-12-15"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2022-03-02"
+        },
+        {
+          "rank": 14,
+          "pct": 25.0,
+          "date": "2022-04-13"
+        },
+        {
+          "rank": 15,
+          "pct": 25.0,
+          "date": "2022-05-26"
+        },
+        {
+          "rank": 16,
+          "pct": 25.0,
+          "date": "2022-12-14"
+        },
+        {
+          "rank": 17,
+          "pct": 25.0,
+          "date": "2024-04-11"
+        }
+      ],
+      "Saskatchewan": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2010-09-01"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2011-12-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2013-01-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2013-05-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2013-08-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2014-08-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2015-09-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2018-11-01"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2019-12-01"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2020-04-01"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2020-06-01"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2020-10-01"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2020-12-01"
+        },
+        {
+          "rank": 14,
+          "pct": 25.0,
+          "date": "2021-09-01"
+        },
+        {
+          "rank": 15,
+          "pct": 25.0,
+          "date": "2021-12-01"
+        },
+        {
+          "rank": 16,
+          "pct": 25.0,
+          "date": "2022-01-01"
+        },
+        {
+          "rank": 17,
+          "pct": 25.0,
+          "date": "2022-02-01"
+        },
+        {
+          "rank": 18,
+          "pct": 25.0,
+          "date": "2022-05-01"
+        },
+        {
+          "rank": 19,
+          "pct": 25.0,
+          "date": "2022-11-01"
+        },
+        {
+          "rank": 20,
+          "pct": 25.0,
+          "date": "2024-02-01"
+        }
+      ],
+      "Yukon": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2014-08-08"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2015-01-05"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2018-03-05"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2018-04-02"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2018-12-04"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2019-02-05"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2023-06-09"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2025-06-04"
+        }
+      ]
+    },
+    "Dimethyl fumarate": {
+      "Alberta": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2022-02-01"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2022-03-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2022-05-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2022-11-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2023-03-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2023-07-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2024-09-01"
+        }
+      ],
+      "British Columbia": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2022-01-06"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2024-08-01"
+        }
+      ],
+      "Manitoba": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2022-02-24"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2024-08-27"
+        }
+      ],
+      "New Brunswick": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2021-11-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2021-12-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2022-02-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2024-09-01"
+        }
+      ],
+      "Newfoundland and Labrador": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2021-11-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2021-12-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2022-01-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2024-09-01"
+        }
+      ],
+      "Nova Scotia": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2021-11-08"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2022-02-07"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2024-08-12"
+        }
+      ],
+      "Ontario": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2021-11-01"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2021-12-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2021-12-17"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2022-11-30"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2024-08-30"
+        }
+      ],
+      "Prince Edward Island": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2021-11-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2021-12-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2022-01-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2022-05-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2024-07-01"
+        }
+      ],
+      "Quebec": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2021-12-15"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2022-02-02"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2024-09-26"
+        }
+      ],
+      "Saskatchewan": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2021-12-01"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2024-08-01"
+        }
+      ],
+      "Yukon": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2021-11-05"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2022-03-10"
+        }
+      ]
+    },
+    "Lenalidomide": {
+      "Manitoba": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2021-11-25"
+        }
+      ],
+      "New Brunswick": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2021-10-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2021-11-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2022-05-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2022-08-01"
+        }
+      ],
+      "Newfoundland and Labrador": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2021-10-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2021-11-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2021-12-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2022-07-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2022-08-01"
+        }
+      ],
+      "Nova Scotia": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2021-10-12"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2022-05-09"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2022-08-08"
+        }
+      ],
+      "Ontario": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2021-10-01"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2022-03-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2022-07-01"
+        }
+      ],
+      "Prince Edward Island": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2021-09-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2021-10-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2022-05-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2022-09-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2022-12-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2022-12-12"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2023-10-01"
+        }
+      ],
+      "Quebec": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2021-11-10"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2022-04-13"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2022-08-17"
+        }
+      ],
+      "Yukon": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2023-10-06"
+        }
+      ]
+    },
+    "Rosuvastatin": {
+      "Alberta": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2012-06-01"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2012-12-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2013-09-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2013-12-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2014-02-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2014-03-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2016-05-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2019-08-01"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2020-09-01"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2021-05-01"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2021-11-01"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2022-05-01"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2023-12-01"
+        }
+      ],
+      "British Columbia": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2012-04-02"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2012-04-03"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2013-04-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2013-10-08"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2013-11-30"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2014-04-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2015-04-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2016-04-01"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2017-04-06"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2018-04-01"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2019-07-04"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2021-04-01"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2021-08-05"
+        },
+        {
+          "rank": 14,
+          "pct": 25.0,
+          "date": "2021-10-07"
+        },
+        {
+          "rank": 15,
+          "pct": 25.0,
+          "date": "2023-11-02"
+        }
+      ],
+      "Manitoba": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2012-09-24"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2013-01-21"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2013-07-17"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2014-01-23"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2014-04-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2014-10-16"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2017-01-25"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2020-03-02"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2021-08-05"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2022-01-25"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2023-01-24"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2023-02-23"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2023-04-01"
+        },
+        {
+          "rank": 14,
+          "pct": 25.0,
+          "date": "2023-10-26"
+        },
+        {
+          "rank": 15,
+          "pct": 25.0,
+          "date": "2024-02-22"
+        },
+        {
+          "rank": 16,
+          "pct": 25.0,
+          "date": "2024-08-27"
+        }
+      ],
+      "New Brunswick": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2012-06-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2013-03-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2013-09-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2013-12-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2014-01-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2014-03-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2014-04-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2014-09-01"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2017-04-01"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2017-05-01"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2019-10-01"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2020-10-01"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2021-04-01"
+        },
+        {
+          "rank": 14,
+          "pct": 25.0,
+          "date": "2021-10-01"
+        },
+        {
+          "rank": 15,
+          "pct": 25.0,
+          "date": "2023-07-01"
+        }
+      ],
+      "Newfoundland and Labrador": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2012-05-12"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2013-10-21"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2013-12-13"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2014-02-06"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2014-04-08"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2014-06-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2014-07-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2017-02-01"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2019-09-01"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2020-10-01"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2021-04-01"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2021-05-01"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2022-12-01"
+        }
+      ],
+      "Nova Scotia": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2012-04-09"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2012-05-07"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2013-03-11"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2013-10-07"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2013-11-12"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2014-02-10"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2014-04-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2014-08-11"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2016-11-07"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2019-07-08"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2021-04-12"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2023-06-01"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2023-09-11"
+        }
+      ],
+      "Ontario": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2012-05-29"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2012-12-21"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2013-08-29"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2014-01-30"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2014-04-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2016-04-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2016-05-31"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2019-07-31"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2020-06-30"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2020-09-30"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2021-04-30"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2021-10-29"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2022-01-31"
+        },
+        {
+          "rank": 14,
+          "pct": 25.0,
+          "date": "2024-01-31"
+        }
+      ],
+      "Prince Edward Island": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2012-10-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2013-05-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2013-12-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2014-04-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2014-08-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2017-01-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2019-06-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2021-03-01"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2021-10-01"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2023-06-01"
+        }
+      ],
+      "Quebec": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2018-04-03"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2018-08-16"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2018-09-27"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2019-10-02"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2019-11-14"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2020-04-29"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2020-05-27"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2020-08-19"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2020-09-30"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2020-11-11"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2021-04-14"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2022-03-02"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2023-09-27"
+        }
+      ],
+      "Saskatchewan": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2012-05-01"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2013-01-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2013-09-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2013-12-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2014-02-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2014-05-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2016-12-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2019-07-01"
+        },
+        {
+          "rank": 9,
+          "pct": 25.0,
+          "date": "2021-04-01"
+        },
+        {
+          "rank": 10,
+          "pct": 25.0,
+          "date": "2021-10-01"
+        },
+        {
+          "rank": 11,
+          "pct": 25.0,
+          "date": "2021-11-01"
+        },
+        {
+          "rank": 12,
+          "pct": 25.0,
+          "date": "2022-11-01"
+        },
+        {
+          "rank": 13,
+          "pct": 25.0,
+          "date": "2024-07-01"
+        }
+      ],
+      "Yukon": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2014-08-08"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2020-03-06"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2020-06-12"
+        }
+      ]
+    },
+    "Sitagliptin": {
+      "Alberta": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2023-03-01"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2023-05-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-08-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2024-05-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2025-03-01"
+        }
+      ],
+      "Manitoba": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2023-01-24"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2023-04-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-06-22"
+        }
+      ],
+      "New Brunswick": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2022-12-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2023-03-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-05-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-07-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2024-04-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2025-02-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2025-03-01"
+        }
+      ],
+      "Newfoundland and Labrador": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2022-12-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2023-03-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-06-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-07-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2023-11-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2024-04-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2025-01-01"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2025-02-01"
+        }
+      ],
+      "Nova Scotia": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2022-12-12"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2023-02-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-04-10"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-05-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2023-09-11"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2024-03-11"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2025-01-06"
+        },
+        {
+          "rank": 8,
+          "pct": 25.0,
+          "date": "2025-02-10"
+        }
+      ],
+      "Ontario": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2022-12-21"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2023-03-31"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-04-28"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-07-31"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2024-03-28"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2025-01-31"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2025-02-28"
+        }
+      ],
+      "Prince Edward Island": [
+        {
+          "rank": 1,
+          "pct": 25.0,
+          "date": "2022-11-01"
+        },
+        {
+          "rank": 2,
+          "pct": 25.0,
+          "date": "2023-02-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-04-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-06-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2024-04-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2024-12-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2025-01-01"
+        }
+      ],
+      "Quebec": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2023-02-01"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2023-04-13"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-05-25"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-08-16"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2024-03-06"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2024-05-23"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2025-03-06"
+        }
+      ],
+      "Saskatchewan": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2023-01-01"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2023-02-01"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-03-01"
+        },
+        {
+          "rank": 4,
+          "pct": 25.0,
+          "date": "2023-05-01"
+        },
+        {
+          "rank": 5,
+          "pct": 25.0,
+          "date": "2023-07-01"
+        },
+        {
+          "rank": 6,
+          "pct": 25.0,
+          "date": "2024-04-01"
+        },
+        {
+          "rank": 7,
+          "pct": 25.0,
+          "date": "2025-03-01"
+        }
+      ],
+      "Yukon": [
+        {
+          "rank": 1,
+          "pct": 75.0,
+          "date": "2023-03-07"
+        },
+        {
+          "rank": 2,
+          "pct": 50.0,
+          "date": "2023-06-09"
+        },
+        {
+          "rank": 3,
+          "pct": 25.0,
+          "date": "2023-10-06"
+        }
+      ]
+    }
+  },
+  "heatmap": [
+    {
+      "province": "Newfoundland and Labrador",
+      "values": {
+        "Apixaban": 54.1,
+        "Atorvastatin": 272.2,
+        "Dimethyl fumarate": 44.4,
+        "Lenalidomide": 67.3,
+        "Rosuvastatin": 286.0,
+        "Sitagliptin": 93.3
+      }
+    },
+    {
+      "province": "Prince Edward Island",
+      "values": {
+        "Apixaban": 30.4,
+        "Atorvastatin": 509.9,
+        "Dimethyl fumarate": 44.1,
+        "Lenalidomide": 165.8,
+        "Rosuvastatin": 218.8,
+        "Sitagliptin": 45.2
+      }
+    },
+    {
+      "province": "Nova Scotia",
+      "values": {
+        "Apixaban": 83.4,
+        "Atorvastatin": 293.1,
+        "Dimethyl fumarate": 48.0,
+        "Lenalidomide": 51.7,
+        "Rosuvastatin": 267.0,
+        "Sitagliptin": 68.9
+      }
+    },
+    {
+      "province": "New Brunswick",
+      "values": {
+        "Apixaban": 55.3,
+        "Atorvastatin": 308.4,
+        "Dimethyl fumarate": 48.2,
+        "Lenalidomide": 47.0,
+        "Rosuvastatin": 314.9,
+        "Sitagliptin": 71.6
+      }
+    },
+    {
+      "province": "Quebec",
+      "values": {
+        "Apixaban": 94.1,
+        "Atorvastatin": 1011.3,
+        "Dimethyl fumarate": 80.8,
+        "Lenalidomide": 68.2,
+        "Rosuvastatin": 1564.1,
+        "Sitagliptin": 106.4
+      }
+    },
+    {
+      "province": "Ontario",
+      "values": {
+        "Apixaban": 118.6,
+        "Atorvastatin": 191.2,
+        "Dimethyl fumarate": 95.2,
+        "Lenalidomide": 26.5,
+        "Rosuvastatin": 274.8,
+        "Sitagliptin": 85.8
+      }
+    },
+    {
+      "province": "Manitoba",
+      "values": {
+        "Apixaban": 173.6,
+        "Atorvastatin": 551.9,
+        "Dimethyl fumarate": 133.0,
+        "Lenalidomide": 83.5,
+        "Rosuvastatin": 790.6,
+        "Sitagliptin": 103.8
+      }
+    },
+    {
+      "province": "Saskatchewan",
+      "values": {
+        "Apixaban": 63.3,
+        "Atorvastatin": 216.3,
+        "Dimethyl fumarate": 55.4,
+        "Lenalidomide": null,
+        "Rosuvastatin": 133.4,
+        "Sitagliptin": 71.2
+      }
+    },
+    {
+      "province": "Alberta",
+      "values": {
+        "Apixaban": 85.0,
+        "Atorvastatin": 187.1,
+        "Dimethyl fumarate": 223.9,
+        "Lenalidomide": null,
+        "Rosuvastatin": 138.2,
+        "Sitagliptin": 107.8
+      }
+    },
+    {
+      "province": "British Columbia",
+      "values": {
+        "Apixaban": 83.5,
+        "Atorvastatin": 244.7,
+        "Dimethyl fumarate": 86.9,
+        "Lenalidomide": null,
+        "Rosuvastatin": 280.2,
+        "Sitagliptin": null
+      }
+    },
+    {
+      "province": "Yukon",
+      "values": {
+        "Apixaban": 21.5,
+        "Atorvastatin": 1515.9,
+        "Dimethyl fumarate": 94.5,
+        "Lenalidomide": 690.8,
+        "Rosuvastatin": 962.4,
+        "Sitagliptin": 221.2
+      }
+    }
+  ],
+  "timeline": {
+    "Apixaban": [
+      {
+        "monthsSinceFirst": 0.0,
+        "cumulativeDins": 2
+      },
+      {
+        "monthsSinceFirst": 3.0,
+        "cumulativeDins": 4
+      },
+      {
+        "monthsSinceFirst": 3.1,
+        "cumulativeDins": 14
+      },
+      {
+        "monthsSinceFirst": 3.1,
+        "cumulativeDins": 16
+      },
+      {
+        "monthsSinceFirst": 3.2,
+        "cumulativeDins": 18
+      },
+      {
+        "monthsSinceFirst": 3.3,
+        "cumulativeDins": 20
+      },
+      {
+        "monthsSinceFirst": 3.5,
+        "cumulativeDins": 22
+      },
+      {
+        "monthsSinceFirst": 3.5,
+        "cumulativeDins": 24
+      },
+      {
+        "monthsSinceFirst": 4.3,
+        "cumulativeDins": 27
+      },
+      {
+        "monthsSinceFirst": 4.4,
+        "cumulativeDins": 29
+      },
+      {
+        "monthsSinceFirst": 5.3,
+        "cumulativeDins": 31
+      },
+      {
+        "monthsSinceFirst": 9.9,
+        "cumulativeDins": 32
+      },
+      {
+        "monthsSinceFirst": 15.1,
+        "cumulativeDins": 34
+      },
+      {
+        "monthsSinceFirst": 22.1,
+        "cumulativeDins": 36
+      },
+      {
+        "monthsSinceFirst": 28.6,
+        "cumulativeDins": 38
+      }
+    ],
+    "Atorvastatin": [
+      {
+        "monthsSinceFirst": 0.0,
+        "cumulativeDins": 24
+      },
+      {
+        "monthsSinceFirst": 0.0,
+        "cumulativeDins": 32
+      },
+      {
+        "monthsSinceFirst": 7.0,
+        "cumulativeDins": 35
+      },
+      {
+        "monthsSinceFirst": 17.0,
+        "cumulativeDins": 39
+      },
+      {
+        "monthsSinceFirst": 25.3,
+        "cumulativeDins": 43
+      },
+      {
+        "monthsSinceFirst": 27.8,
+        "cumulativeDins": 47
+      },
+      {
+        "monthsSinceFirst": 34.2,
+        "cumulativeDins": 51
+      },
+      {
+        "monthsSinceFirst": 36.8,
+        "cumulativeDins": 55
+      },
+      {
+        "monthsSinceFirst": 46.0,
+        "cumulativeDins": 59
+      },
+      {
+        "monthsSinceFirst": 48.5,
+        "cumulativeDins": 63
+      },
+      {
+        "monthsSinceFirst": 61.1,
+        "cumulativeDins": 67
+      },
+      {
+        "monthsSinceFirst": 83.8,
+        "cumulativeDins": 69
+      },
+      {
+        "monthsSinceFirst": 93.6,
+        "cumulativeDins": 73
+      },
+      {
+        "monthsSinceFirst": 95.9,
+        "cumulativeDins": 77
+      },
+      {
+        "monthsSinceFirst": 100.2,
+        "cumulativeDins": 80
+      },
+      {
+        "monthsSinceFirst": 100.3,
+        "cumulativeDins": 81
+      },
+      {
+        "monthsSinceFirst": 100.6,
+        "cumulativeDins": 83
+      },
+      {
+        "monthsSinceFirst": 105.4,
+        "cumulativeDins": 86
+      },
+      {
+        "monthsSinceFirst": 109.6,
+        "cumulativeDins": 90
+      },
+      {
+        "monthsSinceFirst": 112.2,
+        "cumulativeDins": 94
+      },
+      {
+        "monthsSinceFirst": 113.0,
+        "cumulativeDins": 98
+      },
+      {
+        "monthsSinceFirst": 113.1,
+        "cumulativeDins": 99
+      },
+      {
+        "monthsSinceFirst": 113.1,
+        "cumulativeDins": 102
+      },
+      {
+        "monthsSinceFirst": 116.1,
+        "cumulativeDins": 105
+      },
+      {
+        "monthsSinceFirst": 119.1,
+        "cumulativeDins": 109
+      },
+      {
+        "monthsSinceFirst": 136.4,
+        "cumulativeDins": 110
+      },
+      {
+        "monthsSinceFirst": 138.2,
+        "cumulativeDins": 111
+      },
+      {
+        "monthsSinceFirst": 138.2,
+        "cumulativeDins": 114
+      },
+      {
+        "monthsSinceFirst": 140.5,
+        "cumulativeDins": 118
+      },
+      {
+        "monthsSinceFirst": 142.0,
+        "cumulativeDins": 121
+      },
+      {
+        "monthsSinceFirst": 148.0,
+        "cumulativeDins": 125
+      },
+      {
+        "monthsSinceFirst": 163.3,
+        "cumulativeDins": 126
+      }
+    ],
+    "Dimethyl fumarate": [
+      {
+        "monthsSinceFirst": 0.0,
+        "cumulativeDins": 10
+      },
+      {
+        "monthsSinceFirst": 0.1,
+        "cumulativeDins": 12
+      },
+      {
+        "monthsSinceFirst": 0.5,
+        "cumulativeDins": 13
+      },
+      {
+        "monthsSinceFirst": 0.6,
+        "cumulativeDins": 14
+      },
+      {
+        "monthsSinceFirst": 32.1,
+        "cumulativeDins": 16
+      }
+    ],
+    "Lenalidomide": [
+      {
+        "monthsSinceFirst": 0.0,
+        "cumulativeDins": 18
+      },
+      {
+        "monthsSinceFirst": 0.2,
+        "cumulativeDins": 24
+      },
+      {
+        "monthsSinceFirst": 5.1,
+        "cumulativeDins": 30
+      },
+      {
+        "monthsSinceFirst": 9.4,
+        "cumulativeDins": 36
+      }
+    ],
+    "Rosuvastatin": [
+      {
+        "monthsSinceFirst": 0.0,
+        "cumulativeDins": 15
+      },
+      {
+        "monthsSinceFirst": 0.0,
+        "cumulativeDins": 19
+      },
+      {
+        "monthsSinceFirst": 0.6,
+        "cumulativeDins": 27
+      },
+      {
+        "monthsSinceFirst": 1.1,
+        "cumulativeDins": 28
+      },
+      {
+        "monthsSinceFirst": 2.9,
+        "cumulativeDins": 30
+      },
+      {
+        "monthsSinceFirst": 3.0,
+        "cumulativeDins": 32
+      },
+      {
+        "monthsSinceFirst": 3.9,
+        "cumulativeDins": 36
+      },
+      {
+        "monthsSinceFirst": 4.1,
+        "cumulativeDins": 40
+      },
+      {
+        "monthsSinceFirst": 6.3,
+        "cumulativeDins": 44
+      },
+      {
+        "monthsSinceFirst": 14.9,
+        "cumulativeDins": 48
+      },
+      {
+        "monthsSinceFirst": 15.6,
+        "cumulativeDins": 52
+      },
+      {
+        "monthsSinceFirst": 19.3,
+        "cumulativeDins": 56
+      },
+      {
+        "monthsSinceFirst": 20.4,
+        "cumulativeDins": 60
+      },
+      {
+        "monthsSinceFirst": 27.4,
+        "cumulativeDins": 64
+      },
+      {
+        "monthsSinceFirst": 44.5,
+        "cumulativeDins": 68
+      },
+      {
+        "monthsSinceFirst": 51.5,
+        "cumulativeDins": 71
+      },
+      {
+        "monthsSinceFirst": 51.5,
+        "cumulativeDins": 75
+      },
+      {
+        "monthsSinceFirst": 81.4,
+        "cumulativeDins": 79
+      },
+      {
+        "monthsSinceFirst": 85.3,
+        "cumulativeDins": 82
+      },
+      {
+        "monthsSinceFirst": 86.2,
+        "cumulativeDins": 86
+      },
+      {
+        "monthsSinceFirst": 101.3,
+        "cumulativeDins": 90
+      },
+      {
+        "monthsSinceFirst": 106.8,
+        "cumulativeDins": 94
+      },
+      {
+        "monthsSinceFirst": 107.2,
+        "cumulativeDins": 95
+      },
+      {
+        "monthsSinceFirst": 113.5,
+        "cumulativeDins": 98
+      },
+      {
+        "monthsSinceFirst": 114.9,
+        "cumulativeDins": 102
+      },
+      {
+        "monthsSinceFirst": 116.2,
+        "cumulativeDins": 103
+      },
+      {
+        "monthsSinceFirst": 137.9,
+        "cumulativeDins": 106
+      },
+      {
+        "monthsSinceFirst": 138.0,
+        "cumulativeDins": 107
+      }
+    ],
+    "Sitagliptin": [
+      {
+        "monthsSinceFirst": 0.0,
+        "cumulativeDins": 3
+      },
+      {
+        "monthsSinceFirst": 1.9,
+        "cumulativeDins": 12
+      },
+      {
+        "monthsSinceFirst": 2.6,
+        "cumulativeDins": 15
+      },
+      {
+        "monthsSinceFirst": 2.8,
+        "cumulativeDins": 17
+      },
+      {
+        "monthsSinceFirst": 2.9,
+        "cumulativeDins": 20
+      },
+      {
+        "monthsSinceFirst": 2.9,
+        "cumulativeDins": 21
+      },
+      {
+        "monthsSinceFirst": 6.1,
+        "cumulativeDins": 24
+      },
+      {
+        "monthsSinceFirst": 9.8,
+        "cumulativeDins": 27
+      },
+      {
+        "monthsSinceFirst": 12.8,
+        "cumulativeDins": 30
+      },
+      {
+        "monthsSinceFirst": 24.6,
+        "cumulativeDins": 33
+      },
+      {
+        "monthsSinceFirst": 25.3,
+        "cumulativeDins": 36
+      }
+    ]
+  },
+  "provinceOverall": [
+    {
+      "province": "Saskatchewan",
+      "abbr": "SK",
+      "avgDays": 147.5,
+      "n": 256
+    },
+    {
+      "province": "Alberta",
+      "abbr": "AB",
+      "avgDays": 151.5,
+      "n": 256
+    },
+    {
+      "province": "Ontario",
+      "abbr": "ON",
+      "avgDays": 169.6,
+      "n": 290
+    },
+    {
+      "province": "Nova Scotia",
+      "abbr": "NS",
+      "avgDays": 192.8,
+      "n": 265
+    },
+    {
+      "province": "Newfoundland and Labrador",
+      "abbr": "NL",
+      "avgDays": 193.4,
+      "n": 268
+    },
+    {
+      "province": "New Brunswick",
+      "abbr": "NB",
+      "avgDays": 212.8,
+      "n": 280
+    },
+    {
+      "province": "British Columbia",
+      "abbr": "BC",
+      "avgDays": 227.3,
+      "n": 237
+    },
+    {
+      "province": "Prince Edward Island",
+      "abbr": "PE",
+      "avgDays": 265.7,
+      "n": 280
+    },
+    {
+      "province": "Manitoba",
+      "abbr": "MB",
+      "avgDays": 478.0,
+      "n": 253
+    },
+    {
+      "province": "Quebec",
+      "abbr": "QC",
+      "avgDays": 821.3,
+      "n": 336
+    },
+    {
+      "province": "Yukon",
+      "abbr": "YT",
+      "avgDays": 849.2,
+      "n": 145
+    }
+  ],
+  "spending": [
+    {
+      "year": 2020,
+      "province": "Newfoundland and Labrador",
+      "perCapita": 297.6
+    },
+    {
+      "year": 2020,
+      "province": "Prince Edward Island",
+      "perCapita": 246.0
+    },
+    {
+      "year": 2020,
+      "province": "Nova Scotia",
+      "perCapita": 311.7
+    },
+    {
+      "year": 2020,
+      "province": "New Brunswick",
+      "perCapita": 361.5
+    },
+    {
+      "year": 2020,
+      "province": "Quebec",
+      "perCapita": 508.4
+    },
+    {
+      "year": 2020,
+      "province": "Ontario",
+      "perCapita": 467.0
+    },
+    {
+      "year": 2020,
+      "province": "Manitoba",
+      "perCapita": 277.0
+    },
+    {
+      "year": 2020,
+      "province": "Saskatchewan",
+      "perCapita": 376.0
+    },
+    {
+      "year": 2020,
+      "province": "Alberta",
+      "perCapita": 223.8
+    },
+    {
+      "year": 2020,
+      "province": "British Columbia",
+      "perCapita": 233.2
+    },
+    {
+      "year": 2020,
+      "province": "Yukon",
+      "perCapita": 282.4
+    },
+    {
+      "year": 2021,
+      "province": "Newfoundland and Labrador",
+      "perCapita": 318.2
+    },
+    {
+      "year": 2021,
+      "province": "Prince Edward Island",
+      "perCapita": 250.1
+    },
+    {
+      "year": 2021,
+      "province": "Nova Scotia",
+      "perCapita": 313.3
+    },
+    {
+      "year": 2021,
+      "province": "New Brunswick",
+      "perCapita": 372.5
+    },
+    {
+      "year": 2021,
+      "province": "Quebec",
+      "perCapita": 551.2
+    },
+    {
+      "year": 2021,
+      "province": "Ontario",
+      "perCapita": 503.8
+    },
+    {
+      "year": 2021,
+      "province": "Manitoba",
+      "perCapita": 297.1
+    },
+    {
+      "year": 2021,
+      "province": "Saskatchewan",
+      "perCapita": 414.9
+    },
+    {
+      "year": 2021,
+      "province": "Alberta",
+      "perCapita": 224.0
+    },
+    {
+      "year": 2021,
+      "province": "British Columbia",
+      "perCapita": 238.5
+    },
+    {
+      "year": 2021,
+      "province": "Yukon",
+      "perCapita": 286.6
+    },
+    {
+      "year": 2022,
+      "province": "Newfoundland and Labrador",
+      "perCapita": 327.1
+    },
+    {
+      "year": 2022,
+      "province": "Prince Edward Island",
+      "perCapita": 258.0
+    },
+    {
+      "year": 2022,
+      "province": "Nova Scotia",
+      "perCapita": 325.3
+    },
+    {
+      "year": 2022,
+      "province": "New Brunswick",
+      "perCapita": 390.8
+    },
+    {
+      "year": 2022,
+      "province": "Quebec",
+      "perCapita": 566.6
+    },
+    {
+      "year": 2022,
+      "province": "Ontario",
+      "perCapita": 528.5
+    },
+    {
+      "year": 2022,
+      "province": "Manitoba",
+      "perCapita": 320.7
+    },
+    {
+      "year": 2022,
+      "province": "Saskatchewan",
+      "perCapita": 452.9
+    },
+    {
+      "year": 2022,
+      "province": "Alberta",
+      "perCapita": 243.4
+    },
+    {
+      "year": 2022,
+      "province": "British Columbia",
+      "perCapita": 247.1
+    },
+    {
+      "year": 2022,
+      "province": "Yukon",
+      "perCapita": 288.8
+    },
+    {
+      "year": 2023,
+      "province": "Newfoundland and Labrador",
+      "perCapita": 346.3
+    },
+    {
+      "year": 2023,
+      "province": "Prince Edward Island",
+      "perCapita": 295.3
+    },
+    {
+      "year": 2023,
+      "province": "Nova Scotia",
+      "perCapita": 347.3
+    },
+    {
+      "year": 2023,
+      "province": "New Brunswick",
+      "perCapita": 410.8
+    },
+    {
+      "year": 2023,
+      "province": "Quebec",
+      "perCapita": 581.9
+    },
+    {
+      "year": 2023,
+      "province": "Ontario",
+      "perCapita": 549.0
+    },
+    {
+      "year": 2023,
+      "province": "Manitoba",
+      "perCapita": 337.1
+    },
+    {
+      "year": 2023,
+      "province": "Saskatchewan",
+      "perCapita": 447.6
+    },
+    {
+      "year": 2023,
+      "province": "Alberta",
+      "perCapita": 257.9
+    },
+    {
+      "year": 2023,
+      "province": "British Columbia",
+      "perCapita": 262.9
+    },
+    {
+      "year": 2023,
+      "province": "Yukon",
+      "perCapita": 303.8
+    },
+    {
+      "year": 2024,
+      "province": "Newfoundland and Labrador",
+      "perCapita": 362.3
+    },
+    {
+      "year": 2024,
+      "province": "Prince Edward Island",
+      "perCapita": 341.0
+    },
+    {
+      "year": 2024,
+      "province": "Nova Scotia",
+      "perCapita": 381.6
+    },
+    {
+      "year": 2024,
+      "province": "New Brunswick",
+      "perCapita": 438.5
+    },
+    {
+      "year": 2024,
+      "province": "Quebec",
+      "perCapita": 619.9
+    },
+    {
+      "year": 2024,
+      "province": "Ontario",
+      "perCapita": 576.0
+    },
+    {
+      "year": 2024,
+      "province": "Manitoba",
+      "perCapita": 372.4
+    },
+    {
+      "year": 2024,
+      "province": "Saskatchewan",
+      "perCapita": 468.3
+    },
+    {
+      "year": 2024,
+      "province": "Alberta",
+      "perCapita": 279.7
+    },
+    {
+      "year": 2024,
+      "province": "British Columbia",
+      "perCapita": 284.4
+    },
+    {
+      "year": 2024,
+      "province": "Yukon",
+      "perCapita": 332.4
+    }
+  ]
+}

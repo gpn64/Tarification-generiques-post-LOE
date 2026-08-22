@@ -1,3 +1,10 @@
 __pycache__/
 *.pyc
 .venv/
+
+# Local dashboard prototype and Power BI construction notes
+dashboard/
+docs/powerbi_build_guide.md
+docs/dax_measures.md
+scripts/build_dashboard_data.py
+scripts/assemble_dashboard.py

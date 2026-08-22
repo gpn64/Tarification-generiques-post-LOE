@@ -4,7 +4,8 @@ How fast does a Canadian province actually list a new generic drug after patent 
 that speed imply for price under each province's own pricing rules? Built as a portfolio project targeting
 BI Excellence Commercial / generics work, using entirely public Canadian health data.
 
-**[Live interactive dashboard →](dashboard/index.html)** (open locally, or see below to publish it)
+The interactive HTML dashboard and Power BI project are local-only working artifacts and are excluded from
+version control.
 
 ## Why this exists, and why it isn't the project I started building
 
@@ -34,12 +35,9 @@ Full writeup of what was tested, what didn't pan out, and why: [`docs/sources.md
   quote kept alongside).
 - **`data/processed/`** — the star schema output (`fact_formulary_access.csv` + 3 dimension tables), ready
   to import into Power BI or anything else.
-- **`dashboard/index.html`** — a self-contained interactive dashboard (no build step, no external
-  requests) built directly on the star schema. Filter by molecule; every chart and KPI updates, including
-  the Key Insights section, which is computed live rather than hardcoded.
-- **`docs/`** — data dictionary, DAX measures + a Power BI page-by-page build guide (this repo produces the
-  data and a working HTML prototype; Power BI Desktop itself has to be driven by hand), key insights with
-  the numbers behind them, and the full sources/methodology writeup.
+- **`docs/`** — data dictionary, key insights with the numbers behind them, and the full sources/methodology
+  writeup. Power BI construction notes and DAX documentation are maintained locally and excluded from
+  version control.
 
 ## Running the pipeline
 
@@ -48,12 +46,7 @@ pip install -r requirements.txt
 python scripts/build_fact_formulary_access.py
 python scripts/build_price_model.py
 python scripts/export_star_schema.py         # writes data/processed/*.csv
-python scripts/build_dashboard_data.py       # aggregates for the dashboard, writes dashboard/data.json
-python scripts/assemble_dashboard.py         # embeds fonts + data into dashboard/index.html
 ```
-
-`dashboard/index.html` is then a single self-contained file — open it directly in a browser, or publish it
-wherever a static HTML file can be hosted.
 
 ## The headline finding
 

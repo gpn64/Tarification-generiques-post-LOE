@@ -25,8 +25,10 @@ Full writeup of what was tested, what didn't pan out, and why: [`docs/sources.md
 
 ## What's here
 
-- **`scripts/`** — the pipeline. Downloads the 4 CIHI files + StatCan population directly from their
-  source, builds the fact/dimension tables, applies the price model, exports a clean star schema.
+- **`data/raw/`** — the one-shot source snapshot: three CIHI Excel files, the StatCan archive, and its
+  extracted population CSV.
+- **`scripts/`** — the transformation pipeline. Builds the fact/dimension tables, applies the price model,
+  and exports a clean star schema from the local source snapshot.
 - **`data/reference/`** — the two curated inputs: which 6 molecules were tracked (with a sourced citation
   per molecule) and each province's generic-pricing-tier rule (transcribed from CIHI, with the source
   quote kept alongside).
@@ -43,7 +45,6 @@ Full writeup of what was tested, what didn't pan out, and why: [`docs/sources.md
 
 ```bash
 pip install -r requirements.txt
-python scripts/download_sources.py          # pulls data/raw/*.xlsx + population data
 python scripts/build_fact_formulary_access.py
 python scripts/build_price_model.py
 python scripts/export_star_schema.py         # writes data/processed/*.csv
@@ -64,6 +65,6 @@ in 59% of the province-listings where they appear. Full numbers and caveats:
 ## Data sources
 
 CIHI Pharmaceutical Data Tool (Formulary Coverage, Reimbursement Policies, Prescribed Drug Spending),
-Statistics Canada Table 17-10-0005-01. All public, all downloaded programmatically — none of it requires a
-license or an account. See [`docs/sources.md`](docs/sources.md) for exact URLs and what each file does and
-doesn't contain.
+Statistics Canada Table 17-10-0005-01. The downloaded source snapshot is included in `data/raw/`; none of
+the sources requires a license or an account. See [`docs/sources.md`](docs/sources.md) for exact URLs and
+what each file does and doesn't contain.

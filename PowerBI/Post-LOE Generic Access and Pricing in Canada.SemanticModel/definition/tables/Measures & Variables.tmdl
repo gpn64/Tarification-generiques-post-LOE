@@ -1,0 +1,86 @@
+/// Table dédiée aux mesures DAX du dashboard Post-LOE Generic Access and Pricing in Canada.
+table 'Measures & Variables'
+	lineageTag: 62430351-2a50-4e51-962b-da466fd1049e
+
+	/// Average number of days between a generic DIN's national market appearance and its provincial formulary coverage. Observed data, calculated only for rows where drug_type = Generic.
+	measure 'Avg Days to Coverage (Observed)' = AVERAGEX ( FILTER ( fact_formulary_access, fact_formulary_access[drug_type] = "Generic" ), fact_formulary_access[days_to_coverage] )
+		formatString: #,##0.0
+		displayFolder: Observed - Access
+		lineageTag: c4264e31-6b20-480c-8696-6fa632353dfb
+
+	/// Median number of days between a generic DIN's national market appearance and its provincial formulary coverage. Observed data, calculated only for rows where drug_type = Generic.
+	measure 'Median Days to Coverage (Observed)' = MEDIANX ( FILTER ( fact_formulary_access, fact_formulary_access[drug_type] = "Generic" ), fact_formulary_access[days_to_coverage] )
+		formatString: #,##0.0
+		displayFolder: Observed - Access
+		lineageTag: c0266aa2-99a9-4cf8-8e8f-ba088ae0f6f0
+
+	/// Lowest provincial average for the observed coverage delay, based on the current filter context.
+	measure 'Fastest Province Days' = MINX ( VALUES ( dim_province[province] ), CALCULATE ( [Avg Days to Coverage (Observed)] ) )
+		formatString: #,##0.0
+		displayFolder: Observed - Access
+		lineageTag: 745d6e2e-7457-4398-a8e1-27cfea2ad051
+
+	/// Highest provincial average for the observed coverage delay, based on the current filter context.
+	measure 'Slowest Province Days' = MAXX ( VALUES ( dim_province[province] ), CALCULATE ( [Avg Days to Coverage (Observed)] ) )
+		formatString: #,##0.0
+		displayFolder: Observed - Access
+		lineageTag: 22e78a40-8854-4c82-8138-161c9e7f6a33
+
+	/// Ratio of the slowest province's observed average coverage delay to the fastest province's delay in the current filter context.
+	measure 'Fastest vs Slowest Gap (x)' = DIVIDE ( [Slowest Province Days], [Fastest Province Days] )
+		formatString: 0.0x
+		displayFolder: Observed - Access
+		lineageTag: 4a9c1f78-f8cc-47a3-9ea7-dfe646400c56
+
+	/// Count of distinct generic DINs in the current filter context. Observed data sourced from formulary coverage records.
+	measure 'Generic DIN Count (Observed)' = CALCULATE ( DISTINCTCOUNT ( fact_formulary_access[din] ), fact_formulary_access[drug_type] = "Generic" )
+		formatString: #,##0
+		displayFolder: Observed - Access
+		lineageTag: df9d40a6-b1e6-4290-b581-59e136dbdc59
+
+	/// Count of distinct generic product names in the current context. This is a brand_name-based proxy and is not deduplicated to the manufacturer level.
+	measure 'Generic Manufacturer Count (Observed)' = CALCULATE ( DISTINCTCOUNT ( fact_formulary_access[brand_name] ), fact_formulary_access[drug_type] = "Generic" )
+		formatString: #,##0
+		displayFolder: Observed - Access
+		lineageTag: 8957361d-83a5-4e6b-a192-7b791eaed4b0
+
+	/// Observed average entrant rank for products whose brand_name contains Sandoz, calculated only for generic DINs.
+	measure 'Sandoz Avg Entrant Rank (Observed)' = CALCULATE ( AVERAGE ( fact_formulary_access[generic_entrant_rank_in_province] ), fact_formulary_access[drug_type] = "Generic", CONTAINSSTRING ( fact_formulary_access[brand_name], "Sandoz" ) )
+		formatString: 0.00
+		displayFolder: Observed - Access
+		lineageTag: c8a6356a-602e-41e5-b159-b1b74059e987
+
+	/// Public drug spending per capita across all publicly funded drugs. Observed macro context, not specific to the six tracked molecules or generics.
+	measure 'Public Spending per Capita (Observed, macro)' = AVERAGE ( dim_spending_context[public_spending_per_capita] )
+		formatString: $#,##0
+		displayFolder: Observed - Context
+		lineageTag: 32a9ee0f-52d7-494a-a82b-e0c8daa3f550
+
+	/// Modeled price as a percentage of the brand price when the third generic enters the formulary. Based on provincial policy tiers, not an observed transaction price.
+	measure 'Modeled Price at 3rd Generic Entrant (%)' = AVERAGEX ( FILTER ( fact_formulary_access, fact_formulary_access[generic_entrant_rank_in_province] = 3 ), fact_formulary_access[modeled_price_pct_of_brand] )
+		formatString: 0.0
+		displayFolder: Modeled - Pricing
+		lineageTag: 3ba0f70b-4653-4816-b079-c25d123284ec
+
+	/// Average modeled price as a percentage of the brand price for a filtered DIN selection. This is a policy-tier-based projection, not an observed billed price.
+	measure 'Modeled Price, Current Selection (%)' = IF ( HASONEVALUE ( fact_formulary_access[drug_type] ) || ISFILTERED ( fact_formulary_access[din] ), AVERAGE ( fact_formulary_access[modeled_price_pct_of_brand] ), BLANK () )
+		formatString: 0.0
+		displayFolder: Modeled - Pricing
+		lineageTag: fafadfd0-b778-4eb4-9608-8cd3bbe20cab
+
+	/// Count of rows flagged as negative_days_to_coverage, where the observed coverage date precedes the DIN market date.
+	measure 'Data Quality Flag Count' = CALCULATE ( COUNTROWS ( fact_formulary_access ), fact_formulary_access[data_quality_flag] = "negative_days_to_coverage" )
+		formatString: #,##0
+		displayFolder: Data Quality
+		lineageTag: ecb1ec01-fe7a-469c-ae1c-3479191838ec
+
+	column 'Table de mesures'
+		isHidden
+		lineageTag: bcae28f2-9b91-4ddb-a0ab-41f5f2ba1d30
+		isNameInferred
+		sourceColumn: [Table de mesures]
+
+	partition 'Measures & Variables' = calculated
+		mode: import
+		source = ROW ( "Table de mesures", "Mesures" )
+

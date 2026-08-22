@@ -1,0 +1,41 @@
+{
+  "name": "Post-LOE Generic Access & Pricing",
+  "dataColors": [
+    "#2A78D6",
+    "#EB6834",
+    "#1BAF7A",
+    "#EDA100",
+    "#E87BA4",
+    "#008300",
+    "#4A3AA7",
+    "#E34948"
+  ],
+  "background": "#F9F9F7",
+  "foreground": "#0B0B0B",
+  "tableAccent": "#2A78D6",
+  "good": "#0CA30C",
+  "neutral": "#898781",
+  "bad": "#A86400",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Public Sans",
+      "fontSize": 27,
+      "color": "#0B0B0B"
+    },
+    "title": {
+      "fontFace": "Public Sans",
+      "fontSize": 15,
+      "color": "#0B0B0B"
+    },
+    "header": {
+      "fontFace": "Public Sans",
+      "fontSize": 12,
+      "color": "#52514E"
+    },
+    "label": {
+      "fontFace": "Public Sans",
+      "fontSize": 11,
+      "color": "#52514E"
+    }
+  }
+}

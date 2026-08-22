@@ -13,10 +13,11 @@ public, with a hard line between what's *observed* and what's *modeled*.
 | CIHI Pharmaceutical Data Tool — Formulary Coverage | `formulary-coverage-data-tool-data-table-en.xlsx` | DIN, active ingredient, ATC code, brand name, drug type (Brand/Generic), DIN market date, per-province coverage start/end date | DIN × province × drug program, 547,011 rows |
 | CIHI Pharmaceutical Data Tool — Reimbursement Policies | `reimbursement-policies-data-tables-en.xlsx` | Free-text description of each province's generic pricing policy, including the pan-Canadian Tiered Pricing Framework percentages where documented | Province × policy category |
 | CIHI Pharmaceutical Data Tool — Prescribed Drug Spending | `prescribed-drug-spending-pharm-data-tool-data-tables-en.xlsx` | Total public drug program spending and beneficiary counts | Province × calendar year (2020–2024), all publicly-funded drugs combined |
-| Statistics Canada, Table 17-10-0005-01 | via WDS API | Population estimates | Province × year |
+| Statistics Canada, Table 17-10-0005-01 | `17100005-eng.zip` | Population estimates | Province × year |
 
-All four CIHI files and the StatCan table are downloaded programmatically by `scripts/download_sources.py`
-directly from `cihi.ca` and `statcan.gc.ca` — no manual data entry, no scraping of rendered pages.
+The downloaded one-shot source snapshot is preserved in `data/raw/` as XLSX/CSV files from `cihi.ca` and
+`statcan.gc.ca` — no manual data entry and no scraping of rendered pages. The StatCan archive is also kept
+there and was unpacked to `data/raw/statcan_population.csv` for the pipeline.
 
 **`days_to_coverage`** (coverage_start_date − din_market_date) and **`generic_entrant_rank_in_province`**
 (the province-specific order in which each generic DIN was listed, by coverage date) are computed directly

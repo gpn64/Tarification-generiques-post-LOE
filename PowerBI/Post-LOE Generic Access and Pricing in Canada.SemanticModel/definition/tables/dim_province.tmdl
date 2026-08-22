@@ -1,0 +1,63 @@
+table dim_province
+	lineageTag: f5facb0f-586a-4cea-b4db-7c81ea6ddec2
+
+	column province
+		dataType: string
+		lineageTag: b3fa3c19-732e-469a-bcf4-682041252d0f
+		sourceColumn: province
+
+	column tier_model
+		dataType: string
+		lineageTag: cc17434f-708f-4478-ac2d-e82a3284d603
+		sourceColumn: tier_model
+
+	column tier1_pct
+		dataType: double
+		lineageTag: 20346bc3-ad0b-4f56-a7ca-f9b4f0a64b18
+		sourceColumn: tier1_pct
+
+	column tier2_pct
+		dataType: double
+		lineageTag: 453f9be9-7479-4d86-bde4-385c4eedf992
+		sourceColumn: tier2_pct
+
+	column tier3_oral_solid_pct
+		dataType: double
+		lineageTag: 61786692-f7c1-4ba8-a824-028dfa1769af
+		sourceColumn: tier3_oral_solid_pct
+
+	column tier3_other_pct
+		dataType: double
+		lineageTag: a94bfa76-9177-4d17-a45b-a0e7dc43d1d7
+		sourceColumn: tier3_other_pct
+
+	column policy_source_quote
+		dataType: string
+		lineageTag: 4c895f70-a40a-4fe2-ab39-da58ca3cc893
+		sourceColumn: policy_source_quote
+
+	column notes
+		dataType: string
+		lineageTag: aacc592e-dc33-4ff3-87eb-946add3f7772
+		sourceColumn: notes
+
+	column population
+		dataType: double
+		lineageTag: 50683c2c-61b4-4b1e-9a27-a1946a48d7d3
+		sourceColumn: population
+
+	column population_ref_year
+		dataType: int64
+		lineageTag: 1a04706a-21ff-46d9-9d66-fb2c9e355225
+		sourceColumn: population_ref_year
+
+	partition dim_province = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\User\Documents\Coding Projects\Tarification-generiques-post-LOE\data\processed\dim_province.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    Typed = Table.TransformColumnTypes(PromotedHeaders, {{"tier1_pct", type number}, {"tier2_pct", type number}, {"tier3_oral_solid_pct", type number}, {"tier3_other_pct", type number}, {"population", type number}, {"population_ref_year", Int64.Type}})
+				in
+				    Typed
+

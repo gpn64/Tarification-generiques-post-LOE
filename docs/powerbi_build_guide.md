@@ -20,7 +20,13 @@ Star schema, single-direction relationships:
 
 Add the measures from `dax_measures.md`.
 
-## 3. Page layout (one page, matches the HTML dashboard)
+## 3. Page layout (two focused pages)
+
+The HTML prototype contains several analytical views, but placing every view on one Power BI canvas makes
+the report difficult to scan. Use two focused pages instead: an executive overview for the main story and
+a detail page for pricing and timing analysis. Keep no more than six primary visuals on either page.
+
+### Page 1 — Executive Overview
 
 **Filter bar** (top, ~60px): a molecule slicer styled as buttons/chips (Slicer visual, "Tile" layout),
 single-select, one tile per molecule from `dim_molecule[molecule_group]`.
@@ -35,39 +41,55 @@ crowded out by charts.
 `[Modeled Price at 3rd Generic Entrant (%)]`. Tag the last one visually (amber) as Modeled; the first
 three green as Observed — see the tag convention in `dax_measures.md`.
 
-**Chart grid** (2×2 below KPIs):
+**Core chart area** (below KPIs):
 1. Horizontal bar chart — Province on Y axis, `[Avg Days to Coverage (Observed)]` on X, sorted ascending.
    Sequential blue conditional formatting driven by value (Format → Data colors → Diverging = off,
    use a rules-based color scale).
 2. Matrix (or a Power BI "table heatmap" via conditional formatting) — Province (rows) × Molecule (columns
    from `dim_molecule[molecule_group]` pivoted), values = `[Avg Days to Coverage (Observed)]`, background
    color scale applied.
-3. Line chart, step interpolation if available (or a stepped area) — X = `generic_entrant_rank_in_province`
+
+**Key insights** (bottom, full-width): three concise text boxes or a narrative visual based on the real
+numbers in `docs/key_insights.md`. Keep only the highest-signal findings on this page. Use the same
+Observed/Modeled distinction as the HTML version.
+
+### Page 2 — Pricing & Timing Detail
+
+Reuse the molecule slicer and context card at the top, but omit the four-card KPI row unless additional
+space is available. Add these analytical visuals:
+
+1. Line chart, step interpolation if available (or a stepped area) — X = `generic_entrant_rank_in_province`
    (filtered to Generic rows, filtered to 4 focus provinces: Saskatchewan, Alberta, Ontario, Quebec),
    Y = `modeled_price_pct_of_brand`, Legend = province. Label this chart's title with "Modeled" explicitly.
-4. Line chart — X = months since first generic (add a calculated column:
-   `DATEDIFF(CALCULATE(MIN(fact_formulary_access[din_market_date]), ALLEXCEPT(fact_formulary_access, fact_formulary_access[molecule_group])), fact_formulary_access[din_market_date], MONTH)`,
-   Y = running count of distinct DINs (a cumulative-total quick measure), Legend = molecule_group, capped
-   to a 24-month window via a visual-level filter.
+2. Line chart — X = `fact_formulary_access[months_since_first_generic]`, Y = a running count of
+   distinct DINs (a cumulative-total quick measure), Legend = `molecule_group`, capped to a 24-month
+   window via a visual-level filter. The calculated column uses the `DATEDIFF` expression already defined
+   in the model.
 
-**Spending context** (full-width strip below the grid): line chart, X = year, Y =
+**Spending context** (secondary, full-width strip): line chart, X = year, Y =
 `[Public Spending per Capita (Observed, macro)]`, Legend = province (same 4 focus provinces), title
 explicitly states "all publicly-funded drugs, not generic-specific."
 
-**Key insights** (bottom, full-width): 3–4 text boxes or a "Key Influencers"/narrative visual — don't
-auto-generate this with Power BI's built-in Q&A insights; write it from the real numbers in
-`docs/key_insights.md`, mirroring the same Observed/Modeled distinction used in the HTML version's insight
-cards (border color or icon by type).
+Move lower-priority metrics such as `Sandoz Avg Entrant Rank (Observed)`, `Fastest vs Slowest Gap (x)` and
+`Data Quality Flag Count` into report-page tooltips or a compact detail table instead of giving each one a
+dedicated visual.
 
 ## 4. Interactions
 
-Set the molecule slicer to cross-filter all visuals except the spending-context strip (which should stay
-molecule-independent, since it's macro data) — Format → Edit interactions.
+Set the molecule slicer to cross-filter the context card and all molecule-level visuals on both pages.
+Keep the spending-context strip molecule-independent, since it is macro data. Use page navigation buttons
+or tabs to move between `Executive Overview` and `Pricing & Timing Detail`.
 
-## 5. Style
+## 5. Import the theme
+
+Import `powerbi/post_loe_theme.json` from View → Themes → Browse for themes. It carries over the HTML
+dashboard's light ivory surfaces, blue accent, fixed categorical series colors, and text class typography.
+Apply card borders, KPI-specific typography, and the green/amber Observed/Modeled distinction to the
+relevant visuals after import, since these settings depend on the visual type and measure being used.
+
+## 6. Style
 
 Match the HTML dashboard's palette (`dashboard/index_template.html`, CSS custom properties at the top) if
 you want visual continuity for a portfolio pairing: accent blue `#2A78D6`, categorical series in the fixed
 order documented there, green `#0CA30C` / amber `#FAB219` for Observed/Modeled tags. Power BI theme JSON
-can encode this directly (View → Themes → Customize current theme, or import a theme file built from these
-hex values).
+encodes the base palette directly; use the custom visual formatting pane for any visual-specific overrides.

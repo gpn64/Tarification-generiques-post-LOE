@@ -1,0 +1,12 @@
+relationship rel_dim_molecule_fact_formulary_access
+	fromColumn: fact_formulary_access.molecule_group
+	toColumn: dim_molecule.molecule_group
+
+relationship rel_dim_province_fact_formulary_access
+	fromColumn: fact_formulary_access.province
+	toColumn: dim_province.province
+
+relationship rel_dim_province_dim_spending_context
+	fromColumn: dim_spending_context.province
+	toColumn: dim_province.province
+

@@ -1,0 +1,98 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "be15368f17ffe224fc06",
+  "position": {
+    "x": 10.053692510661797,
+    "y": 207.35740803239958,
+    "z": 1000,
+    "height": 149.54867609609425,
+    "width": 1241.631025066732,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures & Variables"
+                    }
+                  },
+                  "Property": "Avg Days to Coverage (Observed)"
+                }
+              },
+              "queryRef": "Measures & Variables.Avg Days to Coverage (Observed)",
+              "nativeQueryRef": "Avg Days to Coverage (Observed)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures & Variables"
+                    }
+                  },
+                  "Property": "Fastest vs Slowest Gap (x)"
+                }
+              },
+              "queryRef": "Measures & Variables.Fastest vs Slowest Gap (x)",
+              "nativeQueryRef": "Fastest vs Slowest Gap (x)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures & Variables"
+                    }
+                  },
+                  "Property": "Generic Manufacturer Count (Observed)"
+                }
+              },
+              "queryRef": "Measures & Variables.Generic Manufacturer Count (Observed)",
+              "nativeQueryRef": "Generic Manufacturer Count (Observed)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures & Variables"
+                    }
+                  },
+                  "Property": "Modeled Price at 3rd Generic Entrant (%)"
+                }
+              },
+              "queryRef": "Measures & Variables.Modeled Price at 3rd Generic Entrant (%)",
+              "nativeQueryRef": "Modeled Price at 3rd Generic Entrant (%)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Measures & Variables"
+                  }
+                },
+                "Property": "Avg Days to Coverage (Observed)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

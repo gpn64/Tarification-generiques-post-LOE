@@ -4,16 +4,15 @@ How fast does a Canadian province actually list a new generic drug after patent 
 that speed imply for price under each province's own pricing rules? Built as a portfolio project targeting
 BI Excellence Commercial / generics work, using entirely public Canadian health data.
 
-The interactive HTML dashboard remains a local-only working artifact. The Power BI project is versioned in
+The Power BI project is versioned in
 `PowerBI/` and includes the two report pages described below.
 
 ## Why this exists, and why it isn't the project I started building
 
 The original brief was a generic-price-erosion dashboard: track % of brand price by molecule and province,
 quarterly, since 2020. I downloaded and inspected all four CIHI Pharmaceutical Data Tool files directly
-before writing a line of pipeline code, and none of them — Formulary Coverage, Reimbursement Policies,
-Prescribed Drug Spending, Markup Policies — contain a price or spending figure below "province × year, all
-drugs combined." That data isn't quietly hard to find; it isn't public.
+before writing a line of pipeline code, and I couldn't find a price or spending figure below "province × year, all
+drugs combined." That data isn't public.
 
 What *is* public, and DIN-level: the Formulary Coverage file has the real date each generic drug hit the
 market nationally and the real date each province added it to a public formulary — 547,011 rows, going

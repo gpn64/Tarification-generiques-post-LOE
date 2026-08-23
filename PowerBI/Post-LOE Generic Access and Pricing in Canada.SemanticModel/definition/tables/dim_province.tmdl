@@ -51,6 +51,12 @@ table dim_province
 		lineageTag: 1a04706a-21ff-46d9-9d66-fb2c9e355225
 		sourceColumn: population_ref_year
 
+	/// Two-letter Canadian province or territory abbreviation used for compact labels in Power BI visuals.
+	column province_abbr = SWITCH ( dim_province[province], "Newfoundland and Labrador", "NL", "Prince Edward Island", "PE", "Nova Scotia", "NS", "New Brunswick", "NB", "Quebec", "QC", "Ontario", "ON", "Manitoba", "MB", "Saskatchewan", "SK", "Alberta", "AB", "British Columbia", "BC", "Yukon", "YT", BLANK () )
+		dataType: string
+		lineageTag: 9f581092-6a6f-418c-9c6b-ffb7df146cac
+		summarizeBy: none
+
 	partition dim_province = m
 		mode: import
 		source =

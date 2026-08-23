@@ -1,0 +1,249 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "df4e1b53a7f817c82d15",
+  "position": {
+    "x": 1155.7142857142858,
+    "y": 264.28571428571428,
+    "z": 14002,
+    "height": 485.71428571428572,
+    "width": 737.14285714285722,
+    "tabOrder": 14002
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_formulary_access"
+                    }
+                  },
+                  "Property": "months_since_first_generic"
+                }
+              },
+              "queryRef": "fact_formulary_access.months_since_first_generic",
+              "nativeQueryRef": "months_since_first_generic",
+              "active": true
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_molecule"
+                    }
+                  },
+                  "Property": "molecule_group"
+                }
+              },
+              "queryRef": "dim_molecule.molecule_group",
+              "nativeQueryRef": "molecule_group"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Measures & Variables"
+                    }
+                  },
+                  "Property": "Cumulative Generic DIN Count (Observed)"
+                }
+              },
+              "queryRef": "Measures & Variables.Cumulative Generic DIN Count (Observed)",
+              "nativeQueryRef": "Cumulative Generic DIN Count (Observed)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Measures & Variables"
+                  }
+                },
+                "Property": "Cumulative Generic DIN Count (Observed)"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "lineStyles": [
+        {
+          "properties": {
+            "lineChartType": {
+              "expr": {
+                "Literal": {
+                  "Value": "'step'"
+                }
+              }
+            },
+            "showMarker": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Generic competition build-up, national'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cumulative distinct generic DINs, first 24 months'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "1c2165be2345a7be3b78",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_formulary_access"
+              }
+            },
+            "Property": "months_since_first_generic"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "f",
+              "Entity": "fact_formulary_access",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Comparison": {
+                  "ComparisonKind": 4,
+                  "Left": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "f"
+                        }
+                      },
+                      "Property": "months_since_first_generic"
+                    }
+                  },
+                  "Right": {
+                    "Literal": {
+                      "Value": "24L"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "cb10dcb52007f1ba9bad",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_molecule"
+              }
+            },
+            "Property": "molecule_group"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "aea26f8c001959e253db",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Measures & Variables"
+              }
+            },
+            "Property": "Cumulative Generic DIN Count (Observed)"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}

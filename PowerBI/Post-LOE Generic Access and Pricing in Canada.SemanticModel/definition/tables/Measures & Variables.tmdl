@@ -4,25 +4,26 @@ table 'Measures & Variables'
 
 	/// Average number of days between a generic DIN's national market appearance and its provincial formulary coverage. Observed data, calculated only for rows where drug_type = Generic.
 	measure 'Avg Days to Coverage (Observed)' = AVERAGEX ( FILTER ( fact_formulary_access, fact_formulary_access[drug_type] = "Generic" ), fact_formulary_access[days_to_coverage] )
-		formatString: #,##0.0
+		formatString: #,0
 		displayFolder: Observed - Access
 		lineageTag: c4264e31-6b20-480c-8696-6fa632353dfb
 
 	/// Median number of days between a generic DIN's national market appearance and its provincial formulary coverage. Observed data, calculated only for rows where drug_type = Generic.
 	measure 'Median Days to Coverage (Observed)' = MEDIANX ( FILTER ( fact_formulary_access, fact_formulary_access[drug_type] = "Generic" ), fact_formulary_access[days_to_coverage] )
-		formatString: #,##0.0
 		displayFolder: Observed - Access
 		lineageTag: c0266aa2-99a9-4cf8-8e8f-ba088ae0f6f0
 
+		formatStringDefinition = "0 days"
+
 	/// Lowest provincial average for the observed coverage delay, based on the current filter context.
 	measure 'Fastest Province Days' = MINX ( VALUES ( dim_province[province] ), CALCULATE ( [Avg Days to Coverage (Observed)] ) )
-		formatString: #,##0.0
+		formatString: 0
 		displayFolder: Observed - Access
 		lineageTag: 745d6e2e-7457-4398-a8e1-27cfea2ad051
 
 	/// Highest provincial average for the observed coverage delay, based on the current filter context.
 	measure 'Slowest Province Days' = MAXX ( VALUES ( dim_province[province] ), CALCULATE ( [Avg Days to Coverage (Observed)] ) )
-		formatString: #,##0.0
+		formatString: 0
 		displayFolder: Observed - Access
 		lineageTag: 22e78a40-8854-4c82-8138-161c9e7f6a33
 
@@ -57,8 +58,8 @@ table 'Measures & Variables'
 		lineageTag: 32a9ee0f-52d7-494a-a82b-e0c8daa3f550
 
 	/// Modeled price as a percentage of the brand price when the third generic enters the formulary. Based on provincial policy tiers, not an observed transaction price.
-	measure 'Modeled Price at 3rd Generic Entrant (%)' = AVERAGEX ( FILTER ( fact_formulary_access, fact_formulary_access[generic_entrant_rank_in_province] = 3 ), fact_formulary_access[modeled_price_pct_of_brand] )
-		formatString: 0.0
+	measure 'Modeled Price at 3rd Generic Entrant (%)' = AVERAGEX ( FILTER ( fact_formulary_access, fact_formulary_access[generic_entrant_rank_in_province] = 3 ), fact_formulary_access[modeled_price_pct_of_brand] ) / 100
+		formatString: 0%;-0%;0%
 		displayFolder: Modeled - Pricing
 		lineageTag: 3ba0f70b-4653-4816-b079-c25d123284ec
 
@@ -73,6 +74,22 @@ table 'Measures & Variables'
 		formatString: #,##0
 		displayFolder: Data Quality
 		lineageTag: ecb1ec01-fe7a-469c-ae1c-3479191838ec
+
+	/// Two-letter abbreviation of the province with the lowest observed average coverage delay in the current filter context. Ties are resolved alphabetically by full province name.
+	measure 'Fastest Province' = VAR ProvinceDays = FILTER ( ADDCOLUMNS ( VALUES ( dim_province[province] ), "__Days", CALCULATE ( [Avg Days to Coverage (Observed)] ) ), NOT ISBLANK ( [__Days] ) ) RETURN CONCATENATEX ( TOPN ( 1, ProvinceDays, [__Days], ASC, dim_province[province], ASC ), CALCULATE ( SELECTEDVALUE ( dim_province[province_abbr] ) ), ", " )
+		displayFolder: Observed - Access
+		lineageTag: 8f0e08d6-ab5a-43bf-954f-17e1bba2441e
+
+	/// Two-letter abbreviation of the province with the highest observed average coverage delay in the current filter context. Ties are resolved alphabetically by full province name.
+	measure 'Slowest Province' = VAR ProvinceDays = FILTER ( ADDCOLUMNS ( VALUES ( dim_province[province] ), "__Days", CALCULATE ( [Avg Days to Coverage (Observed)] ) ), NOT ISBLANK ( [__Days] ) ) RETURN CONCATENATEX ( TOPN ( 1, ProvinceDays, [__Days], DESC, dim_province[province], ASC ), CALCULATE ( SELECTEDVALUE ( dim_province[province_abbr] ) ), ", " )
+		displayFolder: Observed - Access
+		lineageTag: c4415a79-86a2-4b4f-bc7d-1a0910a1748d
+
+	/// Cumulative count of distinct generic DINs nationally up to the current month since the first generic for the selected molecule. Observed data; returns blank for non-generic rows and is intended for the 0-24 month competition build-up timeline.
+	measure 'Cumulative Generic DIN Count (Observed)' = VAR CurrentMonth = MAX ( fact_formulary_access[months_since_first_generic] ) RETURN IF ( ISBLANK ( CurrentMonth ), BLANK (), CALCULATE ( DISTINCTCOUNT ( fact_formulary_access[din] ), fact_formulary_access[drug_type] = "Generic", FILTER ( ALLSELECTED ( fact_formulary_access[months_since_first_generic] ), fact_formulary_access[months_since_first_generic] <= CurrentMonth ) ) )
+		formatString: #,##0
+		displayFolder: Observed - Access
+		lineageTag: 55087ba1-1f62-402a-b8e8-4a52cf8e6c8e
 
 	column 'Table de mesures'
 		isHidden

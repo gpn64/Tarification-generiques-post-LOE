@@ -65,9 +65,39 @@
       "type": "RegisteredResources",
       "items": [
         {
+          "name": "pill-modeled-policy-tiers3040969158712472.png",
+          "path": "pill-modeled-policy-tiers3040969158712472.png",
+          "type": "Image"
+        },
+        {
+          "name": "pill-modeled24125033633741566.png",
+          "path": "pill-modeled24125033633741566.png",
+          "type": "Image"
+        },
+        {
+          "name": "pill-observed-cihi-dates9122331766583369.png",
+          "path": "pill-observed-cihi-dates9122331766583369.png",
+          "type": "Image"
+        },
+        {
+          "name": "pill-observed6128334649332738.png",
+          "path": "pill-observed6128334649332738.png",
+          "type": "Image"
+        },
+        {
           "name": "Post-LOE_Generic_Access_&_Pric3737852407687563.json",
           "path": "Post-LOE_Generic_Access_&_Pric3737852407687563.json",
           "type": "CustomTheme"
+        },
+        {
+          "name": "powerbi-bg-page114984974785154626.png",
+          "path": "powerbi-bg-page114984974785154626.png",
+          "type": "Image"
+        },
+        {
+          "name": "powerbi-bg-page25794486808478181.png",
+          "path": "powerbi-bg-page25794486808478181.png",
+          "type": "Image"
         }
       ]
     }

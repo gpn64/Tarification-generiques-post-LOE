@@ -1,0 +1,64 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "7aed6db537045c196e00",
+  "position": {
+    "x": 670.43476782633081,
+    "y": 940.00000000000011,
+    "z": 20000,
+    "height": 107.14285714285715,
+    "width": 571.42857142857144,
+    "tabOrder": 20000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Pooled across six molecules, Saskatchewan is fastest (148 d), Yukon slowest (849 d)",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Public Sans, system-ui, sans-serif",
+                      "fontSize": "12pt",
+                      "color": "#0b0b0b"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "SK and AB are the only two provinces whose pricing tiers are stated as explicit numbers in CIHI's policy text.",
+                    "textStyle": {
+                      "fontFamily": "Public Sans, system-ui, sans-serif",
+                      "color": "#52514e"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

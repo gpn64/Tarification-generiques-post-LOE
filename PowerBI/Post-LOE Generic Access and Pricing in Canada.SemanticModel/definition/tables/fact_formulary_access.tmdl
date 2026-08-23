@@ -91,8 +91,8 @@ table fact_formulary_access
 		lineageTag: aebca26e-f3e9-4a5a-92df-8e0077a88bb8
 		sourceColumn: price_value_type
 
-	/// Number of complete months from the first generic DIN market date within each molecule group. Calculated from observed DIN market dates; intended for the 24-month generic-entry timeline.
-	column months_since_first_generic = DATEDIFF ( CALCULATE ( MIN ( fact_formulary_access[din_market_date] ), ALLEXCEPT ( fact_formulary_access, fact_formulary_access[molecule_group] ) ), fact_formulary_access[din_market_date], MONTH )
+	/// Number of complete months from the first generic DIN market date within each molecule group. Blank for Brand rows so timeline axes only contain generic-entry months.
+	column months_since_first_generic = IF ( fact_formulary_access[drug_type] <> "Generic", BLANK (), VAR FirstGenericDate = CALCULATE ( MIN ( fact_formulary_access[din_market_date] ), ALLEXCEPT ( fact_formulary_access, fact_formulary_access[molecule_group] ), fact_formulary_access[drug_type] = "Generic" ) RETURN DATEDIFF ( FirstGenericDate, fact_formulary_access[din_market_date], MONTH ) )
 		dataType: int64
 		lineageTag: ec6d1d6d-08f2-4c44-9b85-081c8b0ce273
 		summarizeBy: none

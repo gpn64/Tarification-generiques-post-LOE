@@ -1,0 +1,64 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "91b10d689bfb8f14d925",
+  "position": {
+    "x": 61.863339254902293,
+    "y": 940.00000000000011,
+    "z": 19000,
+    "height": 107.14285714285715,
+    "width": 571.42857142857144,
+    "tabOrder": 19000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Alberta lists Atorvastatin generics 8.1× faster than Yukon",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Public Sans, system-ui, sans-serif",
+                      "fontSize": "12pt",
+                      "color": "#0b0b0b"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "187 days on average vs. 1516, from national generic market entry to a public formulary listing.",
+                    "textStyle": {
+                      "fontFamily": "Public Sans, system-ui, sans-serif",
+                      "color": "#52514e"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

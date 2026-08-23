@@ -1,0 +1,53 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "94b48ce225742eadd0a3",
+  "position": {
+    "x": 1306.301061761344,
+    "y": 940.00000000000011,
+    "z": 21000,
+    "height": 107.14285714285715,
+    "width": 571.42857142857144,
+    "tabOrder": 21000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Modeled: the fast-province price advantage compounds",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Public Sans, system-ui, sans-serif",
+                      "fontSize": "12pt",
+                      "color": "#0b0b0b"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Each tier is keyed to that province's own generic count, so a slow province stays at a higher modeled price tier on top of listing later."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

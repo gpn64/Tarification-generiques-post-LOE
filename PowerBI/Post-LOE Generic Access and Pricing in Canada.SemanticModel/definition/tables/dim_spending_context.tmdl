@@ -17,9 +17,13 @@ table dim_spending_context
 		sourceColumn: total_public_spending_millions
 
 	column total_beneficiaries
-		dataType: double
+		dataType: int64
+		formatString: 0
 		lineageTag: e379f88c-c8ff-4e7d-9029-224191717c36
+		summarizeBy: sum
 		sourceColumn: total_beneficiaries
+
+		annotation SummarizationSetBy = Automatic
 
 	column population
 		dataType: double
@@ -35,9 +39,14 @@ table dim_spending_context
 		mode: import
 		source =
 				let
-				    Source = Csv.Document(File.Contents("C:\Users\User\Documents\Coding Projects\Tarification-generiques-post-LOE\data\processed\dim_spending_context.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
-				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    Typed = Table.TransformColumnTypes(PromotedHeaders, {{"year", Int64.Type}, {"total_public_spending_millions", type number}, {"total_beneficiaries", type number}, {"population", type number}, {"public_spending_per_capita", type number}})
+				    Source = GoogleBigQuery.Database([Implementation="1.0"]),
+				    #"post-loe-generic-access" = Source{[Name="post-loe-generic-access"]}[Data],
+				    Post_LOE_Generic_Schema = #"post-loe-generic-access"{[Name="Post_LOE_Generic",Kind="Schema"]}[Data],
+				    dim_spending_context_View = Post_LOE_Generic_Schema{[Name="dim_spending_context",Kind="View"]}[Data]
 				in
-				    Typed
+				    dim_spending_context_View
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
 

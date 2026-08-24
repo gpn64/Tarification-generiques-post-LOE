@@ -1,0 +1,7216 @@
+cultureInfo en-US
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "fact_formulary_access": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fact formulary access": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fact_formulary_access": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "access": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "formulary access": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "fact formulary admission": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "fact formulary admittance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "fact formulary entree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "fact formulary entrée": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "formulary admission": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "formulary admittance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "formulary entree": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "formulary entrée": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "fact formulary contact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "admission": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.molecule_group": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "molecule_group"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "molecule group": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "molecule_group": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "molecule category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "molecule organization": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "molecule bracket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "molecule class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "molecule crew": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "molecule team": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.active_ingredient": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "active_ingredient"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "active ingredient": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "active_ingredient": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "ingredient": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "active element": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "active thing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "element": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "thing": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "active component": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "active part": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "active constituent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "active factor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "active feature": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "active item": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.atc_5_code": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "atc5_code"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 5 code": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc5_code": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "atc 5 id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "atc 5 key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.atc_5_description": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "atc5_description"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 5 description": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc5_description": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "atc 5 appearance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "atc 5 descriptor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "atc 5 explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "atc 5 specification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "atc 5 account": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "atc 5 overview": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "atc 5 report": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.atc_4_code": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "atc4_code"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 4 code": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc4_code": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "atc 4 id": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "atc 4 key": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.atc_4_description": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "atc4_description"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "atc 4 description": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "atc4_description": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "atc 4 appearance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "atc 4 descriptor": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "atc 4 explanation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "atc 4 specification": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "atc 4 account": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "atc 4 overview": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "atc 4 report": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.din": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "din"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "din": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hubbub": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "ruckus": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "hullabaloo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "commotion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "disturbance": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pandemonium": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "tumult": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "rumpus": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "noise": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "racket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.brand_name": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "brand_name"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "brand name": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "brand_name": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "brand": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "brand nickname": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "brand title": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "brand label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "brand tag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "product": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "marque": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "make": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "kind": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "trademark": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.drug_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "drug_type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "drug type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "drug_type": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "type": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "drug category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "drug genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "drug manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "drug variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "drug brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "drug class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.din_market_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "din_market_date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "din market date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "din_market_date": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "market date": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "din market moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "market moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "din market period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "market period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fact_formulary_access.province": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "province"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "province": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "jurisdiction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "domain": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "authority": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sphere": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "field": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "prefecture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "territory": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "realm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "department": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.coverage_start_date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "coverage_start_date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "coverage start date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "coverage_start_date": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "start date": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "coverage start moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "start moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "coverage start period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "start period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "coverage commencement date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.615
+			          }
+			        },
+			        {
+			          "coverage inception date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.615
+			          }
+			        },
+			        {
+			          "coverage kickoff date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.615
+			          }
+			        },
+			        {
+			          "commencement date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "inception date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "kickoff date": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "fact_formulary_access.dosage_form_group": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "dosage_form_group"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dosage form group": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dosage_form_group": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "form group": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dosage form category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "dosage form organization": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "form category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "form organization": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "dosage form bracket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "dosage form class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "dosage form crew": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "dosage form team": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "form bracket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "form class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.day_to_coverage": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "days_to_coverage"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "day to coverage": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "days_to_coverage": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.data_quality_flag": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "data_quality_flag"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "data quality flag": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data_quality_flag": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "flag": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "quality flag": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "information quality flag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "fact quality flag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "info quality flag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "statistic quality flag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "document quality flag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "figure quality flag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "record quality flag": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "data quality ensign": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "data quality pennant": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "data quality pennon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.generic_entrant_rank_in_province": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "generic_entrant_rank_in_province"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "generic entrant rank in province": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "generic_entrant_rank_in_province": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "in province": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "rank in province": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "entrant rank in province": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "entrant rank": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "generic entrant rank": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "in jurisdiction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "in domain": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "in authority": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "in area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "in sphere": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "in field": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "in region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "in prefecture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "in territory": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "in realm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.modeled_price_pct_of_brand": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "modeled_price_pct_of_brand"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "modeled price pct of brand": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "modeled_price_pct_of_brand": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.price_value_type": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "price_value_type"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "price value type": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "price_value_type": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "type": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "value type": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "price value category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "price value genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "price value manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "price value variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "value category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "value genre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "value manner": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "value variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "price value brand": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "price value class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "fact_formulary_access.month_since_first_generic": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "fact_formulary_access",
+			          "ConceptualProperty": "months_since_first_generic"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "month since first generic": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "months_since_first_generic": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "mth since first generic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.771
+			          }
+			        }
+			      ]
+			    },
+			    "dim_molecule": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_molecule"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim molecule": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_molecule": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "molecule": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dim particle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dim iota": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dim smidgeon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dim smidgen": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "particle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "iota": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "smidgeon": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "smidgen": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "dim bit": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "dim jot": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "dim_molecule.molecule_group": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_molecule",
+			          "ConceptualProperty": "molecule_group"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "molecule group": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "molecule_group": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "molecule category": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "molecule organization": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "molecule bracket": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "molecule class": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "molecule crew": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "molecule team": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "dim_molecule.brand_name_ref": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_molecule",
+			          "ConceptualProperty": "brand_name_ref"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "brand name ref": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "brand_name_ref": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "brand": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "ref": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "name ref": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "brand nickname ref": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "brand title ref": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "brand label ref": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "brand tag ref": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "nickname ref": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "title ref": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "label ref": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "tag ref": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "brand name arbitrator": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "brand name adjudicator": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        }
+			      ]
+			    },
+			    "dim_molecule.therapeutic_area": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_molecule",
+			          "ConceptualProperty": "therapeutic_area"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "therapeutic area": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "therapeutic_area": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "area": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "therapeutic region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "therapeutic locale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "therapeutic locality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "therapeutic neighbourhood": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "locale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "locality": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "neighbourhood": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "therapeutic district": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "therapeutic continent": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "dim_molecule.loe_narrative": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_molecule",
+			          "ConceptualProperty": "loe_narrative"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "loe narrative": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "loe_narrative": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "loe tale": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "loe description": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "loe history": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "loe story": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "loe account": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "loe chronicle": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "loe storyline": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "loe plot": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.461
+			          }
+			        }
+			      ]
+			    },
+			    "dim_molecule.loe_source_title": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_molecule",
+			          "ConceptualProperty": "loe_source_title"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "loe source title": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "loe_source_title": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "loe source designation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "loe source name": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "loe source award": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "loe source call": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "loe source heading": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "loe source label": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "dim_molecule.loe_source_url": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_molecule",
+			          "ConceptualProperty": "loe_source_url"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "loe source url": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "loe_source_url": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "loe source website": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "loe source site": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "loe source web address": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.604
+			          }
+			        }
+			      ]
+			    },
+			    "dim_province": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_province"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim province": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_province": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "dim jurisdiction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dim domain": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dim authority": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dim area": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "dim sphere": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "dim field": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "dim region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "dim prefecture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "dim territory": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "dim realm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "dim_province.province": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_province",
+			          "ConceptualProperty": "province"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "province": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "jurisdiction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "domain": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "authority": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sphere": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "field": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "prefecture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "territory": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "realm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "department": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "dim_province.tier_model": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_province",
+			          "ConceptualProperty": "tier_model"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tier model": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tier_model": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "model": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "perfect": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "classic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "ideal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "standard": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "representative": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "tier mockup": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "tier representation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "tier simulation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        },
+			        {
+			          "mockup": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "representation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "dim_province.tier_1_pct": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_province",
+			          "ConceptualProperty": "tier1_pct"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tier 1 pct": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tier1_pct": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_province.tier_2_pct": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_province",
+			          "ConceptualProperty": "tier2_pct"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tier 2 pct": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tier2_pct": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_province.tier_3_oral_solid_pct": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_province",
+			          "ConceptualProperty": "tier3_oral_solid_pct"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tier 3 oral solid pct": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tier3_oral_solid_pct": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_province.tier_3_other_pct": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_province",
+			          "ConceptualProperty": "tier3_other_pct"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tier 3 other pct": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tier3_other_pct": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_province.policy_source_quote": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_province",
+			          "ConceptualProperty": "policy_source_quote"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "policy source quote": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "policy_source_quote": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "quote": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "source quote": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "policy source quotation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "policy source appraisal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "policy source estimation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "policy source assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "source quotation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "source appraisal": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "source estimation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "source assessment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "policy source estimate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "policy source price": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        }
+			      ]
+			    },
+			    "dim_province.note": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_province",
+			          "ConceptualProperty": "notes"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "note": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "memo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "memorandum": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "reminder": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "letter": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "message": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "communication": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "annotation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "addendum": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "commentary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "footnote": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "dim_province.population": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_province",
+			          "ConceptualProperty": "population"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "population": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "populace": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "person": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "dim_province.population_ref_year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_province",
+			          "ConceptualProperty": "population_ref_year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "population ref year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "population_ref_year": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "year": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "ref year": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "population ref yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "ref yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.75
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "dim_province.province_abbr": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_province",
+			          "ConceptualProperty": "province_abbr"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "province abbr": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "province_abbr": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "dim_spending_context": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_spending_context"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dim spending context": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dim_spending_context": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "context": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "spending context": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "dim spending situation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "dim spending framework": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "dim spending milieu": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "dim spending environment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "spending situation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "spending framework": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "spending milieu": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "spending environment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "dim spending setting": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "dim spending background": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        }
+			      ]
+			    },
+			    "dim_spending_context.year": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_spending_context",
+			          "ConceptualProperty": "year"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "year": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "yr": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "dim_spending_context.province": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_spending_context",
+			          "ConceptualProperty": "province"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "province": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "jurisdiction": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "domain": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "authority": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "sphere": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "field": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "region": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "prefecture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "territory": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "realm": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        },
+			        {
+			          "department": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "dim_spending_context.total_public_spending_million": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_spending_context",
+			          "ConceptualProperty": "total_public_spending_millions"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total public spending million": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "total_public_spending_millions": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "spending million": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "public spending million": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "aggregate public spending million": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "overall public spending million": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "total public spending truckload": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "total public spending squillion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "total public spending gazillion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "total public spending shedload": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "public spending truckload": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "public spending squillion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "public spending gazillion": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "public spending shedload": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        }
+			      ]
+			    },
+			    "dim_spending_context.total_beneficiary": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_spending_context",
+			          "ConceptualProperty": "total_beneficiaries"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total beneficiary": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "total_beneficiaries": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "beneficiary": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "aggregate beneficiary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall beneficiary": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "total receiver": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total payee": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "total legatee": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "receiver": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "payee": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "legatee": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "total recipient": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "total heir": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        }
+			      ]
+			    },
+			    "dim_spending_context.population": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_spending_context",
+			          "ConceptualProperty": "population"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "population": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "populace": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "person": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        }
+			      ]
+			    },
+			    "dim_spending_context.public_spending_per_capita": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dim_spending_context",
+			          "ConceptualProperty": "public_spending_per_capita"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "public spending per capita": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "public_spending_per_capita": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "public expenditure per capita": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.514
+			          }
+			        },
+			        {
+			          "public outlay per capita": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.499
+			          }
+			        }
+			      ]
+			    },
+			    "measures__variable": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures & Variables"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "measures & variable": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "measure & variable": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "measures__variable.table_de_mesure": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures & Variables",
+			          "ConceptualProperty": "Table de mesures"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "table de mesure": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "measures__variable.avg_days_to_coverage_observed": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures & Variables",
+			          "ConceptualProperty": "Avg Days to Coverage (Observed)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "avg days to coverage (observed)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "avg days to coverage": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "measures__variable.median_days_to_coverage_observed": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures & Variables",
+			          "ConceptualProperty": "Median Days to Coverage (Observed)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "median days to coverage (observed)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "median days to coverage": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "measures__variable.fastest_province_days": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures & Variables",
+			          "ConceptualProperty": "Fastest Province Days"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fastest province days": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "province days": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "fastest province existence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "province existence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "fastest province being": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "fastest province living": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "province being": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "province living": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "fastest province eras": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "fastest province generation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "fastest province epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "province eras": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "measures__variable.slowest_province_days": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures & Variables",
+			          "ConceptualProperty": "Slowest Province Days"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "slowest province days": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "province days": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "slowest province existence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.508
+			          }
+			        },
+			        {
+			          "province existence": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.5
+			          }
+			        },
+			        {
+			          "slowest province being": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "slowest province living": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "province being": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "province living": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "slowest province eras": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "slowest province generation": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "slowest province epoch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.482
+			          }
+			        },
+			        {
+			          "province eras": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.475
+			          }
+			        }
+			      ]
+			    },
+			    "measures__variable.fastest_vs_slowest_gap_x": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures & Variables",
+			          "ConceptualProperty": "Fastest vs Slowest Gap (x)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "fastest vs slowest gap (x)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "fastest vs slowest gap": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "measures__variable.generic_DIN_count_observed": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures & Variables",
+			          "ConceptualProperty": "Generic DIN Count (Observed)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "generic DIN count (observed)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "generic DIN count": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "Generic DINs #": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measures__variable.generic_manufacturer_count_observed": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures & Variables",
+			          "ConceptualProperty": "Generic Manufacturer Count (Observed)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "generic manufacturer count (observed)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "generic manufacturer count": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "Manufacturers #": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "measures__variable.sandoz_avg_entrant_rank_observed": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures & Variables",
+			          "ConceptualProperty": "Sandoz Avg Entrant Rank (Observed)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "sandoz avg entrant rank (observed)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "sandoz avg entrant rank": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "measures__variable.public_spending_per_capita_observed_macro": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures & Variables",
+			          "ConceptualProperty": "Public Spending per Capita (Observed, macro)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "public spending per capita (observed, macro)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "public spending per capita": {
+			            "State": "Generated",
+			            "Weight": 0.75
+			          }
+			        }
+			      ]
+			    },
+			    "measures__variable.modeled_price_at_3rd_generic_entrant": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures & Variables",
+			          "ConceptualProperty": "Modeled Price at 3rd Generic Entrant (%)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "modeled price at 3rd generic entrant": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "modeled price at 3rd generic entrant (%)": {
+			            "State": "Generated"
+			          }
+			        }
+			      ],
+			      "Units": [
+			        "percentage",
+			        "%"
+			      ]
+			    },
+			    "measures__variable.modeled_price_current_selection": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures & Variables",
+			          "ConceptualProperty": "Modeled Price, Current Selection (%)"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "modeled price, current selection": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "modeled price, current selection (%)": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "modeled price, latest selection": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "modeled price, contemporary selection": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "modeled price, present selection": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.605
+			          }
+			        },
+			        {
+			          "modeled price, current assortment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "modeled price, current collection": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "modeled price, current variety": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "modeled price, current mixture": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "modeled price, current medley": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "modeled price, current miscellany": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.52
+			          }
+			        },
+			        {
+			          "modeled price, current range": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.504
+			          }
+			        }
+			      ],
+			      "Units": [
+			        "percentage",
+			        "%"
+			      ]
+			    },
+			    "measures__variable.data_quality_flag_count": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures & Variables",
+			          "ConceptualProperty": "Data Quality Flag Count"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "data quality flag count": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "flag count": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "quality flag count": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "data quality flag amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.748
+			          }
+			        },
+			        {
+			          "quality flag amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "flag amount": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        },
+			        {
+			          "information quality flag count": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "fact quality flag count": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "info quality flag count": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "statistic quality flag count": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.617
+			          }
+			        },
+			        {
+			          "document quality flag count": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "figure quality flag count": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        },
+			        {
+			          "record quality flag count": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.599
+			          }
+			        }
+			      ]
+			    },
+			    "measures__variable.entity__median_days_to_coverage_observed_FormatString": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "Measures & Variables",
+			          "ConceptualProperty": "_Median Days to Coverage (Observed) FormatString"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "_median days to coverage (observed) FormatString": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "fact_formulary_access_has_dim_molecule": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "dim_molecule": {
+			          "Target": {
+			            "Entity": "dim_molecule"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "dim_molecule"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_dim_molecules"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_molecule"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_molecules_have_fact_formulary_accesses"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_measures__variable_data_quality_flag_count": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "measures__variable.data_quality_flag_count": {
+			          "Target": {
+			            "Entity": "measures__variable.data_quality_flag_count"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "measures__variable.data_quality_flag_count"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_data_quality_flag_count"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_measures__variable_modeled_price_current_selection": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "measures__variable.modeled_price_current_selection": {
+			          "Target": {
+			            "Entity": "measures__variable.modeled_price_current_selection"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "measures__variable.modeled_price_current_selection"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_modeled_price_current_selection"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_measures__variable_modeled_price_at_3rd_generic_entrant": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "measures__variable.modeled_price_at_3rd_generic_entrant": {
+			          "Target": {
+			            "Entity": "measures__variable.modeled_price_at_3rd_generic_entrant"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "measures__variable.modeled_price_at_3rd_generic_entrant"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_modeled_price_at_3rd_generic_entrant"
+			        }
+			      ]
+			    },
+			    "dim_spending_context_has_measures__variable_public_spending_per_capita_observed_macro": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_spending_context"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_spending_context": {
+			          "Target": {
+			            "Entity": "dim_spending_context"
+			          }
+			        },
+			        "measures__variable.public_spending_per_capita_observed_macro": {
+			          "Target": {
+			            "Entity": "measures__variable.public_spending_per_capita_observed_macro"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_spending_context"
+			            },
+			            "Object": {
+			              "Role": "measures__variable.public_spending_per_capita_observed_macro"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_spending_contexts_have_public_spending_per_capita_observed_macro"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_measures__variable_sandoz_avg_entrant_rank_observed": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "measures__variable.sandoz_avg_entrant_rank_observed": {
+			          "Target": {
+			            "Entity": "measures__variable.sandoz_avg_entrant_rank_observed"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "measures__variable.sandoz_avg_entrant_rank_observed"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_sandoz_avg_entrant_rank_observed"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_measures__variable_generic_manufacturer_count_observed": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "measures__variable.generic_manufacturer_count_observed": {
+			          "Target": {
+			            "Entity": "measures__variable.generic_manufacturer_count_observed"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "measures__variable.generic_manufacturer_count_observed"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_generic_manufacturer_count_observed"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_measures__variable_generic_DIN_count_observed": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "measures__variable.generic_DIN_count_observed": {
+			          "Target": {
+			            "Entity": "measures__variable.generic_DIN_count_observed"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "measures__variable.generic_DIN_count_observed"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_generic_DIN_count_observed"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_measures__variable_fastest_vs_slowest_gap_x": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "measures__variable.fastest_vs_slowest_gap_x": {
+			          "Target": {
+			            "Entity": "measures__variable.fastest_vs_slowest_gap_x"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "measures__variable.fastest_vs_slowest_gap_x"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_fastest_vs_slowest_gap_x"
+			        }
+			      ]
+			    },
+			    "dim_province_has_measures__variable_fastest_vs_slowest_gap_x": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "measures__variable.fastest_vs_slowest_gap_x": {
+			          "Target": {
+			            "Entity": "measures__variable.fastest_vs_slowest_gap_x"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "measures__variable.fastest_vs_slowest_gap_x"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_fastest_vs_slowest_gap_x"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_measures__variable_slowest_province_days": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "measures__variable.slowest_province_days": {
+			          "Target": {
+			            "Entity": "measures__variable.slowest_province_days"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "measures__variable.slowest_province_days"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_slowest_province_days"
+			        }
+			      ]
+			    },
+			    "dim_province_has_measures__variable_slowest_province_days": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "measures__variable.slowest_province_days": {
+			          "Target": {
+			            "Entity": "measures__variable.slowest_province_days"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "measures__variable.slowest_province_days"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_slowest_province_days"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_measures__variable_fastest_province_days": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "measures__variable.fastest_province_days": {
+			          "Target": {
+			            "Entity": "measures__variable.fastest_province_days"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "measures__variable.fastest_province_days"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_fastest_province_days"
+			        }
+			      ]
+			    },
+			    "dim_province_has_measures__variable_fastest_province_days": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "measures__variable.fastest_province_days": {
+			          "Target": {
+			            "Entity": "measures__variable.fastest_province_days"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "measures__variable.fastest_province_days"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_fastest_province_days"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_measures__variable_median_days_to_coverage_observed": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "measures__variable.median_days_to_coverage_observed": {
+			          "Target": {
+			            "Entity": "measures__variable.median_days_to_coverage_observed"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "measures__variable.median_days_to_coverage_observed"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_median_days_to_coverage_observed"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_measures__variable_avg_days_to_coverage_observed": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "measures__variable.avg_days_to_coverage_observed": {
+			          "Target": {
+			            "Entity": "measures__variable.avg_days_to_coverage_observed"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "measures__variable.avg_days_to_coverage_observed"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_avg_days_to_coverage_observed"
+			        }
+			      ]
+			    },
+			    "dim_spending_context_has_public_spending_per_capita": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_spending_context"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_spending_context": {
+			          "Target": {
+			            "Entity": "dim_spending_context"
+			          }
+			        },
+			        "dim_spending_context.public_spending_per_capita": {
+			          "Target": {
+			            "Entity": "dim_spending_context.public_spending_per_capita"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_spending_context"
+			            },
+			            "Object": {
+			              "Role": "dim_spending_context.public_spending_per_capita"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_spending_contexts_have_public_spending_per_capita"
+			        }
+			      ]
+			    },
+			    "dim_spending_context_has_population": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_spending_context"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_spending_context": {
+			          "Target": {
+			            "Entity": "dim_spending_context"
+			          }
+			        },
+			        "dim_spending_context.population": {
+			          "Target": {
+			            "Entity": "dim_spending_context.population"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_spending_context"
+			            },
+			            "Object": {
+			              "Role": "dim_spending_context.population"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_spending_contexts_have_populations"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "dim_spending_context"
+			            },
+			            "Adjectives": [
+			              {
+			                "large": {
+			                  "State": "Generated"
+			                }
+			              },
+			              {
+			                "big": {
+			                  "State": "Generated"
+			                }
+			              },
+			              {
+			                "populated": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "small": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "dim_spending_context.population"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "population_indicates_how_large_dim_spending_contexts_are"
+			        }
+			      ]
+			    },
+			    "dim_spending_context_has_total_beneficiary": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_spending_context"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_spending_context": {
+			          "Target": {
+			            "Entity": "dim_spending_context"
+			          }
+			        },
+			        "dim_spending_context.total_beneficiary": {
+			          "Target": {
+			            "Entity": "dim_spending_context.total_beneficiary"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_spending_context"
+			            },
+			            "Object": {
+			              "Role": "dim_spending_context.total_beneficiary"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_spending_contexts_have_total_beneficiaries"
+			        }
+			      ]
+			    },
+			    "dim_spending_context_has_total_public_spending_million": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_spending_context"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_spending_context": {
+			          "Target": {
+			            "Entity": "dim_spending_context"
+			          }
+			        },
+			        "dim_spending_context.total_public_spending_million": {
+			          "Target": {
+			            "Entity": "dim_spending_context.total_public_spending_million"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_spending_context"
+			            },
+			            "Object": {
+			              "Role": "dim_spending_context.total_public_spending_million"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_spending_contexts_have_total_public_spending_millions"
+			        }
+			      ]
+			    },
+			    "dim_spending_context_has_year": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_spending_context"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_spending_context": {
+			          "Target": {
+			            "Entity": "dim_spending_context"
+			          }
+			        },
+			        "dim_spending_context.year": {
+			          "Target": {
+			            "Entity": "dim_spending_context.year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_spending_context"
+			            },
+			            "Object": {
+			              "Role": "dim_spending_context.year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_spending_contexts_have_years"
+			        }
+			      ]
+			    },
+			    "dim_province_has_province_abbr": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "dim_province.province_abbr": {
+			          "Target": {
+			            "Entity": "dim_province.province_abbr"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "dim_province.province_abbr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_province_abbrs"
+			        }
+			      ]
+			    },
+			    "dim_province_has_population_ref_year": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "dim_province.population_ref_year": {
+			          "Target": {
+			            "Entity": "dim_province.population_ref_year"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "dim_province.population_ref_year"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_population_ref_years"
+			        }
+			      ]
+			    },
+			    "dim_province_has_population": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "dim_province.population": {
+			          "Target": {
+			            "Entity": "dim_province.population"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "dim_province.population"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_populations"
+			        },
+			        {
+			          "Adjective": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Adjectives": [
+			              {
+			                "large": {
+			                  "State": "Generated"
+			                }
+			              },
+			              {
+			                "big": {
+			                  "State": "Generated"
+			                }
+			              },
+			              {
+			                "populated": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Antonyms": [
+			              {
+			                "small": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Measurement": {
+			              "Role": "dim_province.population"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "population_indicates_how_large_dim_provinces_are"
+			        }
+			      ]
+			    },
+			    "dim_province_has_note": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "dim_province.note": {
+			          "Target": {
+			            "Entity": "dim_province.note"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "dim_province.note"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_notes"
+			        }
+			      ]
+			    },
+			    "dim_province_has_policy_source_quote": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "dim_province.policy_source_quote": {
+			          "Target": {
+			            "Entity": "dim_province.policy_source_quote"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "dim_province.policy_source_quote"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_policy_source_quotes"
+			        }
+			      ]
+			    },
+			    "dim_province_has_tier_3_other_pct": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "dim_province.tier_3_other_pct": {
+			          "Target": {
+			            "Entity": "dim_province.tier_3_other_pct"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "dim_province.tier_3_other_pct"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_tier_3_other_pcts"
+			        }
+			      ]
+			    },
+			    "dim_province_has_tier_3_oral_solid_pct": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "dim_province.tier_3_oral_solid_pct": {
+			          "Target": {
+			            "Entity": "dim_province.tier_3_oral_solid_pct"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "dim_province.tier_3_oral_solid_pct"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_tier_3_oral_solid_pcts"
+			        }
+			      ]
+			    },
+			    "dim_province_has_tier_2_pct": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "dim_province.tier_2_pct": {
+			          "Target": {
+			            "Entity": "dim_province.tier_2_pct"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "dim_province.tier_2_pct"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_tier_2_pcts"
+			        }
+			      ]
+			    },
+			    "dim_province_has_tier_1_pct": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "dim_province.tier_1_pct": {
+			          "Target": {
+			            "Entity": "dim_province.tier_1_pct"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "dim_province.tier_1_pct"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_tier_1_pcts"
+			        }
+			      ]
+			    },
+			    "dim_province_has_tier_model": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "dim_province.tier_model": {
+			          "Target": {
+			            "Entity": "dim_province.tier_model"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "dim_province.tier_model"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_tier_models"
+			        }
+			      ]
+			    },
+			    "dim_province_has_province": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "dim_province.province": {
+			          "Target": {
+			            "Entity": "dim_province.province"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "dim_province.province"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_provinces"
+			        }
+			      ]
+			    },
+			    "dim_molecule_has_loe_source_url": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_molecule"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_molecule": {
+			          "Target": {
+			            "Entity": "dim_molecule"
+			          }
+			        },
+			        "dim_molecule.loe_source_url": {
+			          "Target": {
+			            "Entity": "dim_molecule.loe_source_url"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_molecule"
+			            },
+			            "Object": {
+			              "Role": "dim_molecule.loe_source_url"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_molecules_have_loe_source_urls"
+			        }
+			      ]
+			    },
+			    "dim_molecule_has_loe_source_title": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_molecule"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_molecule": {
+			          "Target": {
+			            "Entity": "dim_molecule"
+			          }
+			        },
+			        "dim_molecule.loe_source_title": {
+			          "Target": {
+			            "Entity": "dim_molecule.loe_source_title"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_molecule"
+			            },
+			            "Object": {
+			              "Role": "dim_molecule.loe_source_title"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_molecules_have_loe_source_titles"
+			        }
+			      ]
+			    },
+			    "dim_molecule_has_loe_narrative": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_molecule"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_molecule": {
+			          "Target": {
+			            "Entity": "dim_molecule"
+			          }
+			        },
+			        "dim_molecule.loe_narrative": {
+			          "Target": {
+			            "Entity": "dim_molecule.loe_narrative"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_molecule"
+			            },
+			            "Object": {
+			              "Role": "dim_molecule.loe_narrative"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_molecules_have_loe_narratives"
+			        }
+			      ]
+			    },
+			    "dim_molecule_has_therapeutic_area": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_molecule"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_molecule": {
+			          "Target": {
+			            "Entity": "dim_molecule"
+			          }
+			        },
+			        "dim_molecule.therapeutic_area": {
+			          "Target": {
+			            "Entity": "dim_molecule.therapeutic_area"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_molecule"
+			            },
+			            "Object": {
+			              "Role": "dim_molecule.therapeutic_area"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_molecules_have_therapeutic_areas"
+			        }
+			      ]
+			    },
+			    "dim_molecule_has_brand_name_ref": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_molecule"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_molecule": {
+			          "Target": {
+			            "Entity": "dim_molecule"
+			          }
+			        },
+			        "dim_molecule.brand_name_ref": {
+			          "Target": {
+			            "Entity": "dim_molecule.brand_name_ref"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_molecule"
+			            },
+			            "Object": {
+			              "Role": "dim_molecule.brand_name_ref"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_molecules_have_brand_name_refs"
+			        }
+			      ]
+			    },
+			    "dim_molecule_has_molecule_group": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_molecule"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_molecule": {
+			          "Target": {
+			            "Entity": "dim_molecule"
+			          }
+			        },
+			        "dim_molecule.molecule_group": {
+			          "Target": {
+			            "Entity": "dim_molecule.molecule_group"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_molecule"
+			            },
+			            "Object": {
+			              "Role": "dim_molecule.molecule_group"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_molecules_have_molecule_groups"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_month_since_first_generic": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.month_since_first_generic": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.month_since_first_generic"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.month_since_first_generic"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_month_since_first_generic"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_price_value_type": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.price_value_type": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.price_value_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.price_value_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_price_value_types"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_modeled_price_pct_of_brand": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.modeled_price_pct_of_brand": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.modeled_price_pct_of_brand"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.modeled_price_pct_of_brand"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_modeled_price_pct_of_brand"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_generic_entrant_rank_in_province": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.generic_entrant_rank_in_province": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.generic_entrant_rank_in_province"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.generic_entrant_rank_in_province"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_generic_entrant_rank_in_province"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_data_quality_flag": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.data_quality_flag": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.data_quality_flag"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.data_quality_flag"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_data_quality_flags"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_day_to_coverage": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.day_to_coverage": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.day_to_coverage"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.day_to_coverage"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_day_to_coverage"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_dosage_form_group": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.dosage_form_group": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.dosage_form_group"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.dosage_form_group"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_dosage_form_groups"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_coverage_start_date": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.coverage_start_date": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.coverage_start_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.coverage_start_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_coverage_start_dates"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_din_market_date": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.din_market_date": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.din_market_date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.din_market_date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_din_market_dates"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_drug_type": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.drug_type": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.drug_type"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.drug_type"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_drug_types"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_brand_name": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.brand_name": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.brand_name"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.brand_name"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_brand_names"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_din": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.din": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.din"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.din"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_dins"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_atc_4_description": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.atc_4_description": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.atc_4_description"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.atc_4_description"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_atc_4_descriptions"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_atc_4_code": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.atc_4_code": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.atc_4_code"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.atc_4_code"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_atc_4_codes"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_atc_5_description": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.atc_5_description": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.atc_5_description"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.atc_5_description"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_atc_5_descriptions"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_atc_5_code": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.atc_5_code": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.atc_5_code"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.atc_5_code"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_atc_5_codes"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_active_ingredient": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.active_ingredient": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.active_ingredient"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access.active_ingredient"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_active_ingredients"
+			        }
+			      ]
+			    },
+			    "dim_spending_context_in_dim_province": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_spending_context"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_spending_context": {
+			          "Target": {
+			            "Entity": "dim_spending_context"
+			          }
+			        },
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "dim_province"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_spending_context"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_province"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_spending_contexts_are_in_dim_provinces"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_in_dim_province": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "dim_province"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_province"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_are_in_dim_provinces"
+			        }
+			      ]
+			    },
+			    "dim_province_in_province_abbr": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "dim_province.province_abbr": {
+			          "Target": {
+			            "Entity": "dim_province.province_abbr"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "dim_province.province_abbr"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_province.province_abbr"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_are_in_province_abbrs"
+			        }
+			      ]
+			    },
+			    "dim_province_in_province": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_province"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          }
+			        },
+			        "dim_province.province": {
+			          "Target": {
+			            "Entity": "dim_province.province"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "dim_province.province"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_province.province"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_are_in_provinces"
+			        }
+			      ]
+			    },
+			    "dim_molecule_in_therapeutic_area": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_molecule"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_molecule": {
+			          "Target": {
+			            "Entity": "dim_molecule"
+			          }
+			        },
+			        "dim_molecule.therapeutic_area": {
+			          "Target": {
+			            "Entity": "dim_molecule.therapeutic_area"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "Where": {
+			          "Role": "dim_molecule.therapeutic_area"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "dim_molecule"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "dim_molecule.therapeutic_area"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_molecules_are_in_therapeutic_areas"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_is_started_on_coverage_start_date": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.coverage_start_date": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.coverage_start_date"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "When": {
+			          "Role": "fact_formulary_access.coverage_start_date"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Verb": {
+			            "Verbs": [
+			              {
+			                "start": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "fact_formulary_access"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.9,
+			          "ID": "fact_formulary_accesses_are_started_on_coverage_start_dates"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_is_marketed_on_din_market_date": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "fact_formulary_access.din_market_date": {
+			          "Target": {
+			            "Entity": "fact_formulary_access.din_market_date"
+			          }
+			        }
+			      },
+			      "SemanticSlots": {
+			        "When": {
+			          "Role": "fact_formulary_access.din_market_date"
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Verb": {
+			            "Verbs": [
+			              {
+			                "market": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "fact_formulary_access"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.9,
+			          "ID": "fact_formulary_accesses_are_marketed_on_din_market_dates"
+			        }
+			      ]
+			    },
+			    "fact_formulary_access_has_dim_province": {
+			      "Binding": {
+			        "ConceptualEntity": "fact_formulary_access"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "fact_formulary_access": {
+			          "Target": {
+			            "Entity": "fact_formulary_access"
+			          }
+			        },
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          },
+			          "Nouns": [
+			            {
+			              "province": {
+			                "State": "Generated"
+			              }
+			            }
+			          ]
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "fact_formulary_access"
+			            },
+			            "Object": {
+			              "Role": "dim_province"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "fact_formulary_accesses_have_dim_provinces"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "fact_formulary_access"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_fact_formulary_accesses"
+			        }
+			      ]
+			    },
+			    "dim_spending_context_has_dim_province": {
+			      "Binding": {
+			        "ConceptualEntity": "dim_spending_context"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "dim_spending_context": {
+			          "Target": {
+			            "Entity": "dim_spending_context"
+			          }
+			        },
+			        "dim_province": {
+			          "Target": {
+			            "Entity": "dim_province"
+			          },
+			          "Nouns": [
+			            {
+			              "province": {
+			                "State": "Generated"
+			              }
+			            }
+			          ]
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_spending_context"
+			            },
+			            "Object": {
+			              "Role": "dim_province"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_spending_contexts_have_dim_provinces"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "dim_province"
+			            },
+			            "Object": {
+			              "Role": "dim_spending_context"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dim_provinces_have_dim_spending_contexts"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+

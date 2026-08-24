@@ -1,0 +1,136 @@
+table dim_province
+	lineageTag: f5facb0f-586a-4cea-b4db-7c81ea6ddec2
+
+	column province
+		dataType: string
+		lineageTag: b3fa3c19-732e-469a-bcf4-682041252d0f
+		sourceColumn: province
+
+	column tier_model
+		dataType: string
+		lineageTag: cc17434f-708f-4478-ac2d-e82a3284d603
+		sourceColumn: tier_model
+
+	column tier1_pct
+		dataType: int64
+		formatString: 0
+		lineageTag: 20346bc3-ad0b-4f56-a7ca-f9b4f0a64b18
+		summarizeBy: sum
+		sourceColumn: tier1_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column tier2_pct
+		dataType: int64
+		formatString: 0
+		lineageTag: 453f9be9-7479-4d86-bde4-385c4eedf992
+		summarizeBy: sum
+		sourceColumn: tier2_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column tier3_oral_solid_pct
+		dataType: int64
+		formatString: 0
+		lineageTag: 61786692-f7c1-4ba8-a824-028dfa1769af
+		summarizeBy: sum
+		sourceColumn: tier3_oral_solid_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column tier3_other_pct
+		dataType: int64
+		formatString: 0
+		lineageTag: a94bfa76-9177-4d17-a45b-a0e7dc43d1d7
+		summarizeBy: sum
+		sourceColumn: tier3_other_pct
+
+		annotation SummarizationSetBy = Automatic
+
+	column policy_source_quote
+		dataType: string
+		lineageTag: 4c895f70-a40a-4fe2-ab39-da58ca3cc893
+		sourceColumn: policy_source_quote
+
+	column notes
+		dataType: string
+		lineageTag: aacc592e-dc33-4ff3-87eb-946add3f7772
+		sourceColumn: notes
+
+	column population
+		dataType: double
+		lineageTag: 50683c2c-61b4-4b1e-9a27-a1946a48d7d3
+		sourceColumn: population
+
+	column population_ref_year
+		dataType: int64
+		lineageTag: 1a04706a-21ff-46d9-9d66-fb2c9e355225
+		sourceColumn: population_ref_year
+
+	/// Two-letter Canadian province or territory abbreviation used for compact labels in Power BI visuals.
+	column province_abbr = SWITCH ( dim_province[province], "Newfoundland and Labrador", "NL", "Prince Edward Island", "PE", "Nova Scotia", "NS", "New Brunswick", "NB", "Quebec", "QC", "Ontario", "ON", "Manitoba", "MB", "Saskatchewan", "SK", "Alberta", "AB", "British Columbia", "BC", "Yukon", "YT", BLANK () )
+		dataType: string
+		lineageTag: 9f581092-6a6f-418c-9c6b-ffb7df146cac
+		summarizeBy: none
+
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"dim_province","TableItemName":"province_stepdown_group","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column province_stepdown_group =
+			SWITCH(
+				TRUE,
+				ISBLANK('dim_province'[province_abbr]),
+				"(Blank)",
+				'dim_province'[province_abbr] IN {"BC",
+					"NB",
+					"NL",
+					"PE"},
+				"Model A: BC, NB, NL, PE",
+				'dim_province'[province_abbr] IN {"AB",
+					"MB",
+					"NS",
+					"ON",
+					"QC",
+					"SK",
+					"YT"},
+				"Model B: AB, SK, ON, QC, MB, NV, YT",
+				'dim_province'[province_abbr]
+			)
+		lineageTag: 5e23dffd-2830-4054-9733-7680a0bf127c
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "dim_province"
+				          }
+				        },
+				        "Property": "province_abbr"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"d","Entity":"dim_province"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"province_abbr"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"Model A: BC, NB, NL, PE","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"province_abbr"}}],"Values":[[{"Literal":{"Value":"'BC'"}}],[{"Literal":{"Value":"'NB'"}}],[{"Literal":{"Value":"'NL'"}}],[{"Literal":{"Value":"'PE'"}}]]}}},{"DisplayName":"Model B: AB, SK, ON, QC, MB, NV, YT","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"province_abbr"}}],"Values":[[{"Literal":{"Value":"'AB'"}}],[{"Literal":{"Value":"'MB'"}}],[{"Literal":{"Value":"'NS'"}}],[{"Literal":{"Value":"'ON'"}}],[{"Literal":{"Value":"'QC'"}}],[{"Literal":{"Value":"'SK'"}}],[{"Literal":{"Value":"'YT'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_province = m
+		mode: import
+		source =
+				let
+				    Source = GoogleBigQuery.Database([Implementation="1.0"]),
+				    #"post-loe-generic-access" = Source{[Name="post-loe-generic-access"]}[Data],
+				    Post_LOE_Generic_Schema = #"post-loe-generic-access"{[Name="Post_LOE_Generic",Kind="Schema"]}[Data],
+				    dim_province_View = Post_LOE_Generic_Schema{[Name="dim_province",Kind="View"]}[Data]
+				in
+				    dim_province_View
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

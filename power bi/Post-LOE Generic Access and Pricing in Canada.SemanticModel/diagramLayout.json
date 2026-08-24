@@ -1,0 +1,99 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 27,
+            "y": 382.5
+          },
+          "nodeIndex": "dim_molecule",
+          "nodeLineageTag": "1493c8ba-995f-49b6-b0db-6a083b3ccb36",
+          "size": {
+            "height": 258.75625028835873,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 880.15040346765568,
+            "y": 200.0209664768781
+          },
+          "nodeIndex": "dim_province",
+          "nodeLineageTag": "f5facb0f-586a-4cea-b4db-7c81ea6ddec2",
+          "size": {
+            "height": 395.29939595195117,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 877.9207635896156,
+            "y": 678.89133121257669
+          },
+          "nodeIndex": "dim_spending_context",
+          "nodeLineageTag": "12162004-402e-4955-93c7-0083630528de",
+          "size": {
+            "height": 268.84677456562417,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 436,
+            "y": 4.5
+          },
+          "nodeIndex": "fact_formulary_access",
+          "nodeLineageTag": "8df6fefd-58fd-4012-956a-e7aff3d38104",
+          "size": {
+            "height": 542.17258265437,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 1137.1504034676557,
+            "y": 324.11905288910043
+          },
+          "nodeIndex": "Measures & Variables",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1394.1504034676557,
+            "y": 373.11905288910043
+          },
+          "nodeIndex": "Month Axis",
+          "nodeLineageTag": "47487aa4-3b8b-41f5-8770-c2cc73183401",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 89.192590520569482,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

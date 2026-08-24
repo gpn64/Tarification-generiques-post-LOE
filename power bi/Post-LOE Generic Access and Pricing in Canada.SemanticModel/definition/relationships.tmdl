@@ -1,0 +1,22 @@
+relationship rel_dim_molecule_fact_formulary_access
+	fromColumn: fact_formulary_access.molecule_group
+	toColumn: dim_molecule.molecule_group
+
+relationship rel_dim_province_fact_formulary_access
+	fromColumn: fact_formulary_access.province
+	toColumn: dim_province.province
+
+relationship rel_dim_province_dim_spending_context
+	fromColumn: dim_spending_context.province
+	toColumn: dim_province.province
+
+relationship 70e26ad4-ac56-4645-ad47-5b79f5809e7f
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_formulary_access.din_market_date
+	toColumn: LocalDateTable_252d5c81-7f25-4601-93c4-82d29deac4a8.Date
+
+relationship 6cf27015-db49-44b3-965b-deb32aadb68c
+	joinOnDateBehavior: datePartOnly
+	fromColumn: fact_formulary_access.coverage_start_date
+	toColumn: LocalDateTable_a4a5a67c-2fc7-4784-a9ee-608ad88de679.Date
+

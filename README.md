@@ -27,19 +27,38 @@ Full writeup of what was tested, what didn't pan out, and why: [`docs/sources.md
 
 - **`data/raw/`** — the one-shot source snapshot: three CIHI Excel files, the StatCan archive, and its
   extracted population CSV.
-- **`scripts/`** — the transformation pipeline. Builds the fact/dimension tables, applies the price model,
-  and exports a clean star schema from the local source snapshot.
+- **`scripts/export_raw_to_bigquery.py`** — converts the raw snapshot and the two curated reference tables
+  into BigQuery-ready CSVs (`data/bigquery/`), for upload as BigQuery tables.
+- **`sql/`** — the transformation pipeline, as BigQuery views. Builds the fact/dimension tables and applies
+  the price model directly on top of the uploaded raw tables — this is what Power BI queries. See
+  [`sql/README.md`](sql/README.md) for setup.
 - **`data/reference/`** — the two curated inputs: which 6 molecules were tracked (with a sourced citation
   per molecule) and each province's generic-pricing-tier rule (transcribed from CIHI, with the source
-  quote kept alongside).
-- **`data/processed/`** — the star schema output (`fact_formulary_access.csv` + 3 dimension tables), ready
-  to import into Power BI or anything else.
+  quote kept alongside). Uploaded to BigQuery as small lookup tables via the script above.
 - **`PowerBI/`** — the versioned Power BI project, including the semantic model, report definition, and
-  theme. Open `Post-LOE Generic Access and Pricing in Canada.pbip` in Power BI Desktop.
+  theme. Open `Post-LOE Generic Access and Pricing in Canada.pbip` in Power BI Desktop. Connects to the
+  BigQuery views in `sql/` via the BigQuery connector (Import mode).
 - **`screenshots/`** — screenshots of the two Power BI report pages for quick reference.
 - **`docs/`** — data dictionary, key insights with the numbers behind them, and the full sources/methodology
   writeup. Power BI construction notes and DAX documentation are maintained locally and excluded from
   version control.
+
+## Data warehousing: BigQuery as the transformation layer
+
+The transformation pipeline for this project runs entirely as SQL inside BigQuery. Only the raw
+CIHI/StatCan snapshot and two curated reference tables are converted to loadable CSV
+(`scripts/export_raw_to_bigquery.py`) and uploaded as-is; every join, aggregation, and business rule from
+that point on happens in the warehouse.
+
+The four fact/dimension tables Power BI consumes ([`sql/`](sql/)) are `CREATE OR REPLACE VIEW` statements,
+not one-off exports — each recomputes directly against the raw tables on every read, so refreshing the
+source data never requires re-running a script or re-deriving anything by hand. The logic behind them is
+plain standard SQL: `UNNEST` to unpack a semicolon-separated reference column into joinable rows,
+`GROUP BY` + `MIN()` to collapse duplicate drug-program listings down to one row per DIN × province,
+`DENSE_RANK() OVER (PARTITION BY ...)` to compute each generic's competitive entry order within its
+province, and a `CASE` against a small pricing-tier reference table for the price model — all built as
+readable CTEs rather than nested subqueries. See [`sql/README.md`](sql/README.md) for the table
+dependencies and setup, and [`docs/data_dictionary.md`](docs/data_dictionary.md) for what each column means.
 
 ## Power BI report
 

@@ -1,0 +1,52 @@
+table dim_spending_context
+	lineageTag: 12162004-402e-4955-93c7-0083630528de
+
+	column year
+		dataType: int64
+		lineageTag: f309508b-d752-453a-8c70-636a1e29a443
+		sourceColumn: year
+
+	column province
+		dataType: string
+		lineageTag: 2259a3dd-9e80-4c5e-9e29-4d7866ea219a
+		sourceColumn: province
+
+	column total_public_spending_millions
+		dataType: double
+		lineageTag: f7287cad-6245-4ddb-b283-439be94af478
+		sourceColumn: total_public_spending_millions
+
+	column total_beneficiaries
+		dataType: int64
+		formatString: 0
+		lineageTag: e379f88c-c8ff-4e7d-9029-224191717c36
+		summarizeBy: sum
+		sourceColumn: total_beneficiaries
+
+		annotation SummarizationSetBy = Automatic
+
+	column population
+		dataType: double
+		lineageTag: 252f795b-c546-4587-82b1-4f520348316b
+		sourceColumn: population
+
+	column public_spending_per_capita
+		dataType: double
+		lineageTag: 5ff66ab5-a13b-4a03-8f7c-0e431777de6a
+		sourceColumn: public_spending_per_capita
+
+	partition dim_spending_context = m
+		mode: import
+		source =
+				let
+				    Source = GoogleBigQuery.Database([Implementation="1.0"]),
+				    #"post-loe-generic-access" = Source{[Name="post-loe-generic-access"]}[Data],
+				    Post_LOE_Generic_Schema = #"post-loe-generic-access"{[Name="Post_LOE_Generic",Kind="Schema"]}[Data],
+				    dim_spending_context_View = Post_LOE_Generic_Schema{[Name="dim_spending_context",Kind="View"]}[Data]
+				in
+				    dim_spending_context_View
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -12,24 +12,40 @@ table dim_province
 		sourceColumn: tier_model
 
 	column tier1_pct
-		dataType: double
+		dataType: int64
+		formatString: 0
 		lineageTag: 20346bc3-ad0b-4f56-a7ca-f9b4f0a64b18
+		summarizeBy: sum
 		sourceColumn: tier1_pct
 
+		annotation SummarizationSetBy = Automatic
+
 	column tier2_pct
-		dataType: double
+		dataType: int64
+		formatString: 0
 		lineageTag: 453f9be9-7479-4d86-bde4-385c4eedf992
+		summarizeBy: sum
 		sourceColumn: tier2_pct
 
+		annotation SummarizationSetBy = Automatic
+
 	column tier3_oral_solid_pct
-		dataType: double
+		dataType: int64
+		formatString: 0
 		lineageTag: 61786692-f7c1-4ba8-a824-028dfa1769af
+		summarizeBy: sum
 		sourceColumn: tier3_oral_solid_pct
 
+		annotation SummarizationSetBy = Automatic
+
 	column tier3_other_pct
-		dataType: double
+		dataType: int64
+		formatString: 0
 		lineageTag: a94bfa76-9177-4d17-a45b-a0e7dc43d1d7
+		summarizeBy: sum
 		sourceColumn: tier3_other_pct
+
+		annotation SummarizationSetBy = Automatic
 
 	column policy_source_quote
 		dataType: string
@@ -107,9 +123,14 @@ table dim_province
 		mode: import
 		source =
 				let
-				    Source = Csv.Document(File.Contents("C:\Users\User\Documents\Coding Projects\Tarification-generiques-post-LOE\data\processed\dim_province.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
-				    PromotedHeaders = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
-				    Typed = Table.TransformColumnTypes(PromotedHeaders, {{"tier1_pct", type number}, {"tier2_pct", type number}, {"tier3_oral_solid_pct", type number}, {"tier3_other_pct", type number}, {"population", type number}, {"population_ref_year", Int64.Type}})
+				    Source = GoogleBigQuery.Database([Implementation="1.0"]),
+				    #"post-loe-generic-access" = Source{[Name="post-loe-generic-access"]}[Data],
+				    Post_LOE_Generic_Schema = #"post-loe-generic-access"{[Name="Post_LOE_Generic",Kind="Schema"]}[Data],
+				    dim_province_View = Post_LOE_Generic_Schema{[Name="dim_province",Kind="View"]}[Data]
 				in
-				    Typed
+				    dim_province_View
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
 

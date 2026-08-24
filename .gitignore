@@ -2,6 +2,10 @@ __pycache__/
 *.pyc
 .venv/
 
+# Generated BigQuery-upload CSVs (regenerate with scripts/export_raw_to_bigquery.py).
+# formulary_coverage.csv alone is ~110MB, over GitHub's 100MB push limit.
+data/bigquery/
+
 # Local dashboard prototype and Power BI construction notes
 dashboard/
 docs/powerbi_build_guide.md

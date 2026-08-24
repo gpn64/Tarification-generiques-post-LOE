@@ -1,0 +1,27 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_ProTooling = ["DevMode","MCP-PBIModeling"]
+
+annotation PBI_QueryOrder = ["fact_formulary_access","dim_molecule","dim_province","dim_spending_context"]
+
+ref table fact_formulary_access
+ref table dim_molecule
+ref table dim_province
+ref table dim_spending_context
+ref table 'Measures & Variables'
+ref table 'Month Axis'
+ref table DateTableTemplate_38f0aa3a-f817-4152-ad3b-d48e9ce39b27
+ref table LocalDateTable_252d5c81-7f25-4601-93c4-82d29deac4a8
+ref table LocalDateTable_a4a5a67c-2fc7-4784-a9ee-608ad88de679
+
+ref cultureInfo en-US
+

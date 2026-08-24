@@ -1,0 +1,189 @@
+table fact_formulary_access
+	lineageTag: 8df6fefd-58fd-4012-956a-e7aff3d38104
+
+	column molecule_group
+		dataType: string
+		lineageTag: 594dd652-13c8-408f-b08c-6608cb46e5dc
+		summarizeBy: none
+		sourceColumn: molecule_group
+
+		annotation SummarizationSetBy = Automatic
+
+	column active_ingredient
+		dataType: string
+		lineageTag: af5a9198-1f5c-488b-acef-da4b68dcce2a
+		summarizeBy: none
+		sourceColumn: active_ingredient
+
+		annotation SummarizationSetBy = Automatic
+
+	column atc5_code
+		dataType: string
+		lineageTag: f3568f89-a5c9-46fe-8059-16c1314aaf06
+		summarizeBy: none
+		sourceColumn: atc5_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column atc5_description
+		dataType: string
+		lineageTag: fbc9377e-6d9c-4cb2-87d1-8574cebee928
+		summarizeBy: none
+		sourceColumn: atc5_description
+
+		annotation SummarizationSetBy = Automatic
+
+	column atc4_code
+		dataType: string
+		lineageTag: 390e0b28-9ba7-4e48-8388-0b5b43ba799f
+		summarizeBy: none
+		sourceColumn: atc4_code
+
+		annotation SummarizationSetBy = Automatic
+
+	column atc4_description
+		dataType: string
+		lineageTag: d0b9f3bb-5851-468e-b6a9-741c5671d14d
+		summarizeBy: none
+		sourceColumn: atc4_description
+
+		annotation SummarizationSetBy = Automatic
+
+	column din
+		dataType: int64
+		lineageTag: 8c815a97-4aa1-44c8-bb89-0bdc806bf637
+		summarizeBy: sum
+		sourceColumn: din
+
+		annotation SummarizationSetBy = Automatic
+
+	column brand_name
+		dataType: string
+		lineageTag: bcb909f5-5411-4f39-9a21-c73f0636b605
+		summarizeBy: none
+		sourceColumn: brand_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column drug_type
+		dataType: string
+		lineageTag: 44fdcbd2-2f87-48c1-9234-7a0f58f23bad
+		summarizeBy: none
+		sourceColumn: drug_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column din_market_date
+		dataType: dateTime
+		formatString: yyyy-mm-dd
+		lineageTag: 3ea36b0b-b240-4540-8b3f-e9fb82910e32
+		summarizeBy: none
+		sourceColumn: din_market_date
+
+		variation Variation
+			isDefault
+			relationship: 70e26ad4-ac56-4645-ad47-5b79f5809e7f
+			defaultHierarchy: LocalDateTable_252d5c81-7f25-4601-93c4-82d29deac4a8.'Date Hierarchy'
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column province
+		dataType: string
+		lineageTag: f78f7344-c7fa-4485-bbff-ab5241378fb1
+		summarizeBy: none
+		sourceColumn: province
+
+		annotation SummarizationSetBy = Automatic
+
+	column coverage_start_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 31e09296-c423-4557-8227-c2d4a72fa227
+		summarizeBy: none
+		sourceColumn: coverage_start_date
+
+		variation Variation
+			isDefault
+			relationship: 6cf27015-db49-44b3-965b-deb32aadb68c
+			defaultHierarchy: LocalDateTable_a4a5a67c-2fc7-4784-a9ee-608ad88de679.'Date Hierarchy'
+
+		annotation UnderlyingDateTimeDataType = Date
+
+		annotation SummarizationSetBy = Automatic
+
+	column dosage_form_group
+		dataType: string
+		lineageTag: 2e917ead-c236-4ecd-a632-8aa8ac57c36b
+		summarizeBy: none
+		sourceColumn: dosage_form_group
+
+		annotation SummarizationSetBy = Automatic
+
+	column days_to_coverage
+		dataType: int64
+		lineageTag: a0ec139d-b62d-4075-8121-98b3fb072d6d
+		summarizeBy: sum
+		sourceColumn: days_to_coverage
+
+		annotation SummarizationSetBy = Automatic
+
+	column data_quality_flag
+		dataType: string
+		lineageTag: 079d8d51-7969-4801-b64a-7c1e43bc9103
+		summarizeBy: none
+		sourceColumn: data_quality_flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column generic_entrant_rank_in_province
+		dataType: int64
+		lineageTag: c0c86591-dd4a-4054-9108-1154aaef964b
+		summarizeBy: sum
+		sourceColumn: generic_entrant_rank_in_province
+
+		annotation SummarizationSetBy = Automatic
+
+	column modeled_price_pct_of_brand
+		dataType: double
+		lineageTag: d5e6fe82-a62f-4e6e-ae80-d5380f4da523
+		summarizeBy: sum
+		sourceColumn: modeled_price_pct_of_brand
+
+		annotation SummarizationSetBy = Automatic
+
+	column price_value_type
+		dataType: string
+		lineageTag: aebca26e-f3e9-4a5a-92df-8e0077a88bb8
+		summarizeBy: none
+		sourceColumn: price_value_type
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Number of complete months from the first generic DIN market date within each molecule group. Blank for Brand rows so timeline axes only contain generic-entry months.
+	column months_since_first_generic = IF ( fact_formulary_access[drug_type] <> "Generic", BLANK (), VAR FirstGenericDate = CALCULATE ( MIN ( fact_formulary_access[din_market_date] ), ALLEXCEPT ( fact_formulary_access, fact_formulary_access[molecule_group] ), fact_formulary_access[drug_type] = "Generic" ) RETURN DATEDIFF ( FirstGenericDate, fact_formulary_access[din_market_date], MONTH ) )
+		dataType: int64
+		lineageTag: ec6d1d6d-08f2-4c44-9b85-081c8b0ce273
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_formulary_access = m
+		mode: import
+		source =
+				let
+				    Source = GoogleBigQuery.Database([Implementation="1.0"]),
+				    #"post-loe-generic-access" = Source{[Name="post-loe-generic-access"]}[Data],
+				    Post_LOE_Generic_Schema = #"post-loe-generic-access"{[Name="Post_LOE_Generic",Kind="Schema"]}[Data],
+				    fact_formulary_access_View = Post_LOE_Generic_Schema{[Name="fact_formulary_access",Kind="View"]}[Data],
+				    Typed = Table.TransformColumnTypes(fact_formulary_access_View, {{"din", Int64.Type}, {"din_market_date", type date}, {"coverage_start_date", type date}, {"days_to_coverage", Int64.Type}, {"generic_entrant_rank_in_province", Int64.Type}, {"modeled_price_pct_of_brand", type number}})
+				in
+				    Typed
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

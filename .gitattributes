@@ -1,0 +1,11 @@
+# GitHub Linguist - reconnaissance des langages
+
+*.sql  linguist-language=SQL
+*.tmdl linguist-language=TMDL
+
+# .m est pris par MUMPS dans Linguist -> override vers Power Query
+*.pq  linguist-language=Power-Query
+*.m   linguist-language=Power-Query
+*.pqm linguist-language=Power-Query
+
+# DAX n'existe pas dans Linguist, aucun override possible

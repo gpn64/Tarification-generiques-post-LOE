@@ -1,0 +1,97 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "f3b8210eb3fde052ed3d",
+  "position": {
+    "x": 1384.777845280915,
+    "y": 781.95842892878136,
+    "z": 17000,
+    "height": 232.5,
+    "width": 505,
+    "tabOrder": 17000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Why these 4: ",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "14pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "- AB/SK: fast listers"
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "- QC: slowest"
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "- ON: benchmark (largest province)."
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Insight: ",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "14pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "QC > ON > SK > AB every year, 2020–24, with similar ~22–25% growth across all four. The gap is stable, not widening or narrowing. This is all public drug spending, not the tracked generics, so it can't be linked to generic-listing speed with this data alone."
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -85,8 +85,8 @@ table 'Measures & Variables'
 		displayFolder: Observed - Access
 		lineageTag: c4415a79-86a2-4b4f-bc7d-1a0910a1748d
 
-	/// Cumulative count of distinct generic DINs nationally up to the current month since the first generic for the selected molecule. Observed data; returns blank for non-generic rows and is intended for the 0-24 month competition build-up timeline.
-	measure 'Cumulative Generic DIN Count (Observed)' = VAR CurrentMonth = MAX ( fact_formulary_access[months_since_first_generic] ) RETURN IF ( ISBLANK ( CurrentMonth ), BLANK (), CALCULATE ( DISTINCTCOUNT ( fact_formulary_access[din] ), fact_formulary_access[drug_type] = "Generic", FILTER ( ALLSELECTED ( fact_formulary_access[months_since_first_generic] ), fact_formulary_access[months_since_first_generic] <= CurrentMonth ) ) )
+	/// Cumulative count of distinct generic DINs nationally up to the current month since the first generic for the selected molecule. Observed data; returns blank for non-generic rows and is intended for the 0-24 month competition build-up timeline. CurrentMonth comes from the disconnected 'Month Axis' table (not from fact_formulary_access[months_since_first_generic] directly) so the visual's month x molecule combinations aren't restricted by Power BI's auto-exist to only pairs that actually occur in the fact table -- this is what lets each molecule's cumulative line carry forward flat to month 24 instead of stopping at its last observed entrant month.
+	measure 'Cumulative Generic DIN Count (Observed)' = VAR CurrentMonth = SELECTEDVALUE ( 'Month Axis'[Month] ) RETURN IF ( ISBLANK ( CurrentMonth ), BLANK (), CALCULATE ( DISTINCTCOUNT ( fact_formulary_access[din] ), fact_formulary_access[drug_type] = "Generic", FILTER ( ALLSELECTED ( fact_formulary_access[months_since_first_generic] ), fact_formulary_access[months_since_first_generic] <= CurrentMonth ) ) )
 		formatString: #,##0
 		displayFolder: Observed - Access
 		lineageTag: 55087ba1-1f62-402a-b8e8-4a52cf8e6c8e

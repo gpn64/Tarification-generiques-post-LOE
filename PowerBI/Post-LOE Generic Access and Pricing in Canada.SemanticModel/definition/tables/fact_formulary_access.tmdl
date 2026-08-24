@@ -48,8 +48,11 @@ table fact_formulary_access
 
 	column din_market_date
 		dataType: dateTime
+		formatString: yyyy-mm-dd
 		lineageTag: 3ea36b0b-b240-4540-8b3f-e9fb82910e32
 		sourceColumn: din_market_date
+
+		annotation PBI_FormatHint = {"isDateTimeCustom":true}
 
 	column province
 		dataType: string

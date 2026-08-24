@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
+  "name": "30301be9f59ddcd829c8",
+  "position": {
+    "x": 1312.9596504698975,
+    "y": 1039.2049055338662,
+    "z": 13000,
+    "height": 23.920317518682342,
+    "width": 579.403246563639,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Modeled price = province's published tiered-pricing rule applied to its own generic count.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#898781"
+                    }
+                  }
+                ],
+                "horizontalTextAlignment": "right"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

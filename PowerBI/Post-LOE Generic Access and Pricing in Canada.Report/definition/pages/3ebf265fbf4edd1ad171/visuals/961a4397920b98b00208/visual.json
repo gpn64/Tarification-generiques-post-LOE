@@ -345,7 +345,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Matrix · avg. days to coverage. Darker = slower.'"
+                  "Value": "'Heatmap average days to coverage. Darker = slower.'"
                 }
               }
             },

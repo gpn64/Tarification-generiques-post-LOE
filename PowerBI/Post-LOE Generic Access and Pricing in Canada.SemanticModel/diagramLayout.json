@@ -5,13 +5,13 @@
       "ordinal": 0,
       "scrollPosition": {
         "x": 0,
-        "y": 32.289676831865009
+        "y": 0
       },
       "nodes": [
         {
           "location": {
             "x": 27,
-            "y": 381
+            "y": 382.5
           },
           "nodeIndex": "dim_molecule",
           "nodeLineageTag": "1493c8ba-995f-49b6-b0db-6a083b3ccb36",
@@ -24,7 +24,7 @@
         {
           "location": {
             "x": 880.15040346765568,
-            "y": 198.5209664768781
+            "y": 200.0209664768781
           },
           "nodeIndex": "dim_province",
           "nodeLineageTag": "f5facb0f-586a-4cea-b4db-7c81ea6ddec2",
@@ -37,7 +37,7 @@
         {
           "location": {
             "x": 877.9207635896156,
-            "y": 677.39133121257669
+            "y": 678.89133121257669
           },
           "nodeIndex": "dim_spending_context",
           "nodeLineageTag": "12162004-402e-4955-93c7-0083630528de",
@@ -50,7 +50,7 @@
         {
           "location": {
             "x": 436,
-            "y": 3
+            "y": 4.5
           },
           "nodeIndex": "fact_formulary_access",
           "nodeLineageTag": "8df6fefd-58fd-4012-956a-e7aff3d38104",
@@ -63,11 +63,24 @@
         {
           "location": {
             "x": 1137.1504034676557,
-            "y": 322.61905288910043
+            "y": 324.11905288910043
           },
           "nodeIndex": "Measures & Variables",
           "size": {
             "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1394.1504034676557,
+            "y": 373.11905288910043
+          },
+          "nodeIndex": "Month Axis",
+          "nodeLineageTag": "47487aa4-3b8b-41f5-8770-c2cc73183401",
+          "size": {
+            "height": 200,
             "width": 234
           },
           "zIndex": 0

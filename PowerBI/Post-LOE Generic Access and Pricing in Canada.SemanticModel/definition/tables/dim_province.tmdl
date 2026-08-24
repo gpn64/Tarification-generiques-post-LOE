@@ -57,6 +57,52 @@ table dim_province
 		lineageTag: 9f581092-6a6f-418c-9c6b-ffb7df146cac
 		summarizeBy: none
 
+		annotation __PBI_SemanticLinks = [{"LinkTarget":{"TableName":"dim_province","TableItemName":"province_stepdown_group","ObjectType":4},"LinkType":"UsedInGroup"}]
+
+	column province_stepdown_group =
+			SWITCH(
+				TRUE,
+				ISBLANK('dim_province'[province_abbr]),
+				"(Blank)",
+				'dim_province'[province_abbr] IN {"BC",
+					"NB",
+					"NL",
+					"PE"},
+				"Model A: BC, NB, NL, PE",
+				'dim_province'[province_abbr] IN {"AB",
+					"MB",
+					"NS",
+					"ON",
+					"QC",
+					"SK",
+					"YT"},
+				"Model B: AB, SK, ON, QC, MB, NV, YT",
+				'dim_province'[province_abbr]
+			)
+		lineageTag: 5e23dffd-2830-4054-9733-7680a0bf127c
+		summarizeBy: none
+
+		extendedProperty GroupingMetadata =
+				{
+				  "version": 0,
+				  "groupedColumns": [
+				    {
+				      "Column": {
+				        "Expression": {
+				          "SourceRef": {
+				            "Entity": "dim_province"
+				          }
+				        },
+				        "Property": "province_abbr"
+				      }
+				    }
+				  ]
+				}
+
+		annotation GroupingDesignState = {"Version":0,"Sources":[{"Name":"d","Entity":"dim_province"}],"GroupedColumns":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"province_abbr"}}],"GroupItems":[{"DisplayName":"(Blank)","BlankDefaultPlaceholder":true},{"DisplayName":"Model A: BC, NB, NL, PE","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"province_abbr"}}],"Values":[[{"Literal":{"Value":"'BC'"}}],[{"Literal":{"Value":"'NB'"}}],[{"Literal":{"Value":"'NL'"}}],[{"Literal":{"Value":"'PE'"}}]]}}},{"DisplayName":"Model B: AB, SK, ON, QC, MB, NV, YT","Expression":{"In":{"Expressions":[{"Column":{"Expression":{"SourceRef":{"Source":"d"}},"Property":"province_abbr"}}],"Values":[[{"Literal":{"Value":"'AB'"}}],[{"Literal":{"Value":"'MB'"}}],[{"Literal":{"Value":"'NS'"}}],[{"Literal":{"Value":"'ON'"}}],[{"Literal":{"Value":"'QC'"}}],[{"Literal":{"Value":"'SK'"}}],[{"Literal":{"Value":"'YT'"}}]]}}}]}
+
+		annotation SummarizationSetBy = Automatic
+
 	partition dim_province = m
 		mode: import
 		source =

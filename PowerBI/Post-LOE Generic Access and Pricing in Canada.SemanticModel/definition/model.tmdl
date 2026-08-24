@@ -11,13 +11,14 @@ annotation __PBI_TimeIntelligenceEnabled = 1
 
 annotation PBI_ProTooling = ["DevMode","MCP-PBIModeling"]
 
-annotation PBI_QueryOrder = ["fact_formulary_access","dim_molecule","dim_province","dim_spending_context"]
+annotation PBI_QueryOrder = ["fact_formulary_access","dim_molecule","dim_province","dim_spending_context","Month Axis"]
 
 ref table fact_formulary_access
 ref table dim_molecule
 ref table dim_province
 ref table dim_spending_context
 ref table 'Measures & Variables'
+ref table 'Month Axis'
 
 ref cultureInfo en-US
 

@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.12.0/schema.json",
   "name": "774dc80e31971d765052",
   "position": {
-    "x": 511.42857142857144,
-    "y": 365.71428571428572,
+    "x": 515.25390625,
+    "y": 397.5,
     "z": 10000,
-    "height": 107.14285714285715,
-    "width": 300,
+    "height": 76.25,
+    "width": 135,
     "tabOrder": 10000
   },
   "visual": {
@@ -42,34 +42,6 @@
               },
               "queryRef": "Measures & Variables.Fastest Province Days",
               "nativeQueryRef": "Fastest Province Days"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Measures & Variables"
-                    }
-                  },
-                  "Property": "Slowest Province"
-                }
-              },
-              "queryRef": "Measures & Variables.Slowest Province",
-              "nativeQueryRef": "Slowest Province"
-            },
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "Measures & Variables"
-                    }
-                  },
-                  "Property": "Slowest Province Days"
-                }
-              },
-              "queryRef": "Measures & Variables.Slowest Province Days",
-              "nativeQueryRef": "Slowest Province Days"
             }
           ]
         }
@@ -281,6 +253,13 @@
                       "Percent": -0.6
                     }
                   }
+                }
+              }
+            },
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

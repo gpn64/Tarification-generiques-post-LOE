@@ -1,6 +1,6 @@
 # Key insights
 
-Computed from `fact_formulary_access` (6 molecules, 11 provinces, 3,073 rows), the `sql/fact_formulary_access.sql`
+Computed from `fact_formulary_access` (6 molecules, 11 provinces, 3,073 rows), the `sql/views/fact_formulary_access.sql`
 BigQuery view (see `docs/data_dictionary.md`). The dashboard computes these live from the same data when
 you change the molecule filter — this file is the snapshot as of the data pulled for this project, with the
 reasoning spelled out.

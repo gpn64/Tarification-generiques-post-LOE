@@ -2,12 +2,22 @@ __pycache__/
 *.pyc
 .venv/
 
+# Office lock files (created while an xlsx is open)
+~$*
+
+# Power BI local cache -- binary, regenerated on every open, not meaningful to diff
+*.abf
+
 # Generated BigQuery-upload CSVs (regenerate with scripts/export_raw_to_bigquery.py).
 # formulary_coverage.csv alone is ~110MB, over GitHub's 100MB push limit.
 data/bigquery/
 
-# Local dashboard prototype and Power BI construction notes
-dashboard/
+# Local dashboard prototype and Power BI construction notes.
+# dashboard/powerbi/ and dashboard/assets/ are tracked (see below); everything else
+# directly under dashboard/ (the HTML prototype) is not.
+dashboard/*
+!dashboard/powerbi/
+!dashboard/assets/
 docs/powerbi_build_guide.md
 docs/dax_measures.md
 scripts/build_dashboard_data.py

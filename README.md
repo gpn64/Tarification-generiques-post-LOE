@@ -5,7 +5,7 @@ that speed imply for price under each province's own pricing rules? Built as a p
 BI Excellence Commercial / generics work, using entirely public Canadian health data.
 
 The Power BI project is versioned in
-`PowerBI/` and includes the two report pages described below.
+`dashboard/powerbi/` and includes the two report pages described below.
 
 ## Why this exists, and why it isn't the project I started building
 
@@ -29,16 +29,18 @@ Full writeup of what was tested, what didn't pan out, and why: [`docs/sources.md
   extracted population CSV.
 - **`scripts/export_raw_to_bigquery.py`** — converts the raw snapshot and the two curated reference tables
   into BigQuery-ready CSVs (`data/bigquery/`), for upload as BigQuery tables.
-- **`sql/`** — the transformation pipeline, as BigQuery views. Builds the fact/dimension tables and applies
-  the price model directly on top of the uploaded raw tables — this is what Power BI queries. See
+- **`sql/views/`** — the transformation pipeline, as BigQuery views. Builds the fact/dimension tables and
+  applies the price model directly on top of the uploaded raw tables — this is what Power BI queries. See
   [`sql/README.md`](sql/README.md) for setup.
 - **`data/reference/`** — the two curated inputs: which 6 molecules were tracked (with a sourced citation
   per molecule) and each province's generic-pricing-tier rule (transcribed from CIHI, with the source
   quote kept alongside). Uploaded to BigQuery as small lookup tables via the script above.
-- **`PowerBI/`** — the versioned Power BI project, including the semantic model, report definition, and
-  theme. Open `Post-LOE Generic Access and Pricing in Canada.pbip` in Power BI Desktop. Connects to the
-  BigQuery views in `sql/` via the BigQuery connector (Import mode).
-- **`screenshots/`** — screenshots of the two Power BI report pages for quick reference.
+- **`dashboard/powerbi/`** — the versioned Power BI project, including the semantic model, report definition,
+  and theme. Open `Post-LOE Generic Access and Pricing in Canada.pbip` in Power BI Desktop. Connects to the
+  BigQuery views in `sql/views/` via the BigQuery connector (Import mode).
+- **`dashboard/assets/`** — source background and icon images used by the report's custom visuals (clean
+  copies of the resources Power BI re-registers under `dashboard/powerbi/.../StaticResources/`).
+- **`reports/screenshots/`** — screenshots of the two Power BI report pages for quick reference.
 - **`docs/`** — data dictionary, key insights with the numbers behind them, and the full sources/methodology
   writeup. Power BI construction notes and DAX documentation are maintained locally and excluded from
   version control.
@@ -50,7 +52,7 @@ CIHI/StatCan snapshot and two curated reference tables are converted to loadable
 (`scripts/export_raw_to_bigquery.py`) and uploaded as-is; every join, aggregation, and business rule from
 that point on happens in the warehouse.
 
-The four fact/dimension tables Power BI consumes ([`sql/`](sql/)) are `CREATE OR REPLACE VIEW` statements,
+The four fact/dimension tables Power BI consumes ([`sql/views/`](sql/views/)) are `CREATE OR REPLACE VIEW` statements,
 not one-off exports — each recomputes directly against the raw tables on every read, so refreshing the
 source data never requires re-running a script or re-deriving anything by hand. The logic behind them is
 plain standard SQL: `UNNEST` to unpack a semicolon-separated reference column into joinable rows,
@@ -70,7 +72,7 @@ The landing page presents the selected molecule, its LOE context, the main obser
 provincial access speed, and the all-molecule access-speed comparison. Key insights summarize the main
 findings without requiring the reader to inspect every chart.
 
-![Executive Overview](<screenshots/page1%20-%20executive%20overview.PNG>)
+![Executive Overview](<reports/screenshots/page1%20-%20executive%20overview.PNG>)
 
 ### Pricing and Timing Detail
 
@@ -78,7 +80,7 @@ The detail page focuses on the modeled price step-down by generic entrant, natio
 build-up over the first 24 months, and macro public drug spending per capita. It is intended for deeper
 analysis after the overview page, with observed and modeled values clearly distinguished.
 
-![Pricing and Timing Detail](<screenshots/page2%20-%20Pricing%20and%20Timing%20Detail.PNG>)
+![Pricing and Timing Detail](<reports/screenshots/page2%20-%20Pricing%20and%20Timing%20Detail.PNG>)
 
 ## The headline finding
 
@@ -93,3 +95,7 @@ CIHI Pharmaceutical Data Tool (Formulary Coverage, Reimbursement Policies, Presc
 Statistics Canada Table 17-10-0005-01. The downloaded source snapshot is included in `data/raw/`; none of
 the sources requires a license or an account. See [`docs/sources.md`](docs/sources.md) for exact URLs and
 what each file does and doesn't contain.
+
+## License
+
+This project is licensed under the MIT License — see [LICENSE](LICENSE).

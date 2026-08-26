@@ -1,7 +1,9 @@
 # SQL pipeline (BigQuery)
 
-Each file here is one `CREATE OR REPLACE VIEW` statement; together they build the star schema
-documented in `docs/data_dictionary.md`, computed live on top of the raw tables in BigQuery.
+Each file in [`views/`](views/) is one `CREATE OR REPLACE VIEW` statement; together they build the star
+schema documented in `docs/data_dictionary.md`, computed live on top of the raw tables in BigQuery. There's
+no separate extraction/transformation layer: the raw snapshot is uploaded as-is (see `scripts/export_raw_to_bigquery.py`)
+and every join/business rule lives directly in these views.
 
 ## Setup
 
@@ -17,7 +19,7 @@ documented in `docs/data_dictionary.md`, computed live on top of the raw tables 
    as text" to paste the schema manually, and set "Header rows to skip" to 1. See the
    column list in `docs/data_dictionary.md` / the CSV header row for the field names.
 
-2. In each `.sql` file below, replace `` `YOUR_PROJECT.YOUR_DATASET` `` with your
+2. In each `.sql` file in `views/`, replace `` `YOUR_PROJECT.YOUR_DATASET` `` with your
    actual project ID and dataset (find & replace).
 
 3. Run all four `CREATE OR REPLACE VIEW` statements in BigQuery Studio. Order doesn't
@@ -31,10 +33,10 @@ documented in `docs/data_dictionary.md`, computed live on top of the raw tables 
 
 | File | Produces | Depends on (BigQuery tables) |
 |---|---|---|
-| `dim_molecule.sql` | `dim_molecule` | `molecule_loe_context` |
-| `dim_province.sql` | `dim_province` | `province_generic_pricing_tiers`, `statcan_population` |
-| `dim_spending_context.sql` | `dim_spending_context` | `prescribed_drug_spending`, `statcan_population` |
-| `fact_formulary_access.sql` | `fact_formulary_access` | `formulary_coverage`, `molecule_loe_context`, `province_generic_pricing_tiers` |
+| `views/dim_molecule.sql` | `dim_molecule` | `molecule_loe_context` |
+| `views/dim_province.sql` | `dim_province` | `province_generic_pricing_tiers`, `statcan_population` |
+| `views/dim_spending_context.sql` | `dim_spending_context` | `prescribed_drug_spending`, `statcan_population` |
+| `views/fact_formulary_access.sql` | `fact_formulary_access` | `formulary_coverage`, `molecule_loe_context`, `province_generic_pricing_tiers` |
 
 ## Re-running after a raw data refresh
 
